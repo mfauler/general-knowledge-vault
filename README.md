@@ -3,7 +3,7 @@
 Spiegel zentraler Konzeptdokumente aus dem Obsidian-Vault von Michael Fauler.
 Zweck: Bereitstellung als Kontext für Claude.ai (Web/Android) via `web_fetch`.
 
-**Letzte Aktualisierung:** 2026-09-11 (vollständiger Abgleich der Vault-Ordner `Berufsbilder/`, `SOFL/` und `DA/Diagnostik/`, drei neue Volltexte, `_KONTEXT.md` mit Statushinweis)
+**Letzte Aktualisierung:** 2026-09-11 (Erstfassungen entfernt, vollständiger Abgleich der Vault-Ordner `Berufsbilder/`, `SOFL/` und `DA/Diagnostik/`, drei neue Volltexte, `_KONTEXT.md` mit Statushinweis)
 
 **Status der Inhalte:** Alle Dokumente sind eigene Entwicklungsarbeiten des Autors und geben seine Sicht wieder. Sie sind an seiner Institution nicht eingeführt oder beschlossen.
 
@@ -57,7 +57,7 @@ todo/
   sonographie-mtr-ausbildung-kompetenzniveau.md   Todo: Sonographie in der MTR-Ausbildung (Trias, EPA, Delegationsrahmen), offen (2026-09-02, am 2026-09-11 in den Vault übernommen)
 ```
 
-Die Dateien mit Gedankenstrich im Namen (zum Beispiel `berufsbilder/Berufsbild – MTF.md`, `sofl/Trias der Befundkategorien.md`) sind gekürzte Erstfassungen vom 2026-05-07 und durch die gleichnamigen Slug-Dateien ersetzt. Maßgeblich sind die Slug-Dateien, auf die `_KONTEXT.md` verweist.
+Die gekürzten Erstfassungen vom 2026-05-07 mit Gedankenstrich im Namen (zum Beispiel `berufsbilder/Berufsbild – MTF.md`) wurden am 2026-09-11 gelöscht. Maßgeblich sind die Slug-Dateien, auf die `_KONTEXT.md` verweist. Die alten Fassungen bleiben in der Git-Historie erhalten.
 
 ---
 

@@ -128,9 +128,11 @@ Eine **pathophysiologische Kaskade** beschreibt eine funktional gestörte oder k
 
 **Ablageort:** Obsidian Vault, Verzeichnis `Kaskaden/`, Dateiname: `Kaskade – [Name].md`
 
-### 2.5 Pathophysiologisches Prozess-Modul (PPM)
+### 2.5 Pathophysiologisches Prozess-Modul (PPM) und MPM
 
 Ein **PPM** ist eine formal beschreibbare **modulare Komposition aus einer oder mehreren Kaskaden**. Es stellt die mechanistisch geschlossene Darstellung eines abgegrenzten Regulationszusammenhangs dar – nicht die Krankheitseinheit selbst.
+
+Ein **MPM (Mechanistic Physiology Model)** ist der mechanistische Modell-Layer innerhalb des PiCA-Rahmenwerks (neben PAO und PCO). Der MPM-Layer bildet die latenten physiologischen Zusammenhänge zwischen Zustandsgrößen, Observables und Symptomen formal ab. PPMs sind die modularen Bausteine des MPM-Layers — jedes PPM beschreibt einen diskreten Regulationszusammenhang, und mehrere PPMs verkoppeln sich zu einem PPM-Netzwerk, das den Fault-Slot eines Illness-Scripts füllt. Der MPM-Layer kann als qualitatives SBML-Modell oder als System von Differentialgleichungen (ODE) formalisiert werden.
 
 Im Unterschied zu einer Kaskade (linear, azyklisch) **darf ein PPM Zyklen enthalten**:
 

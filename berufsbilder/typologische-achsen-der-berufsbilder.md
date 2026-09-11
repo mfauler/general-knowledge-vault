@@ -254,3 +254,118 @@ Dieses Modell ersetzt die sehr vorläufige Modellskizze aus v0.1 und ist auf Gru
 - Anwendung der Profil-Filter auf einzelne PPMs in der PiCA-Wissensbasis
 
 > Hinweis: alle Zuordnungen sind unter Vorbehalt der jeweils aktuellen Rechtslage und der berufspolitischen Entwicklung zu lesen. Die in v0.2 belegten MT-Verortungen ersetzen die hypothetischen Verortungen aus v0.1; sie können bei künftigen Reformschritten (z. B. einer Akademisierung der MT-Berufe in Deutschland, einer Novellierung des MTBG oder einer expliziten Kodifizierung von advanced-practice-Rollen) erneut zu prüfen sein. Die in v0.3 eingeführte konsequente Trennung zwischen Tätigkeitsbegriffen (Vorbefundung, Beurteilung der Qualität der Ergebnisse, Validierung) und Ergebnisbegriff (Fachbefund) folgt der Sprachregelung aus Trias der Befundkategorien Abschnitt 2.4.
+
+
+---
+
+# NACHTRAG v0.4 (2026-07-15) — zur Einarbeitung
+
+> Angehängt statt eingearbeitet, weil der Lesezugriff auf den Vault zum Zeitpunkt der Erstellung ausfiel und der aktuelle Stand des Dokuments nicht geprüft werden konnte. **Achse J gehört in Abschnitt 2 hinter Achse I**, die Tabellenzeile in Abschnitt 3. Nach Einarbeitung ist dieser Nachtrag zu löschen.
+>
+> Herleitung und Belege: MTF – Rechtsrahmen und curriculare Freiheit, dort Abschnitte 3, 5.2 und 7.3–7.4.
+
+## J. Bezugsgröße der Wissensselektion
+
+**Leitfrage**: Worauf wird das bezugswissenschaftliche Grundlagenwissen zurückgebunden — und woran bemisst sich damit need-to-know?
+
+> Die Frage lautet **nicht** „Brauchen die das?" — das ist ohne Bezug unbeantwortbar.
+> Sie lautet: **„Brauchen die das wofür?"**
+
+Need-to-know ist keine Eigenschaft eines Inhalts, sondern eine **Relation zu einer Bezugsgröße**. Ohne definierte Bezugsgröße gibt es keine Selektion, sondern nur Geschmack, Tradition und Verhandlungsmacht im Kollegium. Die Selektionskraft ist **umgekehrt proportional zur Weite der Bezugsgröße**: Bei maximaler Weite („Gesundheitsberuf") ist alles rückgebunden — und damit nichts.
+
+### Ausprägungen
+
+- **normativ definierter Prozess** — die Bezugsgröße steht im Verordnungstext selbst (alle vier MT-Berufe, jeweils verschieden)
+- **formalisiertes Prozessmodell des Berufsverbands** — G-NCP der DA; Total Testing Process der MTL (zusätzlich zum Normtext)
+- **Klassifikationsrahmen als Ordnungsgröße** — ICF/ICF-CY bei der SLT
+- **Situations- und Vigilanzrahmen** — zu erwarten für ATA (perioperativer Verlauf statt Untersuchungsprozess), zu prüfen
+- **diffuses Berufsbild („Gesundheitsberuf")** — **Nullselektion**
+
+### Belegte Verortung: die MTAPrV schneidet je Anlage verschieden zu
+
+Die vier Anlagen der MTAPrV nennen **nicht dieselben** Bezugswissenschaften und **nicht denselben** Zielbegriff der Transferklausel:
+
+| | MTL (Anl. 1) | MTR (Anl. 2) | MTF (Anl. 3) | MTV (Anl. 4) |
+|---|---|---|---|---|
+| Anatomie | **—** | „(Röntgen- und Schnittbild-)" | **„(Patho-)"** | **—** |
+| (Patho-)Biochemie | ✓ | — | — | ✓ |
+| Chemie | ✓ | ✓ | **—** | ✓ |
+| Mathematik | ✓ | **—** | ✓ | ✓ |
+| **Transfer „auf …"** | den **biomedizinischen Analyseprozess** | den **Prozess der Bildgebung / Bestrahlung / nuklearmed. Therapie** | den **funktionsdiagnostischen Prozess** | den **biomedizinischen Analyseprozess** |
+
+Die Differenzierung folgt der epistemologischen Kategorie des jeweiligen Fachbefunds (Achse I, vgl. Trias der Befundkategorien):
+
+- **kompositorisch-stofflich** (MTL, MTV): Biochemie und Chemie ja, **Anatomie gar nicht** — wer stoffliche Zusammensetzung bestimmt, braucht keine Topografie
+- **strukturell-morphologisch** (MTR): Anatomie ja, aber **modalitätsgebunden** — nicht allgemeine Anatomie, sondern Röntgen- und Schnittbildanatomie
+- **funktionell-dynamisch** (MTF): Anatomie, Physiologie, Mathematik ja — **Chemie nein**; wer Antwortdynamik misst, braucht Ableitorte, Erzeugungsmodelle und Signalauswertung, keine Stoffanalytik
+
+> Wäre die Bezugsgröße der Gesundheitsberuf, wären die vier Listen gleich. Sie sind es nicht.
+
+*Vorbehalt: Zwei Auffälligkeiten sprechen gegen eine vollständig durchdachte Systematik — MTR ohne Mathematik ist bei Dosimetrie schwer erklärbar, und bei MTL stehen „Medizin" und „(Patho-)Physiologie" nebeneinander, obwohl Anatomie fehlt. Ein Teil der Differenzierung dürfte redaktionell sein. Die Deutung als Trias-Schnittmuster ist Interpretation; die Differenzierung selbst ist Normtext.*
+
+### Historische Dimension: die Sockel-Logik und ihr Ende
+
+Die „Gesundheitsberuf"-Bezugsgröße ist keine Nachlässigkeit, sondern die **Gründungsidee des MTA-Berufs**:
+
+- **1921**: Der Lette-Verein konstituiert den Beruf über ein für Radiologie *und* Labor **übertragbares Grundwissen**. Übertragbarkeit ist Konstruktionsprinzip, nicht Nebenfolge.
+- **1994**: Die MTA-APrV verankert sie normativ — die Fächer Berufskunde (40), Mathematik (40), Biologie/Ökologie (40), Hygiene (40), Statistik (20), Erste Hilfe (20) und Fachenglisch (40) sind in **allen vier Anlagen stundengleich identisch**. Ein Sockel von **240 Stunden**.
+- **2021/23**: Die MTAPrV beseitigt ihn. Vier getrennte Anlagen, vier Zuschnitte, vier Prozessbegriffe.
+
+Wer heute in Sockel-Kategorien denkt, denkt also **in der Struktur der Vorgängerverordnung** — nicht falsch, sondern historisch.
+
+**Sonderfall MTF**: Sie ist der einzige der vier, der **nicht aus diesem Stamm** kommt. Das MTA-G 1971 kannte nur MTLA, MTRA und VMTA. Die MTF entstand eigenständig in der DDR (Jena ab 1974, Anfang der 1980er sechs Ausbildungseinrichtungen) und im Westen aus landesrechtlichen Spezialausbildungen (neurologisch-otologisch, audiologisch-phoniatrisch). Beleg: **§ 13 MTAG 1993** überführt West-Erlaubnisse nur nach § 1 Nr. 1, 2 und 4 — **Nr. 3 fehlt**; DDR-Erlaubnisse dagegen nach Nr. 1, 2 und 3 — **Nr. 4 fehlt**. Die Anlage 3 MTA-APrV 1994 war damit eine **Einpassung in ein fremdes Schema**, der 240-Stunden-Sockel für die MTF doppelt fremd: historisch und kategorial.
+
+### Der älteste Beleg: das DDR-Curriculum von 1982
+
+Achse J ist keine Lesart des heutigen Normtextes. Sie ist **39 Jahre älter als die MTAPrV** — und im DDR-Curriculum ungleich sichtbarer, weil dort die Bezugsgröße **im Fachnamen** steht statt in einer Transferklausel.
+
+Quelle: *Fachschulberufe, Teil 3* (Zentralstelle für Lehr- und Organisationsmittel des Ministeriums für Hoch- und Fachschulwesen, Zwickau, 1982), referiert bei Seifert (MTA Dialog 02/2019, Langfassung auf dvta.de).
+
+| DDR-Fachrichtung | Befundkategorie | Benennung der naturwissenschaftlichen Grundlagen |
+|---|---|---|
+| MT-Laborassistent | kompositorisch-stofflich | „Mathematik", „Chemie" — **fachsystematisch** |
+| MT-Radiologieassistent | strukturell-morphologisch | „Grundlagen der Mathematik", „Physik" — **fachsystematisch** |
+| **MT-Assistent für Funktionsdiagnostik** | **funktionell-dynamisch** | **„mathematische / chemische / physikalische Grundlagen der Funktionsdiagnostik"** — **funktional** |
+| **Audiologie-Phoniatrie-Assistent** | **funktionell-dynamisch** | **„physikalische Grundlagen der Audiometrie/Phoniatrie"** — **funktional** |
+
+> Genau die beiden **funktionsdiagnostischen** Berufe der DDR hatten funktional benannte Grundlagen. Die stoff- und bildbezogenen nicht.
+
+Der Zusammenhang zwischen Befundkategorie (Achse I) und Bezugsgröße (Achse J) ist damit nicht nur aus der MTAPrV rekonstruierbar, sondern **zweifach unabhängig belegt** — in zwei Rechtssystemen, die voneinander nichts wussten.
+
+Zwei weitere Strukturmerkmale des DDR-Curriculums, die für J relevant sind:
+
+- Ein eigenständiges Fach **„Grundlagen der Funktionsdiagnostik"**, den Organsystemen **vorgelagert**. Die Bezugsgröße war dort nicht nur Selektionsmaßstab, sondern eigener Lehrgegenstand.
+- Konsequente **Doppelung Fachtheorie / Fachmethodik** je Säule (Neuro-Elektro, Atem, Herz-Kreislauf).
+
+**Ein Vorbehalt, der die Achse präzisiert**: Die DDR-MTF hatte „chemische Grundlagen der Funktionsdiagnostik" *und* „Grundlagen der medizinischen Biochemie". Die MTAPrV nennt für MTF **keine Chemie**. Zwei Systeme, beide funktional argumentierend, kommen bei derselben Frage zu entgegengesetzten Antworten (Streitpunkt vermutlich die Blutgasanalyse).
+
+> Die Bezugsgröße **determiniert** die Auswahl nicht. Sie macht sie **begründungspflichtig**.
+
+Das ist die genaue Leistung von Achse J — und zugleich ihre Grenze.
+
+**Die Zwischenzeit 1994–2022**: Die MTA-APrV überschrieb die funktionale Benennung fachsystematisch. Aus „physikalische Grundlagen der Funktionsdiagnostik" wurde „Physik, 120 Stunden, 5.1–5.8: Größen und Einheiten, Mechanik, Wärmelehre, Optik … Grundlagen der Atomphysik". Achse J war für die MTF also **von 1974 bis 1993 besetzt, von 1994 bis 2022 überschrieben und seit 2023 wieder besetzt** — in schwächerer Form als 1982.
+
+### Stellung im Achsengefüge
+
+Achse J liegt **quer** zu F und I und ist deren Bindeglied:
+
+```
+I (Befundkategorie)  →  J (Bezugsgröße)  →  F (Default-Wissenstiefe)
+```
+
+Die Befundkategorie bestimmt, worauf sinnvoll zurückgebunden werden kann. Die Bezugsgröße bestimmt, welches Wissen in welcher Tiefe erforderlich ist. F ist damit nicht unabhängig gesetzt, sondern **Folge** von I über J.
+
+Praktische Konsequenz: Ein Curriculum, das J unbestimmt lässt, kann F nicht begründen — und produziert denselben Grundlagenkanon für MTF, MTR und MTL. Damit begründet es genau die Austauschbarkeit, gegen die die MT-Berufe seit Jahrzehnten anargumentieren. **J ist berufsbildkonstitutiv, nicht bloß didaktisches Hilfsmittel.**
+
+### Zeile für die Vergleichstabelle in Abschnitt 3
+
+| Achse | DA | SLT | MTF | MTR | MTL |
+| --- | --- | --- | --- | --- | --- |
+| J. Bezugsgröße der Wissensselektion | Prozessmodell G-NCP; Ernährungstherapie im Versorgungskontext | ICF/ICF-CY als Ordnungsgröße; Teilhabe als Zielbezug | **funktionsdiagnostischer Prozess** (Anlage 3 KB I lit. a MTAPrV); Bezugswissenschaften ohne Chemie, Anatomie unspezifiziert | **Prozess der Bildgebung, der Bestrahlung, der nuklearmedizinischen Therapie** (Anlage 2 MTAPrV); Anatomie modalitätsgebunden, ohne Mathematik | **biomedizinischer Analyseprozess** (Anlage 1 MTAPrV); ohne Anatomie, mit Biochemie und Chemie; zusätzlich TTP als Prozessmodell |
+
+### Offene Fragen zu Achse J
+
+- [ ] Verortung von ATA: Ist die Bezugsgröße der perioperative Verlauf (Vigilanz und Eskalation) statt eines Untersuchungsprozesses? Die ATA-OTA-APrV kennt keine Bezugswissenschaftsklausel im MTAPrV-Format — zu prüfen, ob ein funktionales Äquivalent existiert.
+- [ ] Verortung von DA und SLT: Beide haben Prozessmodelle bzw. Klassifikationsrahmen, aber **keine normativ gesetzte Bezugsgröße im Verordnungstext**. Ist J bei ihnen verbandlich statt normativ besetzt — und was folgt daraus für die Verbindlichkeit?
+- [ ] Verhältnis zu Achse H: Ist der Klassifikationsrahmen bei der SLT tatsächlich die Bezugsgröße, oder fallen H und J dort nur zusammen?
+- [ ] Ob die Verordnungsbegründung zur MTAPrV (medhochzwei, 2. Aufl. 2024) die berufsspezifische Differenzierung der Bezugswissenschaften ausdrücklich begründet — das würde die Achse von einer Lesart zu einem Befund machen.

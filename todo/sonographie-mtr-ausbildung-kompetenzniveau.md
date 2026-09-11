@@ -28,6 +28,7 @@ tags: [todo, berufsbild, mtr, mtf, sonographie, ultraschall, befundkategorie, tr
 
 > [!info] Ablage
 > Datei liegt im Mirror `general-knowledge-vault/todo/`. Der Mirror wird laut README einseitig aus dem Obsidian-Vault synchronisiert (`/update-claude-web-context`). Die Datei ist in den lokalen Vault (Ordner Todo) zu übernehmen, bei Übernahme ggf. in Vault-Konvention umbenennen (Title Case, Gedankenstrich).
+> Übernommen in den lokalen Vault am 2026-09-11 als `To-Does/ToDo - Sonographie in der MTR-Ausbildung – Bedeutung, Kompetenzniveau und Trias-Einordnung.md` (Doc_gen-Session, Inhalt unverändert). Die Mirror-Datei bleibt bestehen.
 
 ---
 

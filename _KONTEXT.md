@@ -1,6 +1,6 @@
 # _KONTEXT.md — Persönlicher Wissenskontext Michael Fauler
 
-> Generiert: 2026-05-07 | Quelle: Obsidian-Vault (Berufsbilder/, SOFL/, Diagnostik/)
+> Generiert: 2026-05-07, aktualisiert: 2026-09-11 | Quelle: Obsidian-Vault (Berufsbilder/, SOFL/, DA/Diagnostik/)
 > Verwendung: Kontextdatei für Claude.ai Web/Android über `web_fetch`
 
 ---
@@ -8,6 +8,8 @@
 ## Persona
 
 **Michael Fauler** ist Facharzt für Physiologie mit Weiterqualifikation in Datenwissenschaften. Er arbeitet als medizinischer Lehrer im deutschsprachigen Raum, primär für MT-Berufe (MTF, MTR, MTL), zusätzlich für ATA, DA, SLT und Studierende der Humanmedizin. Lehrgebiete: Funktionsdiagnostik, Physiologie, HNO, Neurologie, Statistik/Datenanalyse, Sonographie/Echokardiographie. Didaktische Klammer: SOFL (Störungsbildorientierte Funktionslehre). Projekt-Hauptachse: PiCA (Physiologisch-integrierte Curriculums-Architektur), bestehend aus PPMs, Kaskaden, Illness Scripts und Variablen.
+
+**Status der Konzepte:** Alle hier gespiegelten Dokumente (Berufsbilder, Trias der Befundkategorien, SOFL, PiCA, Typologische Achsen, Rechtsrahmen) sind eigene Entwicklungsarbeiten von Michael Fauler und geben seine Sicht wieder. Sie sind an seiner Institution, der Akademie für Gesundheitsberufe am Universitätsklinikum Ulm, nicht eingeführt oder beschlossen. Eine Besprechungsreihe zur Curriculumplanung der Schulen MTL, MTR und MTF ab September 2026 ist der erste Schritt, diese Sicht zur Diskussion zu stellen und umzusetzen. Wo die Dokumente „vorhanden" oder „umgesetzt" sagen, sind Entwürfe des Verfassers gemeint, nicht der Unterrichtsbetrieb.
 
 ---
 
@@ -78,6 +80,7 @@ Praxisorganisation folgt der Modalität, nicht der epistemologischen Kategorie:
 - fMRT, kardiale MRT, Stress-Perfusions-MRT: modalitätenseitig MTR, epistemologisch funktionell
 - Dynamische Funktionstests im Labor (oGTT, ACTH-Test): modalitätenseitig MTL, epistemologisch funktionell
 - In Skandinavien: funktionelle Bildgebung und Nuklearmedizin der Klinischen Physiologie zugeordnet
+- Sonographie als innerhalb der Modalität gespaltene Kategorie (B-Bild strukturell, Doppler und Echokardiographie funktionell): ausgearbeitet im ToDo „Sonographie in der MTR-Ausbildung" (siehe unten), im Trias-Dokument noch nicht eingearbeitet
 
 ### Ärztliche Diagnose als Synthese
 - Die ärztliche Diagnose ist die Integration aller drei Befundkategorien zu einer kohärenten Krankheitsvorstellung
@@ -120,6 +123,10 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 
 **PPM (Pathophysiologisches Prozess-Modul):** modulare Komposition aus Kaskaden; darf Zyklen enthalten (negativer/positiver Feedback durch Kaskadenverkopplung).
 
+**MPM (Mechanistic Physiology Model):** der mechanistische Modell-Layer des PiCA-Rahmenwerks neben PAO und PCO. Er bildet die latenten physiologischen Zusammenhänge zwischen Zustandsgrößen, Observables und Symptomen formal ab, PPMs sind seine modularen Bausteine (Ergänzung der Fassung vom 2026-05-14).
+
+Weitere Abschnitte der Fassung vom 2026-05-14: Minimalstruktur einer Krankheitsprozessbeschreibung, Krankheitsprozess und mathematische Modellierung, Modellierungsvorschrift aus einer Krankheitsprozessbeschreibung, formale Darstellungslogik für PPM, Abgrenzungen, heuristische Leitregeln, kompakte Arbeits- und Modellierungsdefinition für Skills und Agenten, Kurzbeispiele.
+
 ### Systemtheoretische Abgrenzung
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/systemtheoretische-abgrenzung.md
 
@@ -135,6 +142,29 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 - **Zustandsmerkmale**: Kraft, Beschleunigung, Geschwindigkeit, Position, abgeleitet: Druck, Fluss
 - Variablen können beobachtbar oder latent, real oder virtuell/abstrakt sein
 - **Abstrakte Variablen**: definieren sich über ein Beobachtungsmodell (Messmodell); virtuelle latente Zustandsvariablen ohne reales strukturelles Korrelat im vereinfachenden Modell (z. B. Sollwerte in Ersatzschaltungen)
+
+### Unterrichtsstruktur und Methodik der Krankheitslehre (Herleitung aus SOFL und PiCA)
+**Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/unterrichtsstruktur-und-methodik-der-krankheitslehre.md
+
+Entwurf vom 2026-07-09. Leitet aus SOFL, PiCA und lernpsychologischer Evidenz eine Grundstruktur und Methodik für den Unterricht in der Krankheitslehre der Gesundheitsfachberufe ab (im Dokument genannt: MTF, MTR, ATA und angrenzende Profile).
+
+- **Acht Grundprinzipien**: P1 Modell vor Katalog (Lerngegenstand ist das generative Störungsmodell, nicht die Entitätenliste) · P2 Normalfunktion zuerst (das gesunde Regelkreismodell als Prüfsubstrat für das Bewerten) · P3 Mechanistische Kausalität als Retentionsanker (Befunde werden aus dem gestörten Modell abgeleitet, nicht als Liste gelernt) · P4 Explizite Wissensordnung (Sicherheitskern und Referenzmodell intern, breite nosologische Extension als Werkzeug- und Nachschlagekompetenz) · P5 Geführter Schemaaufbau mit Fading (worked examples, keine ungeleitete Entdeckung bei Novizen) · P6 Exemplarische Verdichtung an wenigen Fokus-Störungsbildern · P7 Konsolidierung durch desirable difficulties (Retrieval, Spacing, Interleaving) · P8 Alignment auf Zielstufe und Rollengrenze (die Handlungsgrenze bestimmt die Tiefe)
+- **Makro-Ebene**: Curriculum-Architektur entlang von Funktionssystemen, spiralförmig und interleaved
+- **Mikro-Ebene**: pro Störungsbild eine Sieben-Schritt-Sequenz auf den PiCA-Layern: 1 Normalfunktion und Regelkreis · 2 Angriffspunkt und Störungsklasse · 3 Mechanistische Folgeableitung (Kaskaden, PPM) · 4 Befund- und Symptomableitung als Outputs des gestörten Modells · 5 Diagnostische Charakterisierung (OPA/EPA, Task Outcome Variable) · 6 Handlung, Sicherheit, Rolle (Sicherheitskern, Eskalation, Handlungsgrenze) · 7 Retrieval und interleaved Transfer
+- **Prüfung und Assessment**: Modellidentifikation prüfen, Miller-Stufen Shows how und Does, Sicherheitskern geschlossen abfragen
+- Instanziierung am Beispiel der obstruktiven Ventilationsstörung, Grenzen und Evidenzstatus ausgewiesen, Quellen evidenzgraduiert
+
+### Wissensordnung unter KI — Need-to-know, Nice-to-know und Taxonomieverlagerung
+**Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/wissensordnung-unter-ki.md
+
+Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft internalisieren muss, wenn Nachschlagewissen jederzeit verfügbar ist.
+
+- **Zwei-Achsen-Modell**: die funktionale Rolle eines Wissensinhalts (Bewertungs-Referenzmodell, Sicherheitskern) ist etwas anderes als seine Extension (breite nosologische Fläche)
+- **Cognitive-Load-Fundierung**: Encapsulation als Kompressionsmechanismus, der explizit erworbenes Kausalwissen voraussetzt
+- **Kriterien**: rezitationspflichtig (need-to-know, intern) sind Referenzmodelle und Sicherheitskern (red flags, kritische Werte), auslagerbar (nice-to-know, extern) sind Einzelfalldetails, seltene Entitäten, nachschlagbare Parameter und breite nosologische Extension. Die Zuordnung ist rollenrelativ: die Handlungsgrenze der Fachkraft gegenüber der ärztlichen Verantwortung definiert die Grenze
+- **Reduktionshebel**: exemplarisches Lernen an Fokusmodellen. Die Verlagerung auf höhere Taxonomieebenen ist Umschichtung, nicht Reduktion
+- **Kognitive Anforderungen**: die höheren Stufen sind nicht per se intelligenzlimitiert, werden aber schwieriger, wenn das Fundament fehlt. Nicht vollständig kompensierbare Restkomponente, sicherheitskritische didaktische Schlussfolgerung
+- Handlungsleitlinien, Bezug zu SOFL und PiCA, Grenzen und offene Fragen, Quellen mit Evidenzgraduierung
 
 ---
 
@@ -171,6 +201,7 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 - **International**: UK BSc Healthcare Science (Cardiac/Respiratory/Sleep/Neurophysiology); USA AAS/BSc + ARRT/ASET-Zertifikate; skandinavische Klinische Physiologie als institutionelle Heimat der funktionellen Befundkategorie
 - **Akademisierungsstand**: Deutschland schulisch; UK und weite Teile Europas BSc-Standard
 - **Didaktische Heimat**: SOFL; Reasoning-Sprache: Sonographic Reasoning Method (Thoirs), ASET-Stufenmodell
+- **Rechtsrahmen der Ausbildung**: eigenes Dokument „MTF — Rechtsrahmen und curriculare Freiheit" (siehe unten)
 
 ### MTR — Medizinische Technolog:in für Radiologie
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-mtr.md
@@ -182,13 +213,15 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 - **Reasoning-Modi**: bild- und mustererkennungsorientiert, anatomisch-topografisch, protokoll- und gerätetechnisch, strahlenphysikalisch; in moderner Bildgebung zunehmend funktionell-physiologisch
 - **Besonderheit Zeitarchitektur**: doppelt — in der Diagnostik punktuell, in der Strahlentherapie längsperspektivisch über Wochen mit täglichen Kontakten
 - **Berufseigene Bewertungstätigkeit**: Beurteilung der Qualität der Ergebnisse (gesetzlich verankert); international PIE/PCE (Preliminary Image Evaluation/Preliminary Clinical Evaluation) und Reporting Radiographer als advanced-practice-Erweiterung
+- **Normativer Keim einer Erkennungs- und Eskalationskompetenz**: MTAPrV Anlage 2, Kompetenzbereich I Nr. 1 b, verlangt, dass MTR diagnostische Abweichungen von Normbefunden erkennen, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen. Im Berufsbild noch nicht eingearbeitet (ToDo „Sonographie in der MTR-Ausbildung", Request vom 2026-09-11)
 - **International**: UK BSc Diagnostic/Therapeutic Radiography (HCPC, SCoR); USA AAS/BSc R.T.(R) + ARRT-Postprimary-Zertifikate; DACH: Österreich und Schweiz vollakademisiert
 - **Reasoning-Modelle**: Lundvall 3-Phasen-Modell (planning, image production, evaluation); dual-process theory mit cognitive continuum; SCMR Levels 1-3
+- **Kompetenzbereiche**: Anlage 2 MTAPrV hat fünf Kompetenzbereiche, Reflexion und berufliches Selbstverständnis stehen dort im Bereich V (bei MTL und MTF im Bereich IV)
 
 ### MTL — Medizinische Technolog:in für Laboratoriumsanalytik
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-mtl.md
 
-- **Leitbild**: Profession der kompositorisch-stofflichen Befundbeschreibung; beantwortet die Frage "Was ist in welcher Menge in der Probe?"; 60-70% aller medizinischen Diagnosen basieren auf Laborbefunden
+- **Leitbild**: Profession der kompositorisch-stofflichen Befundbeschreibung; beantwortet die Frage "Was ist in welcher Menge in der Probe?". Die verbreitete Angabe, 60 bis 70 Prozent aller medizinischen Diagnosen beruhten auf Laborbefunden, geht auf Forsman (1996) zurück und ist nicht belastbar (Prüfung 2026-09-11, Korrektur im Berufsbild angefragt)
 - **Befundkategorie**: kompositorisch-stofflich im Idealtyp; dynamische Funktionstests (oGTT, ACTH-Test, Wasserdeprivationstest) als kategoriale Hybridität; HbA1c und integrative Parameter als Sonderfall der Zeitintegration
 - **Gesetzliche Grundlage**: MTBG § 5 Abs. 1; RiliBÄK (verpflichtend über MPBetreibV); DIN EN ISO 15189 als Goldstandard; Transfusionsgesetz, Infektionsschutzgesetz, Gendiagnostikgesetz
 - **Bereiche**: Klinische Chemie, Hämatologie, Hämostaseologie, Immunhämatologie/Transfusion, Mikrobiologie, Virologie, Histologie, Zytologie, Immunologie, Molekularbiologie (PCR, NGS), Toxikologie, Durchflusszytometrie
@@ -236,7 +269,8 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 
 ### Gemeinsame Befunde der MT-Familie
 - Alle drei Berufe im MTBG mit gesetzlich verankerter berufseigener Bewertungstätigkeit
-- 3-jährige schulische Ausbildung, ≥ 4600 Stunden (2600 Theorie + 2000 Praxis)
+- 3-jährige schulische Ausbildung, 4600 Stunden (MTL und MTR: 2600 Unterricht plus 2000 praktische Ausbildung, MTF: 2400 plus 2200, Anlagen 5 und 6 MTAPrV)
+- Praxisanleitung mindestens 15 Prozent der praktischen Ausbildung (§ 19 Abs. 2 MTBG), die Länder dürfen bis Ende 2030 auf mindestens 10 Prozent absenken. Praxisanleitende brauchen eine berufspädagogische Zusatzqualifikation von 300 Stunden (§ 8 MTAPrV). Die Synthese und die Berufsbilder formulieren die Regel derzeit verdreht („Übergang von 10 auf 15 Prozent bis 2030"), Korrektur angefragt 2026-09-11
 - Akademisierungsrückstand: Deutschland einziges DACH-Land mit schulischer Ausbildung in allen drei Profilen
 - Konsistente didaktische Lücke: kein etabliertes berufseigenes Reasoning-Modell in Deutschland (MTL: TTP als Ausnahme)
 
@@ -277,6 +311,33 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 | F. Default-Wissenstiefe | Organsystem funktionell | Organ/System funktionell | Organ/Organsystem funktionell | Anatomie+Bildmorphologie+Strahlenphysik | Molekül, Zelle, Stoffwechsel | Physiologie+Pharmakologie (Anästhesie) |
 | G. Reasoning-Modus | prozess-, beziehungsorientiert | prozess-, kommunikativ | signal-messwertorientiert; regelkreisbasiert | bild-mustererkennend; anatomisch; strahlenphysikalisch | präanalytisch; analytisch-methodisch; statistisch-qualitätsgesichert | vigilanz-mustererkennend; antizipativ; pharmakodynamisch |
 | I. Befundkategorie | Therapieberuf | Therapieberuf | funktionell-dynamisch | strukturell-morphologisch (Hybridfelder) | kompositorisch-stofflich (Hybridfelder) | nicht Teil der Trias; anschlussfähig an funktionell-dynamisch |
+| J. Bezugsgröße der Wissensselektion | Prozessmodell G-NCP; Ernährungstherapie im Versorgungskontext | ICF/ICF-CY als Ordnungsgröße; Teilhabe als Zielbezug | funktionsdiagnostischer Prozess (Anlage 3 MTAPrV); Bezugswissenschaften ohne Chemie | Prozess der Bildgebung, der Bestrahlung, der nuklearmedizinischen Therapie (Anlage 2); Anatomie modalitätsgebunden, ohne Mathematik | biomedizinischer Analyseprozess (Anlage 1); ohne Anatomie in der Analytik, mit Biochemie und Chemie; TTP als Prozessmodell | offen (Nachtrag: perioperativer Verlauf als Kandidat) |
+
+### Nachtrag Achse J — Bezugsgröße der Wissensselektion (v0.4, 2026-07-15, im Vault noch als Nachtrag geführt)
+- Leitfrage: Worauf wird das bezugswissenschaftliche Grundlagenwissen zurückgebunden? Nicht „Brauchen die das?", sondern „Brauchen die das wofür?"
+- Need-to-know ist keine Eigenschaft eines Inhalts, sondern eine Relation zu einer Bezugsgröße. Die Selektionskraft ist umgekehrt proportional zur Weite der Bezugsgröße: bei „Gesundheitsberuf" als Bezug ist alles rückgebunden und damit nichts
+- Belegte Verortung: die MTAPrV setzt die Bezugsgröße im Verordnungstext selbst und schneidet die Bezugswissenschaften je Anlage verschieden zu (biomedizinischer Analyseprozess, Prozess der Bildgebung, funktionsdiagnostischer Prozess). Wäre die Bezugsgröße der Gesundheitsberuf, wären die Listen gleich
+- Präzisierung 2026-09-11: „MTL ohne Anatomie" gilt für die Analytik (Anlage 1 I.1), nicht für die Präparatetechnik (Anlage 1 I.2.a nennt anatomisch-pathologisches Wissen als eigenes Wissen)
+- Historisch: das DDR-Curriculum der MTF von 1982 benannte die Grundlagenfächer bereits funktional (eigenes Fach „Grundlagen der Funktionsdiagnostik", den Organsystemen vorgelagert). Die Bezugsgrößen-Logik ist damit älter als die MTAPrV
+- Stellung im Achsengefüge: I (Befundkategorie) → J (Bezugsgröße) → F (Default-Wissenstiefe). Ein Curriculum, das J unbestimmt lässt, kann F nicht begründen und produziert denselben Grundlagenkanon für MTF, MTR und MTL
+- Offen: Verortung von ATA sowie von DA und SLT (dort verbandlich, nicht normativ gesetzt), Verhältnis zu Achse H
+
+---
+
+## MTF — Rechtsrahmen und curriculare Freiheit (v0.5, 2026-07-15)
+**Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/mtf-rechtsrahmen-und-curriculare-freiheit.md
+
+Kernbefund (Abschnitt 1 des Dokuments):
+- Das geltende Recht (MTBG, MTAPrV) kennt keine Unterrichtsfächer, keine Fachstundenzahlen und keine Fachnoten. Der Fächerkanon der MTA-APrV 1994 ist ersatzlos durch Kompetenzbereiche ersetzt
+- Physik, Anatomie, Physiologie und Krankheitslehre existieren nur noch als Bezugswissenschaften in einer einzigen Klausel (Anlage 3 MTAPrV, Kompetenzbereich I lit. a)
+- Die Norm fordert die Rückbindung an den funktionsdiagnostischen Prozess, sie leistet sie nicht
+- Die Weite der Bezugsgröße entscheidet über die Selektionskraft (Achse J)
+- Der Block „Grundlagen plus Fachdiagnostik" ist praktisch unverändert groß. Die Reform hat nicht gekürzt, sondern entgrenzt
+- Die Bezugswissenschaften sind in den vier Anlagen berufsspezifisch verschieden geschnitten
+- Die MTF stammt nicht aus dem gemeinsamen Stamm von 1921, sondern aus der DDR, deren Curriculum von 1982 die Grundlagenfächer funktional benannte
+- Ein bundesweiter MTF-Lehrplan existiert nicht. Baden-Württemberg hat keine Vorgabe, Sachsen eine lernfeldstrukturierte Stundentafel
+- Weitere Abschnitte: Rechtsquellen und Fundstellen, historische Genese (von einem Beruf zu vier Berufen), Umstellung Fächerkanon zu Kompetenzbereichen, Mapping alt zu neu, Landesebene, Statement zur Curriculumplanung in den Grundlagenfächern, Verankerungslogik je Grundlagenfach, offene Punkte, Quellenlage und Evidenzgrad
+- Korrekturhinweis (2026-09-11, Request offen): die Tabelle in Abschnitt 4 zitiert für § 7 Abs. 3 MTAPrV die vom Bundesrat gestrichene Entwurfsfassung („Einzelnoten der Lernbereiche"). Geltend ist: „Das Nähere zur Bildung der Jahresnoten regeln die Länder"
 
 ---
 
@@ -290,7 +351,8 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 - DA: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-da.md
 - SLT: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-slt.md
 - MT-Familie Synthese: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/mt-familie-synthese.md
-- Typologische Achsen: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/typologische-achsen-der-berufsbilder.md
+- Typologische Achsen (mit Nachtrag J): https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/typologische-achsen-der-berufsbilder.md
+- MTF — Rechtsrahmen und curriculare Freiheit: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/mtf-rechtsrahmen-und-curriculare-freiheit.md
 - Ausbildungsgang-spezifische Dokumenterstellung: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/ausbildungsgang-spezifische-dokumenterstellung.md
 - Template: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-template.md
 
@@ -299,11 +361,12 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 - Krankheitsprozess Definition: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/krankheitsprozess-definition.md
 - Systemtheoretische Abgrenzung (funktionell/strukturell/psychogen): https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/systemtheoretische-abgrenzung.md
 - Variablen in physiologischen Systemen: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/variablen-in-physiologischen-systemen.md
+- Unterrichtsstruktur und Methodik der Krankheitslehre: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/unterrichtsstruktur-und-methodik-der-krankheitslehre.md
+- Wissensordnung unter KI: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/wissensordnung-unter-ki.md
 
 ### Diagnostik
 - Fundamentale Ansätze der Diagnostik: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/diagnostik/fundamentale-ansaetze-der-diagnostik.md
 - Funktionsorientierte Medizin: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/diagnostik/funktionsorientierte-medizin.md
-
 
 ### PiCA-Projektregister
 - PiCA-TODO-Register (offene Aufgaben; migriert ins PiCA-Repo): https://raw.githubusercontent.com/mfauler/pica-knowledge-base/main/todos/README.md
@@ -311,8 +374,9 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 ### Klinik
 - DD posttraumatischer Kopfschmerz, Schwindel, Vertikalnystagmus: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/klinik/dd-posttraumatischer-kopfschmerz-schwindel-vertikalnystagmus.md
 
-### Todo (Vault, offen)
-- Sonographie in der MTR-Ausbildung — Bedeutung, Kompetenzniveau, Trias-Einordnung (Textbausteine für Berufsbild – MTR und Trias Abschnitt 5; 2026-09-02): https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/todo/sonographie-mtr-ausbildung-kompetenzniveau.md
+### Todo
+- Sonographie in der MTR-Ausbildung — Bedeutung, Kompetenzniveau, Trias-Einordnung (Textbausteine für Berufsbild – MTR und Trias Abschnitt 5; 2026-09-02, am 2026-09-11 in den Vault-Ordner To-Does übernommen, Status offen): https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/todo/sonographie-mtr-ausbildung-kompetenzniveau.md
+
 ---
 
-*Generiert von /update-claude-web-context am 2026-05-07*
+*Generiert von /update-claude-web-context am 2026-05-07, aktualisiert am 2026-09-11 aus der Doc_gen-Session nach demselben Verfahren (Abgleich aller drei Vault-Ordner, neue Volltexte, Statushinweis, Korrekturhinweise zu offenen Requests)*

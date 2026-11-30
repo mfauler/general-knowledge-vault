@@ -1,6 +1,6 @@
 # _KONTEXT.md — Persönlicher Wissenskontext Michael Fauler
 
-> Generiert: 2026-05-07, aktualisiert: 2026-09-11 | Quelle: Obsidian-Vault (Berufsbilder/, SOFL/, DA/Diagnostik/)
+> Generiert: 2026-05-07, aktualisiert: 2026-11-30 | Quelle: Obsidian-Vault (Berufsbilder/, SOFL/, DA/Diagnostik/)
 > Verwendung: Kontextdatei für Claude.ai Web/Android über `web_fetch`
 
 ---
@@ -38,6 +38,10 @@ Konsistent in allen Berufsbild-Dokumenten:
 - **Trias-Vollform (kurz)**: "struktureller / kompositorischer / funktioneller Fachbefund"
 - **Trias-Vollform (präzise)**: "strukturell-morphologischer / kompositorisch-stofflicher / funktionell-dynamischer Fachbefund"
 - Trennung Tätigkeit ↔ Ergebnis: Vorbefundung (MTF-Tätigkeit) → funktioneller Fachbefund (Ergebnis)
+- **Validierung** (MTL, § 5 Abs. 1 MTBG) ist gestuft: technische und biomedizinische Validation sind MTL-Aufgabe und enden mit der Freigabe des Laborberichts (Anlage 1 I.1.j MTAPrV), die klinische Validation ist ärztlich
+- Zwei Begriffsregeln seit 2026-10-25, festgelegt in § 3 des Eingangsmoduls zur Fragestellung; sie gelten dort und im Prüfprotokoll der MTF, die Verfahren-Regel auch in Abschnitt 6.1 der MT-Familie-Synthese:
+  - **Vorbefund** bleibt der Vorbefundung der MTF vorbehalten (Anlage 3 MTAPrV, Kompetenzbereich I lit. m); der Befund einer früheren Untersuchung heißt **früherer Befund**
+  - **Verfahren** entfällt alleinstehend. Gemeint ist die **Untersuchung** (was angefordert, durchgeführt und befundet wird), die **Messung** (der einzelne Messvorgang) oder die **Untersuchungsmethode** (Prinzip und Grenzen); in festen Namen und Normzitaten bleibt „Verfahren“ stehen
 
 ---
 
@@ -113,7 +117,7 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 
 **Vier Klassen krankheitsprozesshafter Veränderungen:**
 - Klasse 1 — Struktur- oder Topologieänderung: neue/entfallende Prozesseinheiten oder Kopplungen (Embolus, Tumor, Denervierung, Shunt, Barrierebruch)
-- Klasse 2 — Parametrische/adaptive Veränderung: Compliance-, Leitfähigkeits-, Fibrose-, Hypertrophie-Änderungen; chronisches Remodeling
+- Klasse 2 — Parametrische/adaptive Veränderung: Compliance-, Leitfähigkeits-, Fibrose-, Hypertrophie-Änderungen; chronisches Remodeling. Zwei Wege (Abschnitt 4.2, seit 2026-10-25): strukturell getragen (materieller Umbau) oder erlernt (dauerhaft verschobene Gewichtung, Erwartung oder Sollwert); die Grenze zu Klasse 3 ist zeitlich (an die auslösende Lage gebunden = Klasse 3, dauerhaft eingeschliffen = Klasse 2); nur die strukturell getragene Form heißt organisch
 - Klasse 3 — Betriebsregime-/Inputänderung: akuter Stress, Hypoxie, Volumenmangel, veränderte Sollwerte; keine primäre Strukturänderung
 - Klasse 4 — Attraktor-/Regime-/Stabilitätswechsel: epileptische Anfälle, Rhythmusstörungen, paroxysmale Episoden, pathologische Grenzzyklen
 
@@ -125,15 +129,17 @@ so verändern, dass pathologische Zustände, klinisch relevante Störungsbilder,
 
 **MPM (Mechanistic Physiology Model):** der mechanistische Modell-Layer des PiCA-Rahmenwerks neben PAO und PCO. Er bildet die latenten physiologischen Zusammenhänge zwischen Zustandsgrößen, Observables und Symptomen formal ab, PPMs sind seine modularen Bausteine (Ergänzung der Fassung vom 2026-05-14).
 
-Weitere Abschnitte der Fassung vom 2026-05-14: Minimalstruktur einer Krankheitsprozessbeschreibung, Krankheitsprozess und mathematische Modellierung, Modellierungsvorschrift aus einer Krankheitsprozessbeschreibung, formale Darstellungslogik für PPM, Abgrenzungen, heuristische Leitregeln, kompakte Arbeits- und Modellierungsdefinition für Skills und Agenten, Kurzbeispiele.
+Weitere Abschnitte der Fassung vom 2026-05-14: Minimalstruktur einer Krankheitsprozessbeschreibung, Krankheitsprozess und mathematische Modellierung, Modellierungsvorschrift aus einer Krankheitsprozessbeschreibung, formale Darstellungslogik für PPM, Abgrenzungen, heuristische Leitregeln, kompakte Arbeits- und Modellierungsdefinition für Skills und Agenten, Kurzbeispiele. Abschnitt „Stand und Änderungen“ seit 2026-10-25.
 
 ### Systemtheoretische Abgrenzung
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/systemtheoretische-abgrenzung.md
 
-- **Strukturelle Störungen**: primär Klasse-1- und Klasse-2-Prozesse (Topologie-/Parameteränderung)
+- **Strukturelle (organische) Störungen**: primär Klasse-1-Prozesse und strukturell getragene Klasse-2-Prozesse; eine erlernte Parameteränderung ist Klasse 2, aber nicht organisch (seit 2026-10-25, vorher galt Klasse 2 insgesamt als organisch)
 - **Funktionelle Störungen**: primär Klasse-3- und Klasse-4-Prozesse (Betriebsregime, Attraktorwechsel); "funktionell" ≠ "ohne biologische Grundlage", sondern: primär durch Zustandsdynamik, Regulation oder Attraktorwechsel erklärbar ohne primäre Strukturreorganisation
 - **Psychogene Störungen**: Unterform funktioneller Störungen des Gehirns, bei der interne Repräsentations-, Bewertungs- und Wahrnehmungsprozesse pathogen wirksam werden (Klasse 3 oder 4 im neuronalen Funktionssystem)
 - **Übergänge**: primär funktionell → sekundär strukturell (chronische Überlastung → Remodeling); primär strukturell → sekundär funktionell (Narbe → Arrhythmieneigung)
+- **Modellbegriff und klinischer Begriff „funktionell“ sind nicht deckungsgleich** (seit 2026-10-25): Der epileptische Anfall ist im Modell funktionell (Klasse 4), klinisch nicht; der funktionelle (dissoziative) Anfall ist beides. In der Modellierung gilt der Modellbegriff, in klinischer Bezeichnung, Fachbefund und Unterricht über Krankheitsbilder der klinische; wo beide vorkommen, wird gesagt, welcher gemeint ist
+- **„psychogen“** bleibt Modellkategorie (interne Repräsentations-, Vorhersage-, Bewertungs- und Kontrollprozesse kausal zentral), wird aber nicht als klinische Bezeichnung verwendet; Bezug ist die DGN-Leitlinie Funktionelle Bewegungsstörungen (AWMF 030/148, Empfehlung 13), im Dokument als nicht am Volltext geprüft gekennzeichnet
 
 ### Variablen in physiologischen Systemen
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/variablen-in-physiologischen-systemen.md
@@ -146,7 +152,7 @@ Weitere Abschnitte der Fassung vom 2026-05-14: Minimalstruktur einer Krankheitsp
 ### Unterrichtsstruktur und Methodik der Krankheitslehre (Herleitung aus SOFL und PiCA)
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/unterrichtsstruktur-und-methodik-der-krankheitslehre.md
 
-Entwurf vom 2026-07-09. Leitet aus SOFL, PiCA und lernpsychologischer Evidenz eine Grundstruktur und Methodik für den Unterricht in der Krankheitslehre der Gesundheitsfachberufe ab (im Dokument genannt: MTF, MTR, ATA und angrenzende Profile).
+Entwurf vom 2026-07-09. Leitet aus SOFL, PiCA und lernpsychologischer Evidenz eine Grundstruktur und Methodik für den Unterricht in der Krankheitslehre der Gesundheitsfachberufe ab (im Dokument genannt: MTF, MTR, MTL, ATA und angrenzende Profile; MTL seit 2026-09-17). Die Prinzipien gelten für alle drei MT-Schulen; die Operationalisierung für die kompositorisch-stoffliche Befundkategorie der MTL (Störungsbild auf der Probenebene, Total Testing Process als Prozessmodell) ist noch zu schaffen.
 
 - **Acht Grundprinzipien**: P1 Modell vor Katalog (Lerngegenstand ist das generative Störungsmodell, nicht die Entitätenliste) · P2 Normalfunktion zuerst (das gesunde Regelkreismodell als Prüfsubstrat für das Bewerten) · P3 Mechanistische Kausalität als Retentionsanker (Befunde werden aus dem gestörten Modell abgeleitet, nicht als Liste gelernt) · P4 Explizite Wissensordnung (Sicherheitskern und Referenzmodell intern, breite nosologische Extension als Werkzeug- und Nachschlagekompetenz) · P5 Geführter Schemaaufbau mit Fading (worked examples, keine ungeleitete Entdeckung bei Novizen) · P6 Exemplarische Verdichtung an wenigen Fokus-Störungsbildern · P7 Konsolidierung durch desirable difficulties (Retrieval, Spacing, Interleaving) · P8 Alignment auf Zielstufe und Rollengrenze (die Handlungsgrenze bestimmt die Tiefe)
 - **Makro-Ebene**: Curriculum-Architektur entlang von Funktionssystemen, spiralförmig und interleaved
@@ -157,7 +163,7 @@ Entwurf vom 2026-07-09. Leitet aus SOFL, PiCA und lernpsychologischer Evidenz ei
 ### Wissensordnung unter KI — Need-to-know, Nice-to-know und Taxonomieverlagerung
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/wissensordnung-unter-ki.md
 
-Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft internalisieren muss, wenn Nachschlagewissen jederzeit verfügbar ist.
+Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft internalisieren muss, wenn Nachschlagewissen jederzeit verfügbar ist. Geltungsbereich seit 2026-09-17 MTF, MTR, MTL und ATA, für die MTL mit demselben Vorbehalt wie bei der Unterrichtsstruktur.
 
 - **Zwei-Achsen-Modell**: die funktionale Rolle eines Wissensinhalts (Bewertungs-Referenzmodell, Sicherheitskern) ist etwas anderes als seine Extension (breite nosologische Fläche)
 - **Cognitive-Load-Fundierung**: Encapsulation als Kompressionsmechanismus, der explizit erworbenes Kausalwissen voraussetzt
@@ -165,6 +171,20 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 - **Reduktionshebel**: exemplarisches Lernen an Fokusmodellen. Die Verlagerung auf höhere Taxonomieebenen ist Umschichtung, nicht Reduktion
 - **Kognitive Anforderungen**: die höheren Stufen sind nicht per se intelligenzlimitiert, werden aber schwieriger, wenn das Fundament fehlt. Nicht vollständig kompensierbare Restkomponente, sicherheitskritische didaktische Schlussfolgerung
 - Handlungsleitlinien, Bezug zu SOFL und PiCA, Grenzen und offene Fragen, Quellen mit Evidenzgraduierung
+
+### Fragestellung an die Funktionsdiagnostik — Eingangsmodul zum Prüfprotokoll (v0.3, 2026-10-25)
+**Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/fragestellung-an-die-funktionsdiagnostik.md
+
+Legt fest, wann eine Fragestellung an die Funktionsdiagnostik korrekt ist und wie die MTF eine Anforderung in eine Funktionsfrage übersetzt. Gestaltet Phase 1 (Auftragsverstehen) und den Prüfpunkt „passt die Untersuchung zur Fragestellung“ der Phase 2 des 6-Phasen-Modells aus. Grundlagenkurs, Neurologie und HNO der MTF sollen sich an seinen Begriffen ausrichten.
+
+- **Kernaussage**: Korrekt ist eine Fragestellung, deren vollständige Antwort ein kategorial reiner funktioneller Fachbefund sein kann. Der Zweck darf nosologisch sein (§ 5 Abs. 5 MTBG); korrekt heißt „in eine Funktionsfrage übersetzbar“, nicht „ohne Verdachtsdiagnose“
+- **Zwei Ebenen**: Ebene 1, Zweck der klinischen Frage (ärztlich): Klärung eines Verdachts, Nachweis ohne Beschwerden, Verlauf, Prognose, Ausgangsbefund und Begutachtung. Der Zweck legt den Bezug fest; die Dringlichkeit folgt aus der klinischen Lage, nicht aus dem Zweck; die Therapiefrage ist kein eigener Zweck. Ebene 2, Merkmale der Funktionsfrage (Beschreibung des Störungsbilds, beantwortet vom Fachbefund): Funktionssystem, Ort, Art, Ausmaß, Zeitverhalten, Bezug, Untersuchungsmethode
+- **Stehende Fragen**, die jede Untersuchung beantwortet, auch ohne Anforderung: Sicherheit (Warnzeichen erkennen und melden, eine laufende Provokation sofort beenden; die Bewertung ist ärztlich) und Messqualität (vollständig MTF)
+- **Lesart als Systemidentifikation**: Funktionssystem und Art entsprechen der Modellstruktur, Ort und Ausmaß der Parameterschätzung, Zeitverhalten unter Provokation der Versuchsplanung, Untersuchungsmethode dem Messmodell
+- Weitere Abschnitte: Kriterien einer korrekten Fragestellung, Übersetzung typischer Anforderungen, Ablauf des Auftragsverstehens, Muster einer vollständigen Anforderung, didaktische Umsetzung, offene Fragen
+
+### Prüfprotokoll zur modellbasierten Plausibilitätskontrolle in der MTF-Funktionsdiagnostik (v0.9, 2026-10-25)
+Nicht im Spiegel enthalten (Stand 2026-11-30), weil das Dokument aus einem Ausbildungsfall abgeleitet ist und Fallmaterial wiedergibt. Inhalt laut Gliederung: Notwendigkeit (rechtlicher Auftrag, Erkenntnistheorie, Patientensicherheit, Messqualität, didaktische Lücke), Designprinzipien, Architektur in Stufen mit Bewertungsskala und Bezug zum 6-Phasen-Modell, Module Widerspruchsroutine, Erwartungsmatrix und Signalprüfung am Beispiel ENG, Anwendungsbeispiel Lagerungsprüfung bei Verdacht auf BPLS. Das Eingangsmodul ist sein Eingang: Aus der Funktionsfrage baut Stufe 0 den Erwartungsraum.
 
 ---
 
@@ -202,6 +222,8 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 - **Akademisierungsstand**: Deutschland schulisch; UK und weite Teile Europas BSc-Standard
 - **Didaktische Heimat**: SOFL; Reasoning-Sprache: Sonographic Reasoning Method (Thoirs), ASET-Stufenmodell
 - **Rechtsrahmen der Ausbildung**: eigenes Dokument „MTF — Rechtsrahmen und curriculare Freiheit" (siehe unten)
+- **Konzeptmodule**: Eingangsmodul zur Fragestellung (v0.3) und Prüfprotokoll zur modellbasierten Plausibilitätskontrolle (v0.9), siehe SOFL
+- **Berufliche Sozialisation**: Bezugsdokument „Berufssozialisation in der MT-Familie" (siehe unten), gilt ebenso für MTR und MTL
 
 ### MTR — Medizinische Technolog:in für Radiologie
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-mtr.md
@@ -213,7 +235,7 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 - **Reasoning-Modi**: bild- und mustererkennungsorientiert, anatomisch-topografisch, protokoll- und gerätetechnisch, strahlenphysikalisch; in moderner Bildgebung zunehmend funktionell-physiologisch
 - **Besonderheit Zeitarchitektur**: doppelt — in der Diagnostik punktuell, in der Strahlentherapie längsperspektivisch über Wochen mit täglichen Kontakten
 - **Berufseigene Bewertungstätigkeit**: Beurteilung der Qualität der Ergebnisse (gesetzlich verankert); international PIE/PCE (Preliminary Image Evaluation/Preliminary Clinical Evaluation) und Reporting Radiographer als advanced-practice-Erweiterung
-- **Normativer Keim einer Erkennungs- und Eskalationskompetenz**: MTAPrV Anlage 2, Kompetenzbereich I Nr. 1 b, verlangt, dass MTR diagnostische Abweichungen von Normbefunden erkennen, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen. Im Berufsbild noch nicht eingearbeitet (ToDo „Sonographie in der MTR-Ausbildung", Request vom 2026-09-11)
+- **Normativer Keim einer Erkennungs- und Eskalationskompetenz**: MTAPrV Anlage 2, Kompetenzbereich I Nr. 1 b, verlangt, dass MTR diagnostische Abweichungen von Normbefunden erkennen, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen. Seit v0.3 (2026-09-16) im Berufsbild eingearbeitet, als Erkennungs- und Eskalationskompetenz unterhalb der Vorbefundung, nicht als Befundungskompetenz. Die Sonographie-Bausteine des ToDos „Sonographie in der MTR-Ausbildung" (siehe unten) sind noch nicht eingearbeitet
 - **International**: UK BSc Diagnostic/Therapeutic Radiography (HCPC, SCoR); USA AAS/BSc R.T.(R) + ARRT-Postprimary-Zertifikate; DACH: Österreich und Schweiz vollakademisiert
 - **Reasoning-Modelle**: Lundvall 3-Phasen-Modell (planning, image production, evaluation); dual-process theory mit cognitive continuum; SCMR Levels 1-3
 - **Kompetenzbereiche**: Anlage 2 MTAPrV hat fünf Kompetenzbereiche, Reflexion und berufliches Selbstverständnis stehen dort im Bereich V (bei MTL und MTF im Bereich IV)
@@ -221,12 +243,12 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 ### MTL — Medizinische Technolog:in für Laboratoriumsanalytik
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-mtl.md
 
-- **Leitbild**: Profession der kompositorisch-stofflichen Befundbeschreibung; beantwortet die Frage "Was ist in welcher Menge in der Probe?". Die verbreitete Angabe, 60 bis 70 Prozent aller medizinischen Diagnosen beruhten auf Laborbefunden, geht auf Forsman (1996) zurück und ist nicht belastbar (Prüfung 2026-09-11, Korrektur im Berufsbild angefragt)
+- **Leitbild**: Profession der kompositorisch-stofflichen Befundbeschreibung; beantwortet die Frage "Was ist in welcher Menge in der Probe?". Die verbreitete Angabe, 60 bis 70 Prozent aller medizinischen Diagnosen beruhten auf Laborbefunden, geht auf Forsman (1996) zurück und ist nicht belastbar (im Berufsbild seit v0.3 so gekennzeichnet: Forsman führt keine Daten an, spätere Untersuchungen streuen je nach Definition zwischen etwa 35 und 66 Prozent)
 - **Befundkategorie**: kompositorisch-stofflich im Idealtyp; dynamische Funktionstests (oGTT, ACTH-Test, Wasserdeprivationstest) als kategoriale Hybridität; HbA1c und integrative Parameter als Sonderfall der Zeitintegration
 - **Gesetzliche Grundlage**: MTBG § 5 Abs. 1; RiliBÄK (verpflichtend über MPBetreibV); DIN EN ISO 15189 als Goldstandard; Transfusionsgesetz, Infektionsschutzgesetz, Gendiagnostikgesetz
 - **Bereiche**: Klinische Chemie, Hämatologie, Hämostaseologie, Immunhämatologie/Transfusion, Mikrobiologie, Virologie, Histologie, Zytologie, Immunologie, Molekularbiologie (PCR, NGS), Toxikologie, Durchflusszytometrie
 - **Reasoning-Modi**: präanalytisch-plausibilisierend (häufigste Fehlerquelle 60-70%), analytisch-methodisch, postanalytisch-pattern-matching, mikroskopisch-mustererkennend, statistisch-qualitätsgesichert (Levey-Jennings, Westgard, Sigma)
-- **Berufseigene Bewertungstätigkeit**: technische Validation (Begriffsabgrenzung nach Kachler/Halle: technische Validation als MTL-Aufgabe ↔ biomedizinische/klinische Validation als ärztliche Aufgabe); Ergebnis: kompositorischer Fachbefund
+- **Berufseigene Bewertungstätigkeit**: Validierung (§ 5 Abs. 1 MTBG), gestuft in technische Validation (methodische Ebene) und biomedizinische Validation (Longitudinal- und Transversalbeurteilung unter Berücksichtigung des Patientenstatus); beide sind MTL-Aufgabe bis zur Freigabe des Laborberichts (Anlage 1 I.1.j MTAPrV; Kachler, MTA Dialog 2006), die klinische Validation ist ärztlich; Ergebnis: kompositorischer Fachbefund. Korrigiert in v0.3 (2026-09-16): v0.2 hatte die biomedizinische Validation der ärztlichen Seite zugeschrieben
 - **International**: UK BSc Biomedical Science (HCPC, IBMS) + IBMS Specialist Diplomas; USA BSc MLS (NAACLS, ASCP) + ASCP Specialist-Zertifikate; DACH: Österreich und Schweiz vollakademisiert; CLIA-Komplexitätsmodell USA
 - **Reasoning-Modelle**: Total Testing Process (TTP) nach Lundberg/Plebani ("brain-to-brain loop"), in ISO 15189 verbindlich verankert; statistisch-qualitätsgesicherte Reasoning-Sprache (Westgard, Six Sigma)
 - **Besonderheit**: Kein direkter Patientenkontakt; "Patient hinter der Probe" als didaktische Grundhaltung
@@ -249,7 +271,9 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 
 - **Leitbild**: therapeutisch tätiger Gesundheitsfachberuf für Ernährungstherapie und Ernährungsprävention; älteste therapeutische Profession dieser Gruppe in Deutschland; Selbstverständnis als Therapeut:in, nicht als Berater:in
 - **Gesetzliche Grundlage**: Diätassistentengesetz (DiätAssG) 1994; eigenverantwortliche Ernährungstherapie auf ärztliche Anordnung; G-BA Heilmittel-Richtlinie
-- **Reasoning-Modell**: German-Nutrition Care Process (G-NCP), VDD-Manual 2015, seit 2017 verbindlich; 5 Schritte: Ernährungsassessment → Ernährungsdiagnose (PESR-Format: Problem, Ätiologie, Symptome/Zeichen, Reaktion) → Planung → Durchführung → Evaluation (mit Re-Assessment)
+- **Reasoning-Modell**: German-Nutrition Care Process (G-NCP), VDD-Manual 2015, seit 2017 verbindlich; 5 Schritte: Ernährungsassessment → Ernährungsdiagnose (PESR-Format: Problem, Ätiologie, Symptome/Zeichen, Ressourcen, förderliche R+ und hemmende R−) → Planung → Durchführung → Evaluation (mit Re-Assessment). Korrigiert in v0.2 (2026-11-30): Bis dahin stand für das R „Reaktion“; dafür fand sich kein Beleg, Hager et al. 2018 und Köpcke 2022 lösen es als Ressourcen auf
+- **Ressourcen im PESR-Format**: Eigenschaften, Kräfte, Möglichkeiten und Fähigkeiten der Person oder ihres Umfelds, die die Bewältigung des Ernährungsproblems beeinflussen können. Besonderheit des G-NCP: Die Ernährungsdiagnose des NCP (USA) und des britischen Modells führt keine Ressourcen
+- **Wissenstiefe**: Funktionsblock-Sicht als Default („welche Stoffwechselfunktion ist gestört, mit welcher Konsequenz für Substratbedarf und -verträglichkeit“), pathomechanistisch vertieft, wo therapeutische Konsequenzen unmittelbar daran hängen (Beispiel Phenylketonurie)
 - **Besonderheit**: berufseigene Ernährungsdiagnose als formalisierte nicht-medizinische Problemformulierung mit Interventionsbezug; längsperspektivische Therapieführung über Wochen bis Monate
 - **International**: EFAD-Standards; NCP USA; NDCP UK; akademische Ausbildung als europäischer Standard
 
@@ -270,7 +294,7 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 ### Gemeinsame Befunde der MT-Familie
 - Alle drei Berufe im MTBG mit gesetzlich verankerter berufseigener Bewertungstätigkeit
 - 3-jährige schulische Ausbildung, 4600 Stunden (MTL und MTR: 2600 Unterricht plus 2000 praktische Ausbildung, MTF: 2400 plus 2200, Anlagen 5 und 6 MTAPrV)
-- Praxisanleitung mindestens 15 Prozent der praktischen Ausbildung (§ 19 Abs. 2 MTBG), die Länder dürfen bis Ende 2030 auf mindestens 10 Prozent absenken. Praxisanleitende brauchen eine berufspädagogische Zusatzqualifikation von 300 Stunden (§ 8 MTAPrV). Die Synthese und die Berufsbilder formulieren die Regel derzeit verdreht („Übergang von 10 auf 15 Prozent bis 2030"), Korrektur angefragt 2026-09-11
+- Praxisanleitung im Umfang von mindestens 15 Prozent der praktischen Ausbildungsstunden (§ 19 Abs. 2 Satz 1 MTBG); die Länder können bis zum 31. Dezember 2030 einen geringeren Umfang zulassen, nicht unter 10 Prozent. Praxisanleitende brauchen die Berufserlaubnis, mindestens ein Jahr Berufserfahrung, eine berufspädagogische Zusatzqualifikation von mindestens 300 Stunden und jährlich mindestens 24 Stunden Fortbildung (§ 8 Abs. 1 MTAPrV). In Synthese und Berufsbildern seit 2026-09-16 richtig formuliert
 - Akademisierungsrückstand: Deutschland einziges DACH-Land mit schulischer Ausbildung in allen drei Profilen
 - Konsistente didaktische Lücke: kein etabliertes berufseigenes Reasoning-Modell in Deutschland (MTL: TTP als Ausnahme)
 
@@ -278,16 +302,18 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 | Profession | Tätigkeit (gesetzlich) | Ergebnis |
 |---|---|---|
 | MTF | Vorbefundung (§ 5 Abs. 3 MTBG) | funktioneller Fachbefund |
-| MTR | Beurteilung der Qualität der Ergebnisse (§ 5 Abs. 2 MTBG) | struktureller Fachbefund |
-| MTL | Validierung / technische Validation (§ 5 Abs. 1 MTBG) | kompositorischer Fachbefund |
+| MTR | Beurteilung der Qualität der Ergebnisse (§ 5 Abs. 2 MTBG); auf Verordnungsebene Erkennen rücksprachepflichtiger Abweichungen von Normbefunden (Anlage 2 I.1.b MTAPrV) | struktureller Fachbefund |
+| MTL | Validierung (§ 5 Abs. 1 MTBG): technische und biomedizinische Validation bis zur Freigabe des Laborberichts (Anlage 1 I.1.j MTAPrV) | kompositorischer Fachbefund |
 
 ### Vorschlag MT-übergreifendes 6-Phasen-Modell
-1. Auftragsverstehen (klinische Frage, Verfahrenstyp, Kontext)
-2. Indikations- und Sicherheitsprüfung (Kontraindikationen, Strahlenschutz, Probenqualität)
+1. Auftragsverstehen (klinische Frage, welche Untersuchung ist angefordert, Kontext)
+2. Indikations- und Sicherheitsprüfung (passt die Untersuchung zur Fragestellung, Kontraindikationen, Strahlenschutz, Probenqualität)
 3. Vorbereitung und Durchführung (protokoll- und qualitätsgerecht, Plausibilitätskontrolle)
 4. Berufseigene Bewertungstätigkeit mit Fachbefund als Ergebnis (profession-spezifisch)
 5. Übergabe an verantwortlichen Behandler (strukturiert, mit Limitationshinweisen, Critical Values)
 6. Reflexion und Konsequenzen (QM, SOP-Anpassung, Weiterbildung)
+
+Phase 1 und der Prüfpunkt der Phase 2 sind für die MTF im Eingangsmodul zur Fragestellung ausgearbeitet (siehe SOFL). Synthese v0.4 (2026-10-25) folgt dabei der Begriffsregel „Verfahren“.
 
 ### Internationaler Werkzeugkasten
 - **Prozessmodelle**: TTP (Lundberg/Plebani, ISO 15189), Lundvall 3-Phasen-Modell, Sonographic Reasoning Method (Thoirs)
@@ -295,6 +321,19 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 - **Stufenarchitekturen**: UK MSC (Assistant/Associate, Practitioner BSc, Scientist MSc, Higher Specialist Doctorate), UK 4 Pillars of Practice (Clinical, Leadership, Education, Research), US ASCP-Specialist/ARRT-Postprimary/ASET ND Tech I-III
 - **EPA-Konzept** als Kompetenzlogik (ten Cate et al.)
 - **Klinische Physiologie Skandinavien** als institutionelles Modell für die Sichtbarmachung der funktionellen Befundkategorie
+
+---
+
+## Berufssozialisation in der MT-Familie (v0.1, 2026-09-17)
+**Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufssozialisation-in-der-mt-familie.md
+
+Bezugsdokument zur beruflichen Sozialisation und Persönlichkeitsbildung von MTF, MTR und MTL (Kompetenzbereich IV der MTAPrV, bei MTR V). Die drei Profile verweisen im Kopf darauf, statt einen eigenen Abschnitt zu führen.
+
+- **Normativer Anker**: Gesetz, Verordnung und Begründung; der Normtext definiert „berufliches Selbstverständnis“ nicht, nennt keine Methoden und verortet die Stunden nicht im Ausbildungsverlauf
+- **Gemeinsames Sozialisationsziel**: die Kategorie des eigenen Fachbefunds und kategoriale Reinheit; Verantwortung ohne Diagnosehoheit; Eskalation als geübte Handlung; Qualität und Sicherheit; die Person hinter Probe, Bild und Signal; Fehlerhaltung (etwa das Anchoring an die Verdachtsdiagnose); die Rolle positiv bestimmen statt als Rest zwischen Ärzten und Pflege
+- **Hebel**: Sozialisation entsteht vor allem an den Praxisorten, nicht in isolierten Schulstunden; Reflexion wirkt nur angeleitet; Sprachproben und Reflexionsgespräche sind zugleich Lehr- und Prüfformat
+- **Nachweis**: qualifizierte Leistungseinschätzungen und Jahresnoten (§§ 6, 7 MTAPrV), mündlicher Prüfungsteil, Reflexionsgespräche des praktischen Teils; Prüfvorschlag einer gemeinsamen Absolventenbefragung der drei Schulen
+- Profession-spezifische Ziele und Unterschiede zu den Schwesterberufen je Beruf; Belegmarken [N] Normtext, [B] Begründung, [R] Rahmenlehrplan, [V] eigene Konzeptdokumente, [L] Literatur, [E] Einschätzung
 
 ---
 
@@ -306,14 +345,14 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 | A. Reasoning-Architektur | G-NCP (5 Schritte + Re-Assessment) | Repertoire (Beushausen) + ICF | Sonographic Reasoning Method (Thoirs); kein dt. Modell | Lundvall 3-Phasen, dual-process, PIE/PCE | TTP (Lundberg/Plebani), ISO 15189 | ANTS, CRM (Gaba), Situation Awareness (Endsley) |
 | B. Zeitliche Architektur | Wochen-Monate | Wochen-Monate | punktuell (Kurzverläufe) | doppelt: punktuell in Diagnostik, Wochen in Strahlentherapie | punktuell, probenbezogen | kontinuierlich-vigilant (perioperativ) |
 | C. Akteursrolle | therapieführend | therapieführend | durchführend, befundend (Vorbefundung) | durchführend, qualitätsbewertend | durchführend, validierend | überwachend, eskalierend |
-| D. Berufseigene Bewertung/Ergebnis | Ernährungsdiagnose (PESR) | sprachther. Diagnostik (ICF) | Vorbefundung → funktioneller Fachbefund | Bildqualitätsbewertung → struktureller Fachbefund | tech. Validation → kompositorischer Fachbefund | Verlaufsbeobachtung + Eskalation (kein Fachbefund) |
+| D. Berufseigene Bewertung/Ergebnis | Ernährungsdiagnose (PESR) | sprachther. Diagnostik (ICF) | Vorbefundung → funktioneller Fachbefund | Bildqualitätsbewertung, Erkennen rücksprachepflichtiger Abweichungen → struktureller Fachbefund | tech. und biomed. Validation → kompositorischer Fachbefund | Verlaufsbeobachtung + Eskalation (kein Fachbefund) |
 | E. Verhältnis zur ärztl. Diagnose | komplementär | komplementär | vorbereitend + eigenständig | vorbereitend + eigenständig | vorbereitend + analytisch | vorbereitend, begleitend |
 | F. Default-Wissenstiefe | Organsystem funktionell | Organ/System funktionell | Organ/Organsystem funktionell | Anatomie+Bildmorphologie+Strahlenphysik | Molekül, Zelle, Stoffwechsel | Physiologie+Pharmakologie (Anästhesie) |
 | G. Reasoning-Modus | prozess-, beziehungsorientiert | prozess-, kommunikativ | signal-messwertorientiert; regelkreisbasiert | bild-mustererkennend; anatomisch; strahlenphysikalisch | präanalytisch; analytisch-methodisch; statistisch-qualitätsgesichert | vigilanz-mustererkennend; antizipativ; pharmakodynamisch |
 | I. Befundkategorie | Therapieberuf | Therapieberuf | funktionell-dynamisch | strukturell-morphologisch (Hybridfelder) | kompositorisch-stofflich (Hybridfelder) | nicht Teil der Trias; anschlussfähig an funktionell-dynamisch |
-| J. Bezugsgröße der Wissensselektion | Prozessmodell G-NCP; Ernährungstherapie im Versorgungskontext | ICF/ICF-CY als Ordnungsgröße; Teilhabe als Zielbezug | funktionsdiagnostischer Prozess (Anlage 3 MTAPrV); Bezugswissenschaften ohne Chemie | Prozess der Bildgebung, der Bestrahlung, der nuklearmedizinischen Therapie (Anlage 2); Anatomie modalitätsgebunden, ohne Mathematik | biomedizinischer Analyseprozess (Anlage 1); ohne Anatomie in der Analytik, mit Biochemie und Chemie; TTP als Prozessmodell | offen (Nachtrag: perioperativer Verlauf als Kandidat) |
+| J. Bezugsgröße der Wissensselektion | Prozessmodell G-NCP; Ernährungstherapie im Versorgungskontext | ICF/ICF-CY als Ordnungsgröße; Teilhabe als Zielbezug | funktionsdiagnostischer Prozess (Anlage 3 MTAPrV); Bezugswissenschaften ohne Chemie | Prozess der Bildgebung, der Bestrahlung, der nuklearmedizinischen Therapie (Anlage 2); Anatomie modalitätsgebunden, ohne Mathematik | biomedizinischer Analyseprozess (Anlage 1); ohne Anatomie in der Analytik, mit Biochemie und Chemie; TTP als Prozessmodell | offen (perioperativer Verlauf als Kandidat, zu prüfen) |
 
-### Nachtrag Achse J — Bezugsgröße der Wissensselektion (v0.4, 2026-07-15, im Vault noch als Nachtrag geführt)
+### Achse J — Bezugsgröße der Wissensselektion (seit v0.4 vom 2026-09-16 in Abschnitt 2 eingearbeitet, aus dem Nachtrag vom 2026-07-15)
 - Leitfrage: Worauf wird das bezugswissenschaftliche Grundlagenwissen zurückgebunden? Nicht „Brauchen die das?", sondern „Brauchen die das wofür?"
 - Need-to-know ist keine Eigenschaft eines Inhalts, sondern eine Relation zu einer Bezugsgröße. Die Selektionskraft ist umgekehrt proportional zur Weite der Bezugsgröße: bei „Gesundheitsberuf" als Bezug ist alles rückgebunden und damit nichts
 - Belegte Verortung: die MTAPrV setzt die Bezugsgröße im Verordnungstext selbst und schneidet die Bezugswissenschaften je Anlage verschieden zu (biomedizinischer Analyseprozess, Prozess der Bildgebung, funktionsdiagnostischer Prozess). Wäre die Bezugsgröße der Gesundheitsberuf, wären die Listen gleich
@@ -324,7 +363,7 @@ Entwurf vom 2026-07-09. Fragt, welches deklarative Fundament die Fachkraft inter
 
 ---
 
-## MTF — Rechtsrahmen und curriculare Freiheit (v0.5, 2026-07-15)
+## MTF — Rechtsrahmen und curriculare Freiheit (v0.6, 2026-09-16)
 **Volltext:** https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/mtf-rechtsrahmen-und-curriculare-freiheit.md
 
 Kernbefund (Abschnitt 1 des Dokuments):
@@ -335,9 +374,9 @@ Kernbefund (Abschnitt 1 des Dokuments):
 - Der Block „Grundlagen plus Fachdiagnostik" ist praktisch unverändert groß. Die Reform hat nicht gekürzt, sondern entgrenzt
 - Die Bezugswissenschaften sind in den vier Anlagen berufsspezifisch verschieden geschnitten
 - Die MTF stammt nicht aus dem gemeinsamen Stamm von 1921, sondern aus der DDR, deren Curriculum von 1982 die Grundlagenfächer funktional benannte
-- Ein bundesweiter MTF-Lehrplan existiert nicht. Baden-Württemberg hat keine Vorgabe, Sachsen eine lernfeldstrukturierte Stundentafel
+- Ein bundesweiter MTF-Lehrplan existiert nicht. Baden-Württemberg hat keine Vorgabe (am 2026-09-16 nachgeprüft: einzige Landesnorm mit MTBG-Bezug ist die Zuständigkeitsregelung), Sachsen eine lernfeldstrukturierte Stundentafel
 - Weitere Abschnitte: Rechtsquellen und Fundstellen, historische Genese (von einem Beruf zu vier Berufen), Umstellung Fächerkanon zu Kompetenzbereichen, Mapping alt zu neu, Landesebene, Statement zur Curriculumplanung in den Grundlagenfächern, Verankerungslogik je Grundlagenfach, offene Punkte, Quellenlage und Evidenzgrad
-- Korrekturhinweis (2026-09-11, Request offen): die Tabelle in Abschnitt 4 zitiert für § 7 Abs. 3 MTAPrV die vom Bundesrat gestrichene Entwurfsfassung („Einzelnoten der Lernbereiche"). Geltend ist: „Das Nähere zur Bildung der Jahresnoten regeln die Länder"
+- § 7 Abs. 3 MTAPrV seit v0.6 richtig zitiert: „Das Nähere zur Bildung der Jahresnoten regeln die Länder“; die Entwurfsfassung „Einzelnoten der Lernbereiche“ hat der Bundesrat gestrichen (BR-Drs. 635/21 (Beschluss)). Stundenwerte der Anlagen 5 und 6 an der konsolidierten amtlichen Fassung gegengeprüft; „MTL ohne Anatomie“ auf die Bezugswissenschaftsklausel der Analytik präzisiert (die Präparatetechnik verlangt anatomisch-pathologisches Wissen)
 
 ---
 
@@ -351,7 +390,8 @@ Kernbefund (Abschnitt 1 des Dokuments):
 - DA: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-da.md
 - SLT: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-slt.md
 - MT-Familie Synthese: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/mt-familie-synthese.md
-- Typologische Achsen (mit Nachtrag J): https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/typologische-achsen-der-berufsbilder.md
+- Berufssozialisation in der MT-Familie: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufssozialisation-in-der-mt-familie.md
+- Typologische Achsen (mit Achse J): https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/typologische-achsen-der-berufsbilder.md
 - MTF — Rechtsrahmen und curriculare Freiheit: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/mtf-rechtsrahmen-und-curriculare-freiheit.md
 - Ausbildungsgang-spezifische Dokumenterstellung: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/ausbildungsgang-spezifische-dokumenterstellung.md
 - Template: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/berufsbilder/berufsbild-template.md
@@ -363,6 +403,8 @@ Kernbefund (Abschnitt 1 des Dokuments):
 - Variablen in physiologischen Systemen: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/variablen-in-physiologischen-systemen.md
 - Unterrichtsstruktur und Methodik der Krankheitslehre: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/unterrichtsstruktur-und-methodik-der-krankheitslehre.md
 - Wissensordnung unter KI: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/wissensordnung-unter-ki.md
+- Fragestellung an die Funktionsdiagnostik – Eingangsmodul zum Prüfprotokoll: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/sofl/fragestellung-an-die-funktionsdiagnostik.md
+- Prüfprotokoll zur modellbasierten Plausibilitätskontrolle: nicht gespiegelt (siehe SOFL)
 
 ### Diagnostik
 - Fundamentale Ansätze der Diagnostik: https://raw.githubusercontent.com/mfauler/general-knowledge-vault/main/diagnostik/fundamentale-ansaetze-der-diagnostik.md
@@ -379,4 +421,4 @@ Kernbefund (Abschnitt 1 des Dokuments):
 
 ---
 
-*Generiert von /update-claude-web-context am 2026-05-07, aktualisiert am 2026-09-11 aus der Doc_gen-Session nach demselben Verfahren (Abgleich aller drei Vault-Ordner, neue Volltexte, Statushinweis, Korrekturhinweise zu offenen Requests)*
+*Generiert von /update-claude-web-context am 2026-05-07, aktualisiert am 2026-09-11 aus der Doc_gen-Session und am 2026-11-30 aus einer SOFL-Session nach demselben Verfahren (Abgleich aller drei Vault-Ordner; zwei neue Volltexte, das Prüfprotokoll bewusst nicht gespiegelt; Korrekturhinweise zu den inzwischen erledigten Requests durch den korrigierten Stand ersetzt)*

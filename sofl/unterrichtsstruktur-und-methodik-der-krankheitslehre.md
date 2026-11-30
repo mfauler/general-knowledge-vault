@@ -4,6 +4,7 @@ type: methodik-modul
 domain: didaktik
 status: draft
 created: 2026-07-09
+updated: 2026-09-17
 tags: [didaktik, methodik, krankheitslehre, unterrichtsstruktur, SOFL, PiCA, PAO, PCO, MPM, bloom-taxonomie, need-to-know, mustererkennung, modellidentifikation]
 related: ["Wissensordnung unter KI - Need-to-know, Nice-to-know und Taxonomieverlagerung", "PiCA – Physiology-informed Clinical Activities", "Krankheitsprozess Definition", "Trias der Befundkategorien", "Systemtheoretische Abgrenzung funktioneller, struktureller und psychogener Störungen", "Variablen in physiologischen Systemen"]
 ---
@@ -18,7 +19,7 @@ related: ["Wissensordnung unter KI - Need-to-know, Nice-to-know und Taxonomiever
 
 ## 1. Zweck und Einordnung
 
-Dieses Dokument leitet eine **Grundstruktur und Methodik** für den Unterricht in der Krankheitslehre der Gesundheitsfachberufe her (MTF, MTR, ATA und angrenzende Profile — MTF: Medizinische Technolog:in für Funktionsdiagnostik; MTR: für Radiologie; ATA: Anästhesietechnische Assistenz). Es baut auf dem Grundlagendokument Wissensordnung unter KI - Need-to-know, Nice-to-know und Taxonomieverlagerung auf, das die lernpsychologische Rechtfertigung liefert, und operationalisiert dessen Prinzipien mit der Begriffs- und Strukturlogik von SOFL und PiCA.
+Dieses Dokument leitet eine **Grundstruktur und Methodik** für den Unterricht in der Krankheitslehre der Gesundheitsfachberufe her (MTF, MTR, MTL, ATA und angrenzende Profile — MTF: Medizinische Technolog:in für Funktionsdiagnostik; MTR: für Radiologie; MTL: für Laboratoriumsanalytik; ATA: Anästhesietechnische Assistenz). Die Prinzipien (Störungsbild vor Krankheitsbild, Modell vor Katalog, need-to-know über die Rolle) gelten für alle drei MT-Schulen; die Operationalisierung für die kompositorisch-stoffliche Befundkategorie der MTL (Störungsbild auf der Probenebene, Total Testing Process als Prozessmodell) ist noch zu schaffen (Entscheidung vom 2026-09-17, vgl. Trias der Befundkategorien Abschnitt 3.2). Es baut auf dem Grundlagendokument Wissensordnung unter KI - Need-to-know, Nice-to-know und Taxonomieverlagerung auf, das die lernpsychologische Rechtfertigung liefert, und operationalisiert dessen Prinzipien mit der Begriffs- und Strukturlogik von SOFL und PiCA.
 
 Der Aufbau: §2 erklärt die verwendeten Begrifflichkeiten knapp und verlinkt die Volltexte. §3 leitet die Grundprinzipien her. §4–5 entwickeln die Makro- und Mikrostruktur. §6 instanziiert das Raster an einem durchgeführten Beispiel. §7 zieht die Assessment-Konsequenzen. §8 markiert die Grenzen.
 

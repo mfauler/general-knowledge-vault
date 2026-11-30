@@ -13,7 +13,7 @@ tags:
   - uebersicht
   - fachbefund
 typ: methodisches Bezugsdokument
-version: '0.3'
+version: '0.4'
 ---
 > Methodisches Bezugsdokument zur Strukturierung der Berufsbild-Profile.
 > Charakter: vergleichend, prinzipienorientiert, hypothesenbildend (in Vorab-Verortungen) und befundbasiert (in den ausgearbeiteten Profilen).
@@ -28,7 +28,8 @@ version: '0.3'
 
 - v0.1 (vorher): hypothesenbildend für MTF, MTR und MTL auf Grundlage von DA und SLT
 - v0.2 (vorher): hypothetische MT-Verortungen ersetzt durch die belegten Befunde aus den drei MT-Berufsbildern und aus dem Synthesedokument; Vergleichstabelle und Modellskizze entsprechend überarbeitet; offene Fragen aktualisiert; Quellenanker für die wesentlichen internationalen Reasoning-Modelle ergänzt
-- v0.3 (aktuell): Begriffsumstellung gemäss Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" als Standardbegriff für das MT-eigene Untersuchungsergebnis durchgehend eingeführt; "Vorbefundung" und "Vorbefund" nur noch im rechtlich-prozessualen MTBG-Bezug (Tätigkeitsbegriff der MTF nach § 5 Abs. 3 MTBG); profession-spezifische Bewertungstätigkeiten (Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR, Validierung der MTL) bleiben in der Achse D als Tätigkeiten erhalten, mit Fachbefund als gemeinsamem Ergebnisbegriff
+- v0.3 (vorher): Begriffsumstellung gemäss Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" als Standardbegriff für das MT-eigene Untersuchungsergebnis durchgehend eingeführt; "Vorbefundung" und "Vorbefund" nur noch im rechtlich-prozessualen MTBG-Bezug (Tätigkeitsbegriff der MTF nach § 5 Abs. 3 MTBG); profession-spezifische Bewertungstätigkeiten (Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR, Validierung der MTL) bleiben in der Achse D als Tätigkeiten erhalten, mit Fachbefund als gemeinsamem Ergebnisbegriff
+- v0.4 (aktuell, 2026-09-16): Achse J "Bezugsgröße der Wissensselektion" aus dem Nachtrag vom 2026-07-15 in Abschnitt 2 eingearbeitet (hinter Achse I), Tabellenzeile in Abschnitt 3 ergänzt, offene Fragen zu Achse J nach 6.2 übernommen, Nachtrag gelöscht; Präzisierung: "MTL ohne Anatomie" gilt für die Bezugswissenschaftsklausel der Analytik (Anlage 1 I.1.a MTAPrV), nicht für die morphologische Präparatetechnik (Anlage 1 I.2.a nennt anatomisch-pathologisches Wissen als eigenes Wissen); Stufung der MTL-Validation korrigiert (technische und biomedizinische Validation als MTL-Tätigkeit, klinische Validation ärztlich; Anlage 1 I.1.j MTAPrV, Kachler 2006); Beurteilungselement der MTR nach Anlage 2 I.1.b MTAPrV ergänzt. Anlass: Requests aus Doc_gen vom 2026-09-11 und 2026-09-15, bearbeitet im Projekt SOFL
 
 ## 1. Zweck und Geltungsbereich
 
@@ -61,7 +62,7 @@ Die Achsen sind weder hierarchisch noch erschöpfend. Sie haben sich in der Bear
 ### C. Akteursrolle in der Versorgung
 
 - therapieführend mit eigenverantwortlicher Behandlungsentscheidung im definierten Bereich (DA, SLT)
-- befunderhebend und zuliefernd an den ärztlichen Entscheider, mit gesetzlich verankerter berufseigener Bewertungstätigkeit, die jeweils einen Fachbefund als Ergebnis hervorbringt (MTF mit Vorbefundung als Tätigkeit, MTR mit Beurteilung der Qualität der Ergebnisse, MTL mit technischer Validation)
+- befunderhebend und zuliefernd an den ärztlichen Entscheider, mit gesetzlich verankerter berufseigener Bewertungstätigkeit, die jeweils einen Fachbefund als Ergebnis hervorbringt (MTF mit Vorbefundung als Tätigkeit, MTR mit Beurteilung der Qualität der Ergebnisse, MTL mit technischer und biomedizinischer Validation)
 - ausführend (auf Anordnung), mit qualitätssichernder Verantwortung
 - mischformig (z. B. ausführend mit eigenverantwortlicher Plausibilitätsprüfung)
 
@@ -73,7 +74,7 @@ Diese Achse trennt Tätigkeit und Ergebnis: die Tätigkeit ist berufs- und geset
 - gesetzlich verankerte berufseigene technische, analytische oder befundende Bewertungstätigkeit ohne klinische Diagnose-Qualität, mit Fachbefund als Ergebnis
     - MTF: Vorbefundung als Tätigkeit nach § 5 Abs. 3 MTBG; Ergebnis ist ein funktioneller Fachbefund
     - MTR: Beurteilung der Qualität der Ergebnisse als Tätigkeit nach § 5 Abs. 2 MTBG; Ergebnis ist ein struktureller Fachbefund
-    - MTL: Validierung im Sinne der technischen Validation nach § 5 Abs. 1 MTBG; Ergebnis ist ein kompositorischer Fachbefund
+    - MTL: Validierung im Sinne der technischen und biomedizinischen Validation nach § 5 Abs. 1 MTBG und Anlage 1 I.1.j MTAPrV; Ergebnis ist ein kompositorischer Fachbefund
 - nicht-formalisierte berufseigene Befundbewertung (typisch für nicht gesetzlich vorbehaltene technische Tätigkeiten)
 - keine eigene Bewertung, ausschliessliche Befunderhebung
 
@@ -119,6 +120,101 @@ vgl. Trias der Befundkategorien
 - funktionell-dynamisch (MTF im Idealtyp)
 - Hybridfelder mit kategorialer Reflexion in der Person (CMR, fMRT, Stress-Perfusion, Nuklearmedizin in der MTR; dynamische Funktionstests im Labor in der MTL)
 
+### J. Bezugsgröße der Wissensselektion
+
+Herleitung und Belege: MTF – Rechtsrahmen und curriculare Freiheit, Abschnitte 3, 5.2 und 7.3 bis 7.4 (eingearbeitet in v0.4 aus dem Nachtrag vom 2026-07-15).
+
+**Leitfrage**: Worauf wird das bezugswissenschaftliche Grundlagenwissen zurückgebunden — und woran bemisst sich damit need-to-know?
+
+> Die Frage lautet **nicht** „Brauchen die das?" — das ist ohne Bezug unbeantwortbar.
+> Sie lautet: **„Brauchen die das wofür?"**
+
+Need-to-know ist keine Eigenschaft eines Inhalts, sondern eine **Relation zu einer Bezugsgröße**. Ohne definierte Bezugsgröße gibt es keine Selektion, sondern nur Geschmack, Tradition und Verhandlungsmacht im Kollegium. Die Selektionskraft ist **umgekehrt proportional zur Weite der Bezugsgröße**: Bei maximaler Weite („Gesundheitsberuf") ist alles rückgebunden — und damit nichts.
+
+#### Ausprägungen
+
+- **normativ definierter Prozess** — die Bezugsgröße steht im Verordnungstext selbst (alle vier MT-Berufe, jeweils verschieden)
+- **formalisiertes Prozessmodell des Berufsverbands** — G-NCP der DA; Total Testing Process der MTL (zusätzlich zum Normtext)
+- **Klassifikationsrahmen als Ordnungsgröße** — ICF/ICF-CY bei der SLT
+- **Situations- und Vigilanzrahmen** — zu erwarten für ATA (perioperativer Verlauf statt Untersuchungsprozess), zu prüfen
+- **diffuses Berufsbild („Gesundheitsberuf")** — **Nullselektion**
+
+#### Belegte Verortung: die MTAPrV schneidet je Anlage verschieden zu
+
+Die vier Anlagen der MTAPrV nennen **nicht dieselben** Bezugswissenschaften und **nicht denselben** Zielbegriff der Transferklausel:
+
+| | MTL (Anl. 1) | MTR (Anl. 2) | MTF (Anl. 3) | MTV (Anl. 4) |
+|---|---|---|---|---|
+| Anatomie | **—** (Analytik; für die Präparatetechnik nennt Anlage 1 I.2.a anatomisch-pathologisches Wissen) | „(Röntgen- und Schnittbild-)" | **„(Patho-)"** | **—** |
+| (Patho-)Biochemie | ✓ | — | — | ✓ |
+| Chemie | ✓ | ✓ | **—** | ✓ |
+| Mathematik | ✓ | **—** | ✓ | ✓ |
+| **Transfer „auf …"** | den **biomedizinischen Analyseprozess** | den **Prozess der Bildgebung / Bestrahlung / nuklearmed. Therapie** | den **funktionsdiagnostischen Prozess** | den **biomedizinischen Analyseprozess** |
+
+Die Differenzierung folgt der epistemologischen Kategorie des jeweiligen Fachbefunds (Achse I, vgl. Trias der Befundkategorien):
+
+- **kompositorisch-stofflich** (MTL, MTV): Biochemie und Chemie ja, **Anatomie in der Bezugswissenschaftsklausel gar nicht** — wer stoffliche Zusammensetzung bestimmt, braucht keine Topografie; das gilt für die biomedizinische Analytik (Anlage 1 I.1), nicht für die morphologische Präparatetechnik, für die Anlage 1 I.2.a anatomisch-pathologisches, histologisches und zytologisches Wissen als eigenes Wissen verlangt
+- **strukturell-morphologisch** (MTR): Anatomie ja, aber **modalitätsgebunden** — nicht allgemeine Anatomie, sondern Röntgen- und Schnittbildanatomie
+- **funktionell-dynamisch** (MTF): Anatomie, Physiologie, Mathematik ja — **Chemie nein**; wer Antwortdynamik misst, braucht Ableitorte, Erzeugungsmodelle und Signalauswertung, keine Stoffanalytik
+
+> Wäre die Bezugsgröße der Gesundheitsberuf, wären die vier Listen gleich. Sie sind es nicht.
+
+*Vorbehalt: Zwei Auffälligkeiten sprechen gegen eine vollständig durchdachte Systematik — MTR ohne Mathematik ist bei Dosimetrie schwer erklärbar, und bei MTL stehen „Medizin" und „(Patho-)Physiologie" nebeneinander, obwohl Anatomie fehlt. Ein Teil der Differenzierung dürfte redaktionell sein. Die Deutung als Trias-Schnittmuster ist Interpretation; die Differenzierung selbst ist Normtext.*
+
+#### Historische Dimension: die Sockel-Logik und ihr Ende
+
+Die „Gesundheitsberuf"-Bezugsgröße ist keine Nachlässigkeit, sondern die **Gründungsidee des MTA-Berufs**:
+
+- **1921**: Der Lette-Verein konstituiert den Beruf über ein für Radiologie *und* Labor **übertragbares Grundwissen**. Übertragbarkeit ist Konstruktionsprinzip, nicht Nebenfolge.
+- **1994**: Die MTA-APrV verankert sie normativ — die Fächer Berufskunde (40), Mathematik (40), Biologie/Ökologie (40), Hygiene (40), Statistik (20), Erste Hilfe (20) und Fachenglisch (40) sind in **allen vier Anlagen stundengleich identisch**. Ein Sockel von **240 Stunden**.
+- **2021/23**: Die MTAPrV beseitigt ihn. Vier getrennte Anlagen, vier Zuschnitte, vier Prozessbegriffe.
+
+Wer heute in Sockel-Kategorien denkt, denkt also **in der Struktur der Vorgängerverordnung** — nicht falsch, sondern historisch.
+
+**Sonderfall MTF**: Sie ist der einzige der vier, der **nicht aus diesem Stamm** kommt. Das MTA-G 1971 kannte nur MTLA, MTRA und VMTA. Die MTF entstand eigenständig in der DDR (Jena ab 1974, Anfang der 1980er sechs Ausbildungseinrichtungen) und im Westen aus landesrechtlichen Spezialausbildungen (neurologisch-otologisch, audiologisch-phoniatrisch). Beleg: **§ 13 MTAG 1993** überführt West-Erlaubnisse nur nach § 1 Nr. 1, 2 und 4 — **Nr. 3 fehlt**; DDR-Erlaubnisse dagegen nach Nr. 1, 2 und 3 — **Nr. 4 fehlt**. Die Anlage 3 MTA-APrV 1994 war damit eine **Einpassung in ein fremdes Schema**, der 240-Stunden-Sockel für die MTF doppelt fremd: historisch und kategorial.
+
+#### Der älteste Beleg: das DDR-Curriculum von 1982
+
+Achse J ist keine Lesart des heutigen Normtextes. Sie ist **39 Jahre älter als die MTAPrV** — und im DDR-Curriculum ungleich sichtbarer, weil dort die Bezugsgröße **im Fachnamen** steht statt in einer Transferklausel.
+
+Quelle: *Fachschulberufe, Teil 3* (Zentralstelle für Lehr- und Organisationsmittel des Ministeriums für Hoch- und Fachschulwesen, Zwickau, 1982), referiert bei Seifert (MTA Dialog 02/2019, Langfassung auf dvta.de).
+
+| DDR-Fachrichtung | Befundkategorie | Benennung der naturwissenschaftlichen Grundlagen |
+|---|---|---|
+| MT-Laborassistent | kompositorisch-stofflich | „Mathematik", „Chemie" — **fachsystematisch** |
+| MT-Radiologieassistent | strukturell-morphologisch | „Grundlagen der Mathematik", „Physik" — **fachsystematisch** |
+| **MT-Assistent für Funktionsdiagnostik** | **funktionell-dynamisch** | **„mathematische / chemische / physikalische Grundlagen der Funktionsdiagnostik"** — **funktional** |
+| **Audiologie-Phoniatrie-Assistent** | **funktionell-dynamisch** | **„physikalische Grundlagen der Audiometrie/Phoniatrie"** — **funktional** |
+
+> Genau die beiden **funktionsdiagnostischen** Berufe der DDR hatten funktional benannte Grundlagen. Die stoff- und bildbezogenen nicht.
+
+Der Zusammenhang zwischen Befundkategorie (Achse I) und Bezugsgröße (Achse J) ist damit nicht nur aus der MTAPrV rekonstruierbar, sondern **zweifach unabhängig belegt** — in zwei Rechtssystemen, die voneinander nichts wussten.
+
+Zwei weitere Strukturmerkmale des DDR-Curriculums, die für J relevant sind:
+
+- Ein eigenständiges Fach **„Grundlagen der Funktionsdiagnostik"**, den Organsystemen **vorgelagert**. Die Bezugsgröße war dort nicht nur Selektionsmaßstab, sondern eigener Lehrgegenstand.
+- Konsequente **Doppelung Fachtheorie / Fachmethodik** je Säule (Neuro-Elektro, Atem, Herz-Kreislauf).
+
+**Ein Vorbehalt, der die Achse präzisiert**: Die DDR-MTF hatte „chemische Grundlagen der Funktionsdiagnostik" *und* „Grundlagen der medizinischen Biochemie". Die MTAPrV nennt für MTF **keine Chemie**. Zwei Systeme, beide funktional argumentierend, kommen bei derselben Frage zu entgegengesetzten Antworten (Streitpunkt vermutlich die Blutgasanalyse).
+
+> Die Bezugsgröße **determiniert** die Auswahl nicht. Sie macht sie **begründungspflichtig**.
+
+Das ist die genaue Leistung von Achse J — und zugleich ihre Grenze.
+
+**Die Zwischenzeit 1994–2022**: Die MTA-APrV überschrieb die funktionale Benennung fachsystematisch. Aus „physikalische Grundlagen der Funktionsdiagnostik" wurde „Physik, 120 Stunden, 5.1–5.8: Größen und Einheiten, Mechanik, Wärmelehre, Optik … Grundlagen der Atomphysik". Achse J war für die MTF also **von 1974 bis 1993 besetzt, von 1994 bis 2022 überschrieben und seit 2023 wieder besetzt** — in schwächerer Form als 1982.
+
+#### Stellung im Achsengefüge
+
+Achse J liegt **quer** zu F und I und ist deren Bindeglied:
+
+```
+I (Befundkategorie)  →  J (Bezugsgröße)  →  F (Default-Wissenstiefe)
+```
+
+Die Befundkategorie bestimmt, worauf sinnvoll zurückgebunden werden kann. Die Bezugsgröße bestimmt, welches Wissen in welcher Tiefe erforderlich ist. F ist damit nicht unabhängig gesetzt, sondern **Folge** von I über J.
+
+Praktische Konsequenz: Ein Curriculum, das J unbestimmt lässt, kann F nicht begründen — und produziert denselben Grundlagenkanon für MTF, MTR und MTL. Damit begründet es genau die Austauschbarkeit, gegen die die MT-Berufe seit Jahrzehnten anargumentieren. **J ist berufsbildkonstitutiv, nicht bloß didaktisches Hilfsmittel.**
+
 ## 3. Vergleichende Übersicht der fünf bisher ausgearbeiteten Profile
 
 | Achse | DA | SLT | MTF | MTR | MTL |
@@ -126,12 +222,13 @@ vgl. Trias der Befundkategorien
 | A. Reasoning-Architektur | Prozessmodell G-NCP (5 Schritte plus Re-Assessment) | Reasoning-Repertoire nach Beushausen plus ICF/ICF-CY | implizit; international Sonographic Reasoning Method (Thoirs); kein etabliertes deutsches Modell | implizit; international Lundvall 3-Phasen-Modell, dual-process theory, PIE/PCE | Total Testing Process (Lundberg/Plebani), in ISO 15189 verankert |
 | B. Zeitliche Architektur | längsperspektivisch, Wochen bis Monate | längsperspektivisch, Wochen bis Monate | punktuell, kurze Verläufe innerhalb der Untersuchung | doppelt: punktuell in Diagnostik, längsperspektivisch über Wochen in Strahlentherapie | punktuell, probenbezogen |
 | C. Akteursrolle | therapieführend (Ernährungstherapie) | therapieführend (sprachtherapeutische Behandlung) | durchführend und befundend; Vorbefundungs-Kompetenz nach § 5 Abs. 3 MTBG; Ergebnis: funktioneller Fachbefund | durchführend und qualitätsbewertend; in Strahlentherapie ausführend gegenüber Bestrahlungsplan; Ergebnis: struktureller Fachbefund | durchführend und validierend; Ergebnis: kompositorischer Fachbefund |
-| D. Berufseigene Diagnose oder Bewertung | formalisiert (Ernährungsdiagnose im PESR-Format) | formalisiert (sprachtherapeutische Diagnostik mit ICF-Bezug) | Tätigkeit: Vorbefundung (gesetzlich verankert); Ergebnis: funktioneller Fachbefund | Tätigkeit: Beurteilung der Qualität der Ergebnisse (gesetzlich verankert); Ergebnis: struktureller Fachbefund; international PIE/PCE | Tätigkeit: technische Validation (gesetzlich verankert); Ergebnis: kompositorischer Fachbefund |
+| D. Berufseigene Diagnose oder Bewertung | formalisiert (Ernährungsdiagnose im PESR-Format) | formalisiert (sprachtherapeutische Diagnostik mit ICF-Bezug) | Tätigkeit: Vorbefundung (gesetzlich verankert); Ergebnis: funktioneller Fachbefund | Tätigkeit: Beurteilung der Qualität der Ergebnisse (gesetzlich verankert; Anlage 2 I.1.b MTAPrV: Erkennen rücksprachepflichtiger Abweichungen); Ergebnis: struktureller Fachbefund; international PIE/PCE | Tätigkeit: technische und biomedizinische Validation (gesetzlich verankert); Ergebnis: kompositorischer Fachbefund |
 | E. Verhältnis zur ärztlichen Diagnose | komplementär | komplementär | vorbereitend mit eigenständigem Beurteilungsanteil | vorbereitend mit eigenständigem Beurteilungsanteil | vorbereitend mit eigenständigem analytisch-statistischem Beurteilungsanteil |
 | F. Default-Wissenstiefe | Organ und Organsystem, funktionell | Organ und Organsystem, funktionell | Organ und Organsystem, funktionell | Anatomie und Bildmorphologie vertieft, Strahlenphysik vertieft | molekulare, zelluläre und Stoffwechselebene vertieft |
 | G. Dominanter Reasoning-Modus | prozess- und beziehungsorientiert; substrat- und stoffwechselorientiert | prozess- und beziehungsorientiert; funktional-kommunikativ | signal- und messwertorientiert; funktionell-physiologisch | bild- und mustererkennungsorientiert; anatomisch-topografisch; protokoll- und gerätetechnisch; strahlenphysikalisch | präanalytisch-plausibilisierend; analytisch-methodisch; postanalytisch-pattern-matching; mikroskopisch-mustererkennend; statistisch-qualitätsgesichert |
 | H. Klassifikationsrahmen | PESR, VDD-Standards | ICF/ICF-CY | protokoll- und befundtypbezogene Standards (AASM, IFCN, ACNS, ATS/ERS, DGK/ESC) | protokoll- und befundtypbezogene Standards plus Strahlenschutzregime (ACR-NASCI, EANM, ESTRO, DRG; StrlSchG, StrlSchV) | TTP, ISO 15189, RiliBÄK; fachgebietsspezifische Klassifikationen (WHO, TNM, EUCAST, ICD) |
 | I. Befundkategorie | nicht zutreffend (Therapieberuf) | nicht zutreffend (Therapieberuf) | funktionell-dynamisch | strukturell-morphologisch (mit funktionellen Hybridfeldern) | kompositorisch-stofflich (mit funktionellen Hybridfeldern in dynamischen Funktionstests) |
+| J. Bezugsgröße der Wissensselektion | Prozessmodell G-NCP; Ernährungstherapie im Versorgungskontext | ICF/ICF-CY als Ordnungsgröße; Teilhabe als Zielbezug | funktionsdiagnostischer Prozess (Anlage 3 KB I lit. a MTAPrV); Bezugswissenschaften ohne Chemie, Anatomie unspezifiziert | Prozess der Bildgebung, der Bestrahlung, der nuklearmedizinischen Therapie (Anlage 2 MTAPrV); Anatomie modalitätsgebunden, ohne Mathematik | biomedizinischer Analyseprozess (Anlage 1 MTAPrV); ohne Anatomie in der Bezugswissenschaftsklausel (Präparatetechnik: Anlage 1 I.2.a), mit Biochemie und Chemie; zusätzlich TTP als Prozessmodell |
 | Patient:innenkontakt | direkt, längsperspektivisch | direkt, längsperspektivisch | direkt, kurz | direkt, in Strahlentherapie längerfristig | meist fehlend |
 | Akademisierungsstand DACH | DA-Akademisierungsdebatte aktiv, schulisch dominant | seit 1.1.2025 reguläre Hochschulausbildung möglich, LogopG-Neufassung für 2026 erwartet | Deutschland schulisch; im internationalen Vergleich BSc-Standard | Deutschland schulisch; einziges DACH-Land ohne grundständige Akademisierung in diesem Beruf | Deutschland schulisch; einziges DACH-Land ohne grundständige Akademisierung in diesem Beruf |
 
@@ -156,7 +253,7 @@ Diese Verortungen ersetzen die hypothetische Verortung aus v0.1 und stützen sic
 - A. Reasoning-Architektur: in Deutschland kein etabliertes Modell; international Lundvall 3-Phasen-Modell als prozessuale Grundstruktur, dual-process theory mit cognitive continuum als querliegende Reasoning-Sprache, PIE/PCE als formalisierte Vorbefundungs-äquivalente Architektur in UK und Australien
 - B. Zeitliche Architektur: doppelt; in der Diagnostik punktuell mit Kurzverläufen, in der Strahlentherapie längsperspektivisch über Wochen mit täglichen Kontakten; diese Doppelnatur ist eine MTR-Besonderheit
 - C. Akteursrolle: durchführend und qualitätsbewertend; in der Bildgebung mit gesetzlich verankerter Beurteilung der Qualität der Ergebnisse als Tätigkeit, ohne ausdrückliche Vorbefundungs-Klausel; in der Strahlentherapie ausführend gegenüber dem ärztlich verantworteten Bestrahlungsplan, mit Mitverantwortung für Planentwicklung und Reproduktion; Ergebnis in der Diagnostik: struktureller Fachbefund
-- D. Berufseigene Diagnose oder Bewertung: Tätigkeit Beurteilung der Qualität der Ergebnisse (gesetzlich verankert) plus Auswertung und Beurteilung der Messergebnisse in Dosimetrie und Strahlenschutz; Ergebnis: struktureller Fachbefund; international PIE/PCE und Reporting Radiographer als advanced practice mit erweiterter Befundkompetenz
+- D. Berufseigene Diagnose oder Bewertung: Tätigkeit Beurteilung der Qualität der Ergebnisse (gesetzlich verankert) plus Auswertung und Beurteilung der Messergebnisse in Dosimetrie und Strahlenschutz; auf Verordnungsebene Erkennen rücksprachepflichtiger Abweichungen von Normbefunden (Anlage 2 I.1.b MTAPrV) als Element eigener Beurteilung unterhalb der Vorbefundung; Ergebnis: struktureller Fachbefund; international PIE/PCE und Reporting Radiographer als advanced practice mit erweiterter Befundkompetenz
 - E. Verhältnis zur ärztlichen Diagnose: vorbereitend mit eigenständigem Beurteilungsanteil; in advanced-practice-Konstellationen international zunehmend komplementär
 - F. Wissenstiefe: Anatomie und Bildmorphologie vertieft; Strahlenphysik vertieft; Physiologie und Pathophysiologie überwiegend orientierend, in funktionellen Verfahren (CMR, fMRT, Perfusion, PET) zunehmend vertieft
 - G. Reasoning-Modus: bild- und mustererkennungsorientiert; anatomisch-topografisch; protokoll- und gerätetechnisch; strahlenphysikalisch; in moderner Bildgebung zunehmend funktionell-physiologisch
@@ -168,8 +265,8 @@ Diese Verortungen ersetzen die hypothetische Verortung aus v0.1 und stützen sic
 - A. Reasoning-Architektur: international etabliertes formales Prozess- und Reasoning-Modell vorhanden (Total Testing Process nach Lundberg, ausgearbeitet von Plebani et al., in ISO 15189:2022/2024 verbindlich verankert); strukturell vergleichbar mit dem G-NCP der DA
 - B. Zeitliche Architektur: punktuell und probenbezogen; in der histologischen und zytologischen Aufbereitung mit kurzen bis mittleren Verläufen; keine längsperspektivische Patient:innenführung
 - C. Akteursrolle: durchführend, validierend und befundvorbereitend mit gesetzlich verankerter eigenverantwortlicher Validierung als Tätigkeit; zuliefernd zum ärztlichen Entscheider; der direkte Patient:innenkontakt fehlt strukturell; Ergebnis: kompositorischer Fachbefund
-- D. Berufseigene Diagnose oder Bewertung: Tätigkeit technische Validation (gesetzlich verankert); klare Begriffsabgrenzung in der Fachliteratur (Kachler) zwischen technischer Validation (MTL-Tätigkeit) und biomedizinischer Validation (ärztliche Tätigkeit); Ergebnis: kompositorischer Fachbefund
-- E. Verhältnis zur ärztlichen Diagnose: vorbereitend mit eigenständigem analytisch-statistischem Beurteilungsanteil; die ärztliche biomedizinische Validation ist nachgelagert
+- D. Berufseigene Diagnose oder Bewertung: Tätigkeit technische und biomedizinische Validation (gesetzlich verankert, Anlage 1 I.1.j MTAPrV); klare Stufung in der Fachliteratur (Kachler 2006) und im Verordnungstext: technische und biomedizinische Validation als MTL-Tätigkeit bis zur Freigabe des Laborberichts, klinische Validation als ärztliche Tätigkeit; Ergebnis: kompositorischer Fachbefund
+- E. Verhältnis zur ärztlichen Diagnose: vorbereitend mit eigenständigem analytisch-statistischem Beurteilungsanteil; die ärztliche klinische Validation ist nachgelagert
 - F. Wissenstiefe: vertieft auf molekularer, zellulärer und Stoffwechselebene; Organ und Organsystem orientierend
 - G. Reasoning-Modus: präanalytisch-plausibilisierend, analytisch-methodisch, postanalytisch-pattern-matching, mikroskopisch-mustererkennend, statistisch-qualitätsgesichert
 - H. Klassifikation: TTP, ISO 15189, RiliBÄK als verbindliche prozessuale Architektur; fachgebietsspezifische Klassifikationen (WHO-Klassifikation hämatologischer Neoplasien, TNM, EUCAST, ICD-10)
@@ -213,7 +310,7 @@ vgl. MT-Familie – Synthese Abschnitt 6
 - Auftragsverstehen
 - Indikations- und Sicherheitsprüfung
 - Vorbereitung und Durchführung
-- Berufseigene Bewertungstätigkeit (profession-spezifisch: Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR, technische Validation der MTL); Ergebnis in allen drei Fällen ein Fachbefund der jeweiligen epistemologischen Kategorie
+- Berufseigene Bewertungstätigkeit (profession-spezifisch: Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR, technische und biomedizinische Validation der MTL); Ergebnis in allen drei Fällen ein Fachbefund der jeweiligen epistemologischen Kategorie
 - Übergabe an den verantwortlichen Behandler
 - Reflexion und Konsequenzen
 
@@ -233,6 +330,10 @@ Dieses Modell ersetzt die sehr vorläufige Modellskizze aus v0.1 und ist auf Gru
 - wie lässt sich das Konzept einer berufseigenen Befundvalidation so in deutsche Lehr- und Praxismaterialien übersetzen, dass es weder als verkappte ärztliche Diagnose noch als blosse Geräteoperation missverstanden wird; die Begriffsregelung Fachbefund / Vorbefundung aus Trias der Befundkategorien Abschnitt 2.4 ist hier ein didaktischer Anker
 - in welchem Mass kann eine MT-übergreifende Reasoning-Sprache realistisch in die schulische Ausbildung integriert werden, ohne die profession-spezifische Tiefe zu kannibalisieren
 - welche Konsequenzen hat die Doppelnatur der MTR (Diagnostik punktuell, Strahlentherapie längsperspektivisch) für die Architektur eines gemeinsamen Phasenmodells; ist eine doppelte Anwendung des Modells tragfähig oder braucht die Strahlentherapie ein eigenes Verlaufsmodell
+- Achse J, Verortung von ATA: ist die Bezugsgröße der perioperative Verlauf (Vigilanz und Eskalation) statt eines Untersuchungsprozesses; die ATA-OTA-APrV kennt keine Bezugswissenschaftsklausel im MTAPrV-Format, zu prüfen, ob ein funktionales Äquivalent existiert
+- Achse J, Verortung von DA und SLT: beide haben Prozessmodelle bzw. Klassifikationsrahmen, aber keine normativ gesetzte Bezugsgröße im Verordnungstext; ist J bei ihnen verbandlich statt normativ besetzt, und was folgt daraus für die Verbindlichkeit
+- Achse J, Verhältnis zu Achse H: ist der Klassifikationsrahmen bei der SLT tatsächlich die Bezugsgröße, oder fallen H und J dort nur zusammen
+- Achse J, Verordnungsbegründung: ob eine Kommentierung der MTAPrV (medhochzwei, 2. Aufl. 2024) die berufsspezifische Differenzierung der Bezugswissenschaften ausdrücklich begründet, was die Achse von einer Lesart zu einem Befund machen würde; die amtliche Entwurfsbegründung (BR-Drs. 635/21) nennt die Bezugswissenschaften nur im Anlagentext, nicht in der Begründung (geprüft 2026-09-16)
 
 ### 6.3 Neu aufgeworfen
 
@@ -243,7 +344,7 @@ Dieses Modell ersetzt die sehr vorläufige Modellskizze aus v0.1 und ist auf Gru
 ## 7. Bezug zu PiCA und zu nachgelagerten Dokumenten
 
 - die Achsen sind nicht direkt PiCA-spezifisch; sie strukturieren die Berufsprofile auf einer Meta-Ebene
-- für die spätere Anwendung von PiCA gilt: berufstypische Akzentsetzung folgt aus den Achsen (insbesondere F, G, H, I) und übersetzt sich in need-to-know vs. nice-to-know
+- für die spätere Anwendung von PiCA gilt: berufstypische Akzentsetzung folgt aus den Achsen (insbesondere F, G, H, I und J) und übersetzt sich in need-to-know vs. nice-to-know
 - die konkrete PiCA-Anwendung wird in separaten Dokumenten geführt
 - für die MT-Familie liegt mit MT-Familie – Synthese eine konsolidierte Bezugsfassung vor, die für die Lehrmaterialentwicklung und für die PiCA-Filterung herangezogen werden kann
 
@@ -253,119 +354,4 @@ Dieses Modell ersetzt die sehr vorläufige Modellskizze aus v0.1 und ist auf Gru
 - profession-spezifische Konkretisierung der querliegenden Reasoning-Sprache für jede Ausbildung in separaten Dokumenten
 - Anwendung der Profil-Filter auf einzelne PPMs in der PiCA-Wissensbasis
 
-> Hinweis: alle Zuordnungen sind unter Vorbehalt der jeweils aktuellen Rechtslage und der berufspolitischen Entwicklung zu lesen. Die in v0.2 belegten MT-Verortungen ersetzen die hypothetischen Verortungen aus v0.1; sie können bei künftigen Reformschritten (z. B. einer Akademisierung der MT-Berufe in Deutschland, einer Novellierung des MTBG oder einer expliziten Kodifizierung von advanced-practice-Rollen) erneut zu prüfen sein. Die in v0.3 eingeführte konsequente Trennung zwischen Tätigkeitsbegriffen (Vorbefundung, Beurteilung der Qualität der Ergebnisse, Validierung) und Ergebnisbegriff (Fachbefund) folgt der Sprachregelung aus Trias der Befundkategorien Abschnitt 2.4.
-
-
----
-
-# NACHTRAG v0.4 (2026-07-15) — zur Einarbeitung
-
-> Angehängt statt eingearbeitet, weil der Lesezugriff auf den Vault zum Zeitpunkt der Erstellung ausfiel und der aktuelle Stand des Dokuments nicht geprüft werden konnte. **Achse J gehört in Abschnitt 2 hinter Achse I**, die Tabellenzeile in Abschnitt 3. Nach Einarbeitung ist dieser Nachtrag zu löschen.
->
-> Herleitung und Belege: MTF – Rechtsrahmen und curriculare Freiheit, dort Abschnitte 3, 5.2 und 7.3–7.4.
-
-## J. Bezugsgröße der Wissensselektion
-
-**Leitfrage**: Worauf wird das bezugswissenschaftliche Grundlagenwissen zurückgebunden — und woran bemisst sich damit need-to-know?
-
-> Die Frage lautet **nicht** „Brauchen die das?" — das ist ohne Bezug unbeantwortbar.
-> Sie lautet: **„Brauchen die das wofür?"**
-
-Need-to-know ist keine Eigenschaft eines Inhalts, sondern eine **Relation zu einer Bezugsgröße**. Ohne definierte Bezugsgröße gibt es keine Selektion, sondern nur Geschmack, Tradition und Verhandlungsmacht im Kollegium. Die Selektionskraft ist **umgekehrt proportional zur Weite der Bezugsgröße**: Bei maximaler Weite („Gesundheitsberuf") ist alles rückgebunden — und damit nichts.
-
-### Ausprägungen
-
-- **normativ definierter Prozess** — die Bezugsgröße steht im Verordnungstext selbst (alle vier MT-Berufe, jeweils verschieden)
-- **formalisiertes Prozessmodell des Berufsverbands** — G-NCP der DA; Total Testing Process der MTL (zusätzlich zum Normtext)
-- **Klassifikationsrahmen als Ordnungsgröße** — ICF/ICF-CY bei der SLT
-- **Situations- und Vigilanzrahmen** — zu erwarten für ATA (perioperativer Verlauf statt Untersuchungsprozess), zu prüfen
-- **diffuses Berufsbild („Gesundheitsberuf")** — **Nullselektion**
-
-### Belegte Verortung: die MTAPrV schneidet je Anlage verschieden zu
-
-Die vier Anlagen der MTAPrV nennen **nicht dieselben** Bezugswissenschaften und **nicht denselben** Zielbegriff der Transferklausel:
-
-| | MTL (Anl. 1) | MTR (Anl. 2) | MTF (Anl. 3) | MTV (Anl. 4) |
-|---|---|---|---|---|
-| Anatomie | **—** | „(Röntgen- und Schnittbild-)" | **„(Patho-)"** | **—** |
-| (Patho-)Biochemie | ✓ | — | — | ✓ |
-| Chemie | ✓ | ✓ | **—** | ✓ |
-| Mathematik | ✓ | **—** | ✓ | ✓ |
-| **Transfer „auf …"** | den **biomedizinischen Analyseprozess** | den **Prozess der Bildgebung / Bestrahlung / nuklearmed. Therapie** | den **funktionsdiagnostischen Prozess** | den **biomedizinischen Analyseprozess** |
-
-Die Differenzierung folgt der epistemologischen Kategorie des jeweiligen Fachbefunds (Achse I, vgl. Trias der Befundkategorien):
-
-- **kompositorisch-stofflich** (MTL, MTV): Biochemie und Chemie ja, **Anatomie gar nicht** — wer stoffliche Zusammensetzung bestimmt, braucht keine Topografie
-- **strukturell-morphologisch** (MTR): Anatomie ja, aber **modalitätsgebunden** — nicht allgemeine Anatomie, sondern Röntgen- und Schnittbildanatomie
-- **funktionell-dynamisch** (MTF): Anatomie, Physiologie, Mathematik ja — **Chemie nein**; wer Antwortdynamik misst, braucht Ableitorte, Erzeugungsmodelle und Signalauswertung, keine Stoffanalytik
-
-> Wäre die Bezugsgröße der Gesundheitsberuf, wären die vier Listen gleich. Sie sind es nicht.
-
-*Vorbehalt: Zwei Auffälligkeiten sprechen gegen eine vollständig durchdachte Systematik — MTR ohne Mathematik ist bei Dosimetrie schwer erklärbar, und bei MTL stehen „Medizin" und „(Patho-)Physiologie" nebeneinander, obwohl Anatomie fehlt. Ein Teil der Differenzierung dürfte redaktionell sein. Die Deutung als Trias-Schnittmuster ist Interpretation; die Differenzierung selbst ist Normtext.*
-
-### Historische Dimension: die Sockel-Logik und ihr Ende
-
-Die „Gesundheitsberuf"-Bezugsgröße ist keine Nachlässigkeit, sondern die **Gründungsidee des MTA-Berufs**:
-
-- **1921**: Der Lette-Verein konstituiert den Beruf über ein für Radiologie *und* Labor **übertragbares Grundwissen**. Übertragbarkeit ist Konstruktionsprinzip, nicht Nebenfolge.
-- **1994**: Die MTA-APrV verankert sie normativ — die Fächer Berufskunde (40), Mathematik (40), Biologie/Ökologie (40), Hygiene (40), Statistik (20), Erste Hilfe (20) und Fachenglisch (40) sind in **allen vier Anlagen stundengleich identisch**. Ein Sockel von **240 Stunden**.
-- **2021/23**: Die MTAPrV beseitigt ihn. Vier getrennte Anlagen, vier Zuschnitte, vier Prozessbegriffe.
-
-Wer heute in Sockel-Kategorien denkt, denkt also **in der Struktur der Vorgängerverordnung** — nicht falsch, sondern historisch.
-
-**Sonderfall MTF**: Sie ist der einzige der vier, der **nicht aus diesem Stamm** kommt. Das MTA-G 1971 kannte nur MTLA, MTRA und VMTA. Die MTF entstand eigenständig in der DDR (Jena ab 1974, Anfang der 1980er sechs Ausbildungseinrichtungen) und im Westen aus landesrechtlichen Spezialausbildungen (neurologisch-otologisch, audiologisch-phoniatrisch). Beleg: **§ 13 MTAG 1993** überführt West-Erlaubnisse nur nach § 1 Nr. 1, 2 und 4 — **Nr. 3 fehlt**; DDR-Erlaubnisse dagegen nach Nr. 1, 2 und 3 — **Nr. 4 fehlt**. Die Anlage 3 MTA-APrV 1994 war damit eine **Einpassung in ein fremdes Schema**, der 240-Stunden-Sockel für die MTF doppelt fremd: historisch und kategorial.
-
-### Der älteste Beleg: das DDR-Curriculum von 1982
-
-Achse J ist keine Lesart des heutigen Normtextes. Sie ist **39 Jahre älter als die MTAPrV** — und im DDR-Curriculum ungleich sichtbarer, weil dort die Bezugsgröße **im Fachnamen** steht statt in einer Transferklausel.
-
-Quelle: *Fachschulberufe, Teil 3* (Zentralstelle für Lehr- und Organisationsmittel des Ministeriums für Hoch- und Fachschulwesen, Zwickau, 1982), referiert bei Seifert (MTA Dialog 02/2019, Langfassung auf dvta.de).
-
-| DDR-Fachrichtung | Befundkategorie | Benennung der naturwissenschaftlichen Grundlagen |
-|---|---|---|
-| MT-Laborassistent | kompositorisch-stofflich | „Mathematik", „Chemie" — **fachsystematisch** |
-| MT-Radiologieassistent | strukturell-morphologisch | „Grundlagen der Mathematik", „Physik" — **fachsystematisch** |
-| **MT-Assistent für Funktionsdiagnostik** | **funktionell-dynamisch** | **„mathematische / chemische / physikalische Grundlagen der Funktionsdiagnostik"** — **funktional** |
-| **Audiologie-Phoniatrie-Assistent** | **funktionell-dynamisch** | **„physikalische Grundlagen der Audiometrie/Phoniatrie"** — **funktional** |
-
-> Genau die beiden **funktionsdiagnostischen** Berufe der DDR hatten funktional benannte Grundlagen. Die stoff- und bildbezogenen nicht.
-
-Der Zusammenhang zwischen Befundkategorie (Achse I) und Bezugsgröße (Achse J) ist damit nicht nur aus der MTAPrV rekonstruierbar, sondern **zweifach unabhängig belegt** — in zwei Rechtssystemen, die voneinander nichts wussten.
-
-Zwei weitere Strukturmerkmale des DDR-Curriculums, die für J relevant sind:
-
-- Ein eigenständiges Fach **„Grundlagen der Funktionsdiagnostik"**, den Organsystemen **vorgelagert**. Die Bezugsgröße war dort nicht nur Selektionsmaßstab, sondern eigener Lehrgegenstand.
-- Konsequente **Doppelung Fachtheorie / Fachmethodik** je Säule (Neuro-Elektro, Atem, Herz-Kreislauf).
-
-**Ein Vorbehalt, der die Achse präzisiert**: Die DDR-MTF hatte „chemische Grundlagen der Funktionsdiagnostik" *und* „Grundlagen der medizinischen Biochemie". Die MTAPrV nennt für MTF **keine Chemie**. Zwei Systeme, beide funktional argumentierend, kommen bei derselben Frage zu entgegengesetzten Antworten (Streitpunkt vermutlich die Blutgasanalyse).
-
-> Die Bezugsgröße **determiniert** die Auswahl nicht. Sie macht sie **begründungspflichtig**.
-
-Das ist die genaue Leistung von Achse J — und zugleich ihre Grenze.
-
-**Die Zwischenzeit 1994–2022**: Die MTA-APrV überschrieb die funktionale Benennung fachsystematisch. Aus „physikalische Grundlagen der Funktionsdiagnostik" wurde „Physik, 120 Stunden, 5.1–5.8: Größen und Einheiten, Mechanik, Wärmelehre, Optik … Grundlagen der Atomphysik". Achse J war für die MTF also **von 1974 bis 1993 besetzt, von 1994 bis 2022 überschrieben und seit 2023 wieder besetzt** — in schwächerer Form als 1982.
-
-### Stellung im Achsengefüge
-
-Achse J liegt **quer** zu F und I und ist deren Bindeglied:
-
-```
-I (Befundkategorie)  →  J (Bezugsgröße)  →  F (Default-Wissenstiefe)
-```
-
-Die Befundkategorie bestimmt, worauf sinnvoll zurückgebunden werden kann. Die Bezugsgröße bestimmt, welches Wissen in welcher Tiefe erforderlich ist. F ist damit nicht unabhängig gesetzt, sondern **Folge** von I über J.
-
-Praktische Konsequenz: Ein Curriculum, das J unbestimmt lässt, kann F nicht begründen — und produziert denselben Grundlagenkanon für MTF, MTR und MTL. Damit begründet es genau die Austauschbarkeit, gegen die die MT-Berufe seit Jahrzehnten anargumentieren. **J ist berufsbildkonstitutiv, nicht bloß didaktisches Hilfsmittel.**
-
-### Zeile für die Vergleichstabelle in Abschnitt 3
-
-| Achse | DA | SLT | MTF | MTR | MTL |
-| --- | --- | --- | --- | --- | --- |
-| J. Bezugsgröße der Wissensselektion | Prozessmodell G-NCP; Ernährungstherapie im Versorgungskontext | ICF/ICF-CY als Ordnungsgröße; Teilhabe als Zielbezug | **funktionsdiagnostischer Prozess** (Anlage 3 KB I lit. a MTAPrV); Bezugswissenschaften ohne Chemie, Anatomie unspezifiziert | **Prozess der Bildgebung, der Bestrahlung, der nuklearmedizinischen Therapie** (Anlage 2 MTAPrV); Anatomie modalitätsgebunden, ohne Mathematik | **biomedizinischer Analyseprozess** (Anlage 1 MTAPrV); ohne Anatomie, mit Biochemie und Chemie; zusätzlich TTP als Prozessmodell |
-
-### Offene Fragen zu Achse J
-
-- [ ] Verortung von ATA: Ist die Bezugsgröße der perioperative Verlauf (Vigilanz und Eskalation) statt eines Untersuchungsprozesses? Die ATA-OTA-APrV kennt keine Bezugswissenschaftsklausel im MTAPrV-Format — zu prüfen, ob ein funktionales Äquivalent existiert.
-- [ ] Verortung von DA und SLT: Beide haben Prozessmodelle bzw. Klassifikationsrahmen, aber **keine normativ gesetzte Bezugsgröße im Verordnungstext**. Ist J bei ihnen verbandlich statt normativ besetzt — und was folgt daraus für die Verbindlichkeit?
-- [ ] Verhältnis zu Achse H: Ist der Klassifikationsrahmen bei der SLT tatsächlich die Bezugsgröße, oder fallen H und J dort nur zusammen?
-- [ ] Ob die Verordnungsbegründung zur MTAPrV (medhochzwei, 2. Aufl. 2024) die berufsspezifische Differenzierung der Bezugswissenschaften ausdrücklich begründet — das würde die Achse von einer Lesart zu einem Befund machen.
+> Hinweis: alle Zuordnungen sind unter Vorbehalt der jeweils aktuellen Rechtslage und der berufspolitischen Entwicklung zu lesen. Die in v0.2 belegten MT-Verortungen ersetzen die hypothetischen Verortungen aus v0.1; sie können bei künftigen Reformschritten (z. B. einer Akademisierung der MT-Berufe in Deutschland, einer Novellierung des MTBG oder einer expliziten Kodifizierung von advanced-practice-Rollen) erneut zu prüfen sein. Die in v0.3 eingeführte konsequente Trennung zwischen Tätigkeitsbegriffen (Vorbefundung, Beurteilung der Qualität der Ergebnisse, Validierung) und Ergebnisbegriff (Fachbefund) folgt der Sprachregelung aus Trias der Befundkategorien Abschnitt 2.4. Achse J (v0.4) ist aus MTF – Rechtsrahmen und curriculare Freiheit hergeleitet; die Differenzierung der Bezugswissenschaften je Anlage ist Normtext, ihre Deutung als Trias-Schnittmuster Interpretation.

@@ -267,6 +267,19 @@ Dann bestehen zwei Möglichkeiten
 
 Damit werden langsame Struktur- oder Empfindlichkeitsänderungen in das Modell integriert.
 
+#### Zwei Wege zu einer Parameteränderung
+
+Die oben genannten Beispiele sind sämtlich **strukturell getragen**: Der veränderte Kennwert beruht auf einem materiellen Umbau von Gewebe oder Zelle. Das ist eine Eigenschaft der Beispielauswahl, nicht der Definition. Die Definition verlangt nur, dass ein zuvor als konstant behandelter Parameter nicht mehr als feste Größe beschreibbar ist.
+
+Deshalb sind zwei Wege zu unterscheiden, die beide zu Klasse 2 führen:
+
+- **strukturell getragene Parameteränderung:** Der Kennwert ändert sich durch materiellen Umbau. Beispiele siehe oben.
+- **erlernte Parameteränderung:** Der Kennwert ändert sich durch Lernen, also durch die dauerhafte Verschiebung einer Gewichtung, einer Erwartung oder eines Sollwerts in einem informationsverarbeitenden System, ohne dass ein materieller Umbau die primäre Erklärungsebene bildet. Beispiel: eine durch Lernen verschobene Gewichtung von Vorhersage und sensorischer Rückmeldung.
+
+Beide gehören zu Klasse 2, weil sich in beiden Fällen ein **Kennwert** des bestehenden Systems ändert und nicht sein **Betriebszustand**. Ein erlernt verschobener Sollwert verhält sich im Modell wie ein Parameter und nicht wie ein Eingang. Das unterscheidet ihn von der Sollwert- oder Modulationslage der Klasse 3 (4.3), die an die auslösende Lage gebunden ist und mit ihr verschwindet. Die Grenze zwischen Klasse 2 und Klasse 3 ist an dieser Stelle **zeitlich**: vorübergehend an die Lage gebunden heißt Klasse 3, dauerhaft eingeschliffen heißt Klasse 2.
+
+Für die Modellierung ist der Unterschied folgenlos. Beide Wege werden gleich behandelt: als veränderter quasistatischer Parameter oder als langsame Zustandsgröße (7.3). Für die **Benennung** ist er entscheidend. Nur die strukturell getragene Form heißt **organisch**; die ausgeführte Begründung und die Folgen für den Begriff „funktionell“ stehen in Systemtheoretische Abgrenzung funktioneller, struktureller und psychogener Störungen.
+
 ### 4.3 Klasse 3: Änderung des Betriebsregimes, der Eingänge oder der Randbedingungen
 
 Hier bleibt die Struktur des Systems im Wesentlichen erhalten und es liegt zunächst auch keine primäre strukturelle Umbildung vor. Der Krankheitsprozess entsteht dadurch, dass das System in einen **extremen oder unphysiologisch belastenden Betriebszustand** gerät.
@@ -790,7 +803,7 @@ Primär liegt eine **Änderung des Betriebsregimes** vor.
 
 - massive Änderung neurohumoraler Inputs
 - veränderte Sollwertlage und Sympathikusaktivierung
-- funktionelle Fehlleistung auch ohne initiale Strukturänderung
+- Fehlfunktion auch ohne initiale Strukturänderung
 
 ### Beispiel D: Epileptischer Anfall
 
@@ -814,3 +827,10 @@ Der Krankheitsprozessbegriff dient in SOFL und PiCA als **gemeinsamer mechanisti
 in einer einheitlichen Sprache. Die Hierarchie lautet: **Krankheitsprozess → PPM-Netzwerk → PPM → Kaskaden**. Kaskaden sind die atomaren Bausteine; PPMs verkoppeln sie zu Regelkreisen; PPM-Netzwerke beschreiben das fault-Slot eines Illness-Scripts.
 
 Sein Kern besteht darin, Krankheit nicht primär als Namen, sondern als **dynamische Fehlorganisation von Funktionssystemen** zu beschreiben.
+
+---
+
+## Stand und Änderungen
+
+- 2026-10-25: Abschnitt 4.2 um den Unterabschnitt „Zwei Wege zu einer Parameteränderung“ erweitert (strukturell getragen gegen erlernt). Anlass: Bei der Bearbeitung des Requests `2026-10-09-funktionell-modellbegriff-und-klinischer-begriff.md` fiel auf, dass die Beispiele der Klasse 2 alle strukturell getragen sind, die Definition das aber nicht verlangt. Die Systemtheoretische Abgrenzung funktioneller, struktureller und psychogener Störungen hatte die Unterscheidung am selben Tag stellvertretend getroffen und auf diese Datei verwiesen; der Verweis ist damit eingelöst. Die vier Klassen, ihre Reihenfolge und alle übrigen Abschnitte sind unverändert (`JOURNAL.md` des SOFL-Repos, Eintrag 2026-10-25).
+- 2026-11-30: Beispiel C in Abschnitt 13 sagt „Fehlfunktion“ statt „funktionelle Fehlleistung“. Die Definition benutzt „Fehlfunktion“ bereits in 2.7 (pathologischer Zustand) und 3.1 (Kerndefinition); „Leistung“ hat in der Physik eine feste Bedeutung (Energie je Zeit). Inhalt und Klassenzuordnung des Beispiels sind unverändert. Anlass: Request `2026-11-30-begriff-stoffwechselleistung-im-berufsbild-da.md` (`JOURNAL.md` des SOFL-Repos, Eintrag 2026-11-30).

@@ -13,27 +13,29 @@ tags:
   - mtbg
   - befundkategorie
   - klinische-physiologie
-version: '0.2'
+version: '0.3'
 ---
 > Berufsbild-Anforderungsprofil für Medizinische Technolog:innen für Laboratoriumsanalytik (MTL).
 > Charakter: beschreibend, prinzipienorientiert, Meta-Ebene.
 > Konkretisierungen erfolgen in separaten Dokumenten.
-> Bezugsdokumente: Ausbildungsgang-spezifische Dokumenterstellung, Typologische Achsen der Berufsbilder, Trias der Befundkategorien, MT-Familie – Synthese, Berufsbild – DA, Berufsbild – SLT, Berufsbild – MTF, Berufsbild – MTR
+> Bezugsdokumente: Ausbildungsgang-spezifische Dokumenterstellung, Typologische Achsen der Berufsbilder, Trias der Befundkategorien, MT-Familie – Synthese, Berufsbild – DA, Berufsbild – SLT, Berufsbild – MTF, Berufsbild – MTR, Berufssozialisation in der MT-Familie
+> Begriffliche Konvention: "Fachbefund" als Standardbegriff für das MT-eigene Untersuchungsergebnis; "Laborbefund" (ebenso Histobefund, Zytobefund, mikrobiologischer Befund) als profession-spezifische Praxissprache der MTL; "Validierung" als gesetzlicher Tätigkeitsbegriff nach § 5 Abs. 1 MTBG, in der Fachsprache gestuft in technische und biomedizinische Validation (beide MTL) gegenüber der klinischen Validation (ärztlich); vgl. Trias der Befundkategorien Abschnitt 2.4.
 
 ---
 
 ## Versionshinweis
 
 - v0.1: Erstfassung mit gesetzlichem Rahmen, Tätigkeitsspektrum, Total Testing Process, internationaler Einordnung
-- v0.2 (aktuell): Integration der epistemologischen Bestimmung der MTL als Profession der kompositorisch-stofflichen Befundbeschreibung; positive Bestimmung der technischen Validation als kategorial reine punktuell-stoffliche Beurteilung; explizite Markierung dynamischer Funktionstests im Labor (oraler Glukosetoleranztest, ACTH-Test, Wasserdeprivationstest) als kategoriale Hybridität; HbA1c und vergleichbare integrative Parameter als Sonderfall der Zeitintegration markiert; Verweis auf die skandinavische Klinische Physiologie als institutionelles Gegenmodell, in dem die funktionell-dynamische Befundkategorie als eigenständige medizinische Disziplin etabliert ist; Verweise auf Trias der Befundkategorien
+- v0.2: Integration der epistemologischen Bestimmung der MTL als Profession der kompositorisch-stofflichen Befundbeschreibung; positive Bestimmung der technischen Validation als kategorial reine punktuell-stoffliche Beurteilung; explizite Markierung dynamischer Funktionstests im Labor (oraler Glukosetoleranztest, ACTH-Test, Wasserdeprivationstest) als kategoriale Hybridität; HbA1c und vergleichbare integrative Parameter als Sonderfall der Zeitintegration markiert; Verweis auf die skandinavische Klinische Physiologie als institutionelles Gegenmodell, in dem die funktionell-dynamische Befundkategorie als eigenständige medizinische Disziplin etabliert ist; Verweise auf Trias der Befundkategorien
+- v0.3 (aktuell, 2026-09-16): Begriffsumstellung gemäß Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" (profession-spezifisch "Laborbefund") als Ergebnisbegriff, "Vorbefund" an vier Stellen ersetzt; Stufung der Validation korrigiert: technische und biomedizinische Validation (Longitudinal- und Transversalbeurteilung unter Berücksichtigung des Patientenstatus) sind MTL-Aufgaben und enden mit der Freigabe des Laborberichts (Anlage 1 I.1.j MTAPrV; Kachler 2006), ärztlich ist die klinische Validation; die Zuschreibung der biomedizinischen Validation an die ärztliche Seite in v0.2 war unzutreffend; Rechtsangaben zur Praxisanleitung richtiggestellt (§ 19 Abs. 2 MTBG, § 8 Abs. 1 MTAPrV); die Angabe "60 bis 70 Prozent aller Diagnosen" als nicht belastbar gekennzeichnet; Quellen ergänzt. Anlass: Requests aus Doc_gen vom 2026-09-11 und 2026-09-15, bearbeitet im Projekt SOFL (2026-09-17: Verweis auf Berufssozialisation in der MT-Familie im Kopf ergänzt; berufliche Sozialisation und Persönlichkeitsbildung sind dort als Bezugsdokument ausgearbeitet, nicht als eigener Abschnitt des Profils)
 
 ## 1. Leitbild und Selbstverständnis
 
-- Profession der kompositorisch-stofflichen Befundbeschreibung: die MTL erstellt eigenverantwortliche Vorbefunde über die stoffliche Zusammensetzung von Probenmaterial (Konzentration, Aktivität, Anwesenheit) sowie über die zelluläre und morphologische Struktur in histologischen, zytologischen und mikrobiologischen Präparaten
+- Profession der kompositorisch-stofflichen Befundbeschreibung: die MTL erstellt eigenverantwortliche kompositorisch-stoffliche Fachbefunde (in der Praxissprache: Laborbefunde) über die stoffliche Zusammensetzung von Probenmaterial (Konzentration, Aktivität, Anwesenheit) sowie über die zelluläre und morphologische Struktur in histologischen, zytologischen und mikrobiologischen Präparaten
 - positive epistemologische Bestimmung: die MTL beantwortet die Frage, was in der Probe in welcher Menge oder Form enthalten ist; sie ist damit kategorial unterschieden von der MTR (strukturell-morphologische Befundkategorie auf der Ebene des Patientenkörpers) und von der MTF (funktionell-dynamische Befundkategorie); vgl. Trias der Befundkategorien
 - inhärente Zeitlogik: Momentaufnahme zum Entnahmezeitpunkt; Verlauf nur durch Wiederholung der Probennahme; Sonderfall sind integrative Parameter wie HbA1c, die selbst eine Zeitintegration darstellen und damit innerhalb der kompositorisch-stofflichen Kategorie eine quasi-funktionelle Aussage erlauben
 - historische Tradition: Folin, Van Slyke, Astrup als Begründer der modernen Klinischen Chemie; Pasteur, Koch in der Mikrobiologie; modern fortgesetzt in Molekularpathologie, Genetik und Hochdurchsatz-Diagnostik
-- analytisch-diagnostisch tätige Berufsgruppe: gesetzlich anerkannte Schlüsselrolle im diagnostischen System; international wird die Bedeutung labordiagnostischer Befunde mit 60 bis 70 Prozent aller medizinischen Diagnosen quantifiziert
+- analytisch-diagnostisch tätige Berufsgruppe: gesetzlich anerkannte Schlüsselrolle im diagnostischen System; die im Fach verbreitete Angabe, 60 bis 70 Prozent aller medizinischen Diagnosen hingen von Laborbefunden ab, geht auf Forsman (1996) zurück, der dafür keine Daten anführt, und ist nicht belastbar (spätere Untersuchungen streuen je nach Definition von "Entscheidung" zwischen etwa 35 und 66 Prozent); sie ist ein Identitätsmotiv des Berufs, kein Befund, und eignet sich im Unterricht als Beispiel für Quellenkritik (vgl. Abschnitt 13.6)
 - gesellschaftspolitischer Auftrag: methodisch und qualitätsgesicherte Erhebung labordiagnostischer Befunde als Grundlage ärztlicher Diagnostik und Therapieentscheidungen
 - berufsethische Grundhaltung: Ergebnisqualität, Patientensicherheit und Verantwortungsbewusstsein "hinter der Probe" - die Patient:in steht trotz fehlendem direktem Kontakt im Mittelpunkt der Tätigkeit
 - berufspolitischer Stand: in Deutschland weiterhin schulisch ausgebildet; im internationalen Vergleich (UK, USA, Österreich, Schweiz, weite Teile Europas) deutlicher Akademisierungsrückstand; in den DACH-Nachbarländern ist die Profession seit über 20 Jahren akademisiert
@@ -90,20 +92,21 @@ version: '0.2'
     - statistisch-qualitätsgesicherte Routinen (Levey-Jennings, Westgard-Regeln, Sigmametriken, Messunsicherheit)
     - präanalytisch-plausibilisierende Routinen (Probenqualität: Hämolyse, Lipämie, Ikterus, Gerinnselbildung, Probenmenge, Identitätsprüfung)
 - Beispiele zur Veranschaulichung
-    - akut auffällige Hämatologie: pathologisches Differenzialblutbild im Automaten; mikroskopische Plausibilisierung; Erkennen blastenverdächtiger Zellen; technische Validation des Befundes; Eskalation an die ärztliche Validation und ggf. an die anfordernde Klinik (Critical Value)
-    - Blutkultur-Diagnostik: Bebrütung, Erregeridentifikation (klassisch oder MALDI-TOF), Resistenzprüfung; technische Validation der Antibiogramme; sofortige Befundübergabe an die ärztliche Validation und gegebenenfalls Sepsis-Stewardship
+    - akut auffällige Hämatologie: pathologisches Differenzialblutbild im Automaten; mikroskopische Plausibilisierung; Erkennen blastenverdächtiger Zellen; technische und biomedizinische Validation des Befundes; Eskalation an die ärztliche klinische Validation und ggf. an die anfordernde Klinik (Critical Value)
+    - Blutkultur-Diagnostik: Bebrütung, Erregeridentifikation (klassisch oder MALDI-TOF), Resistenzprüfung; technische und biomedizinische Validation der Antibiogramme; sofortige Befundübergabe an die ärztliche klinische Validation und gegebenenfalls Sepsis-Stewardship
 
 ## 4. Verantwortlichkeit in der Patientenversorgung
 
 - Verantwortungsverteilung
-    - eigenverantwortlich: Durchführung gemäß Standards, Plausibilitätskontrolle der Präanalytik, technische Validation der Messwerte, Qualitätssicherung, Aufbereitung von Präparaten, Befundfreigabe in dem definierten Verantwortungsumfang
-    - in ärztlicher Anordnung eingebettet: Indikationsstellung der Untersuchung, biomedizinische bzw. klinische Validation und Befundung, klinische Diagnose und Therapieentscheidung
-- Technische Validation positiv bestimmt
-    - die gesetzlich verankerte Validierung im Sinne der technischen Validation ist die Operationalisierung der kompositorisch-stofflichen Befundbeschreibung im Sinne der Trias der Befundkategorien auf der Ebene der analytischen Plausibilität
-    - sie umfasst: Plausibilitätskontrolle der Präanalytik (Probenqualität, Identität, Transport), analytische Plausibilität der Messwerte (Reproduzierbarkeit, Methoden- und Geräteführung), statistische Qualitätskontrolle, Erkennen analytischer Probleme (Methodendrift, Interferenzen), Plausibilität gegen biologische Bezugsgrößen und Vorwerte
-    - sie ist nicht eine "verkürzte ärztliche Befundung", sondern eine kategorial reine Beurteilung der analytisch-statistischen Validität der stofflichen Aussage
-    - Begriffsabgrenzung in der deutschsprachigen Fachliteratur (Kachler, Halle): technische Validation als MTL-eigene Aufgabe versus biomedizinische bzw. klinische Validation als ärztliche Aufgabe (klinische Interpretation der Ergebnisse im Patient:innenkontext)
-    - in dieser Begriffsabgrenzung ist die epistemologische Trennung zwischen kompositorisch-stofflicher Beschreibung (MTL) und ärztlicher kategorialer Synthese (vgl. Trias der Befundkategorien Abschnitt 6) bereits präzise formuliert; die deutschsprachige Laboratoriumsmedizin ist hier weiter als die deutschsprachigen Schwesterdisziplinen MTF und MTR
+    - eigenverantwortlich: Durchführung gemäß Standards, Plausibilitätskontrolle der Präanalytik, technische und biomedizinische Validation der Messwerte, Qualitätssicherung, Aufbereitung von Präparaten, Befundfreigabe in dem definierten Verantwortungsumfang
+    - in ärztlicher Anordnung eingebettet: Indikationsstellung der Untersuchung, klinische Validation und Befundung, klinische Diagnose und Therapieentscheidung
+- Technische und biomedizinische Validation positiv bestimmt
+    - die gesetzlich verankerte Validierung (§ 5 Abs. 1 MTBG) ist die Operationalisierung der kompositorisch-stofflichen Befundbeschreibung im Sinne der Trias der Befundkategorien; sie ist in der Fachsprache und in Anlage 1 I.1.j MTAPrV ("Longitudinal- und Transversalbeurteilung (technische und biomedizinische Validation)") zweistufig
+    - technische Validation (methodische Ebene): Plausibilitätskontrolle der Präanalytik (Probenqualität, Identität, Transport), analytische Plausibilität der Messwerte (Reproduzierbarkeit, Methoden- und Geräteführung), statistische Qualitätskontrolle, Erkennen analytischer Probleme (Methodendrift, Interferenzen)
+    - biomedizinische Validation (Longitudinal- und Transversalbeurteilung): Plausibilität gegen biologische Bezugsgrößen der Person, Vorwerte und Delta-Check (Trendkontrolle), Konstellation mehrerer Parameter (Konstellationskontrolle), Extremwertkontrolle, Berücksichtigung des Patientenstatus und patientenbedingter Einfluss- und Störgrößen; sie endet mit der Freigabe des Laborberichts
+    - beide Ebenen sind MTL-Aufgabe; sie sind nicht eine "verkürzte ärztliche Befundung", sondern eine kategorial reine Beurteilung der analytischen und biomedizinischen Validität der stofflichen Aussage; das Ergebnis bleibt der kompositorische Fachbefund
+    - Begriffsabgrenzung nach Kachler (MTA Dialog 2006): technische Validation (methodische Ebene) und biomedizinische Validation (Beurteilung unter Bezug auf biologische Daten der Person) als MTL-Aufgaben; Indikationsstellung und klinische Interpretation der Ergebnisse im Patient:innenkontext als ärztliche Aufgabe (klinische Validation); dieselbe Stufung tragen die Empfehlende Richtlinie MTLA 13.02 Nordrhein-Westfalen (2011) und der Sache nach der Rahmenlehrplan von DVTA und DIW-MTA (2022, Module 4.1, 4.2, 5.1, 9.3)
+    - in dieser Stufung ist die epistemologische Trennung zwischen kompositorisch-stofflicher Beschreibung (MTL) und ärztlicher kategorialer Synthese (vgl. Trias der Befundkategorien Abschnitt 6) bereits präzise formuliert; die deutschsprachige Laboratoriumsmedizin ist hier weiter als die deutschsprachigen Schwesterdisziplinen MTF und MTR
 - typische Verantwortungssituationen
     - Erkennen kritisch erhöhter oder erniedrigter Werte (Critical Values) und unverzügliche Eskalation an die anfordernde Stelle
     - Erkennen positiver Befunde mit unmittelbarer Tragweite (positive Blutkultur, akut hochpathologische Gerinnung, malignitätsverdächtige Zellen, kreuzprobenrelevante Antikörperbefunde)
@@ -111,7 +114,7 @@ version: '0.2'
     - sicherheitsrelevante Aufgaben in der Transfusionsmedizin (Verwechslungsschutz, Verträglichkeitsprüfung)
 - Grenzen der Profession und Eskalationsprinzip
     - keine endgültige medizinische Befundung im Sinne einer klinischen Validation; keine klinische Diagnose; keine Therapieentscheidung
-    - keine kategoriale Vermischung: die MTL-Validation beschränkt sich auf die analytisch-statistische Plausibilität der stofflichen Aussage; klinische Schlussfolgerungen oder funktionelle Interpretationen (z. B. aus dynamischen Funktionstests) gehören nicht in die technische Validation, auch wenn die MTL die Untersuchungsanordnung mitverantwortet
+    - keine kategoriale Vermischung: die MTL-Validation beschränkt sich auf die analytische und biomedizinische Plausibilität der stofflichen Aussage (Messung, Probe, Vorwerte, Konstellation, Patientenstatus); klinische Schlussfolgerungen oder funktionelle Interpretationen (z. B. aus dynamischen Funktionstests) gehören nicht in die technische und biomedizinische Validation, auch wenn die MTL die Untersuchungsanordnung mitverantwortet
     - Eskalation an verantwortlichen Facharzt für Laboratoriumsmedizin, Mikrobiologie, Virologie, Pathologie oder Transfusionsmedizin bei medizinisch relevanten Befunden, analytischen Auffälligkeiten oder bei Critical Values
 - Verantwortungsbewusstsein als prägendes Berufsmerkmal
     - die gesetzliche Verankerung der Validierung als Vorbehaltsaufgabe macht eigenverantwortliche analytisch-statistische Beurteilung zum konstitutiven Bestandteil der Tätigkeit
@@ -135,9 +138,10 @@ Die MTL ist die Profession der kompositorisch-stofflichen Befundbeschreibung. Da
 
 ### 5.3 Lage in Deutschland
 
-- mit der Vorbehaltsaufgabe Validierung verfügt die MTL über eine gesetzlich verankerte berufseigene Bewertungskompetenz, die in der Fachliteratur klar präzisiert ist
-    - technische Validation: MTL-eigene Aufgabe, umfasst die analytische Plausibilität (analytische Reproduzierbarkeit, Geräte- und Methodenkontrolle, präanalytische Plausibilisierung, Fehlerausschluss); Begriffsabgrenzung nach Kachler (Halle) und in der DVTA-Tradition
-    - biomedizinische bzw. klinische Validation: ärztliche Aufgabe, umfasst die klinische Interpretation der Ergebnisse im Kontext der Patient:in
+- mit der Vorbehaltsaufgabe Validierung verfügt die MTL über eine gesetzlich verankerte berufseigene Bewertungskompetenz, die in der Fachliteratur und in Anlage 1 I.1.j MTAPrV klar gestuft ist
+    - technische Validation: MTL-Aufgabe, umfasst die analytische Plausibilität (analytische Reproduzierbarkeit, Geräte- und Methodenkontrolle, präanalytische Plausibilisierung, Fehlerausschluss); Begriffsabgrenzung nach Kachler (MTA Dialog 2006) und in der DVTA-Tradition
+    - biomedizinische Validation: MTL-Aufgabe, Longitudinal- und Transversalbeurteilung unter Berücksichtigung des Patientenstatus (Trend-, Konstellations- und Extremwertkontrolle, patientenbedingte Einfluss- und Störgrößen) bis zur Freigabe des Laborberichts (Anlage 1 I.1.j MTAPrV); unter dem alten Recht ebenso in der Empfehlenden Richtlinie MTLA 13.02 Nordrhein-Westfalen (2011) als Schülerkompetenz geführt
+    - klinische Validation: ärztliche Aufgabe, umfasst Indikationsstellung, die klinische Interpretation der Ergebnisse im Kontext der Patient:in und die Diagnose
 - die DVTA-Beschreibung des Aufgabenspektrums benennt einen Phasenrahmen, der mit dem internationalen TTP-Modell übereinstimmt
 - der Rahmenlehrplan von DVTA und DIW-MTA (2022) und das Mustercurriculum MTL strukturieren die Ausbildung kompetenzorientiert entlang dieser Architektur
 
@@ -180,9 +184,9 @@ International ist die Reasoning-Architektur in der Laboratoriumsmedizin am stär
 
 ### 5.6 Verhältnis zur ärztlichen Diagnose
 
-- vorbereitend (Befund als Grundlage), gleichzeitig mit eigenständigem analytischem Beurteilungsanteil im Rahmen der technischen Validation
+- vorbereitend (Befund als Grundlage), gleichzeitig mit eigenständigem analytischem und biomedizinischem Beurteilungsanteil im Rahmen der technischen und biomedizinischen Validation
 - die MTL stellt keine klinische Diagnose; sie führt aber eine eigenständige analytische Bewertung durch, die im internationalen Vergleich teilweise auch interpretative comments umfasst (UK)
-- die ärztliche biomedizinische bzw. klinische Validation ist die nachgelagerte Stufe und bezieht den klinischen Kontext der Patient:in ein
+- die ärztliche klinische Validation ist die nachgelagerte Stufe und bezieht den klinischen Kontext der Patient:in ein (Indikation, Interpretation, Diagnose)
 - die ärztliche Synthese integriert die kompositorisch-stoffliche Befundkategorie (MTL-Domäne) mit der strukturell-morphologischen (MTR-Domäne) und mit der funktionell-dynamischen (MTF-Domäne) zu einer kohärenten Diagnose; vgl. Trias der Befundkategorien Abschnitt 6
 
 ### 5.7 Charakteristische Fehlerquellen und Bias
@@ -193,7 +197,7 @@ International ist die Reasoning-Architektur in der Laboratoriumsmedizin am stär
 - Übergeneralisierung von Mustererkennung über die zulässige Varianz hinaus (z. B. in der Zellmorphologie)
 - premature closure bei eindeutig erscheinenden Konstellationen ohne Cross-Check
 - automation bias: unkritische Übernahme automatisierter Werte ohne Plausibilisierung
-- kategoriale Fehlattribution: ein punktueller Wert suggeriert einen Dauerzustand (z. B. Momentaufnahme ohne Berücksichtigung circadianer Schwankungen, ein Spitzenwert in der Stressreaktion ohne funktionelle Verlaufsbetrachtung); diese Schlussfolgerung gehört nicht in den MTL-Vorbefund, sondern in die ärztliche Synthese mit den anderen Befundkategorien
+- kategoriale Fehlattribution: ein punktueller Wert suggeriert einen Dauerzustand (z. B. Momentaufnahme ohne Berücksichtigung circadianer Schwankungen, ein Spitzenwert in der Stressreaktion ohne funktionelle Verlaufsbetrachtung); diese Schlussfolgerung gehört nicht in den kompositorischen Fachbefund der MTL, sondern in die ärztliche Synthese mit den anderen Befundkategorien
 
 ### 5.8 Verortung auf den typologischen Achsen
 
@@ -202,8 +206,8 @@ vgl. Typologische Achsen der Berufsbilder
 - A. Reasoning-Architektur: international etabliertes formales Prozess- und Reasoning-Modell vorhanden (Total Testing Process nach Lundberg/Plebani); deutsche MTL-Tradition operiert implizit entlang dieses Modells; international anschlussfähig auch an statistisch-qualitätsgesicherte Reasoning-Sprache (Westgard, Sigma, Six Sigma in Laboratory Medicine)
 - B. Zeitliche Architektur: punktuell und probenbezogen; in der histologischen und zytologischen Aufbereitung mit kurzen bis mittleren Verläufen über Stunden bis Tage; keine längsperspektivische Patient:innenführung; Sonderfall integrative Parameter (HbA1c) als implizite Zeitintegration in der stofflichen Aussage
 - C. Akteursrolle: durchführend, validierend und befundvorbereitend mit gesetzlich verankerter eigenverantwortlicher Validierung; zuliefernd zum ärztlichen Entscheider; der direkte Patient:innenkontakt fehlt meist
-- D. Berufseigene Diagnose oder Bewertung: keine klinische Diagnose, aber gesetzlich verankerte technische Validation als spezifische berufseigene Bewertungskompetenz, positiv bestimmt als kategorial reine Beurteilung der analytisch-statistischen Validität der stofflichen Aussage; methodologisch unterschiedlich zur Vorbefundung (MTF) und zur Bildqualitätsbewertung (MTR), aber strukturell auf gleicher Ebene
-- E. Verhältnis zur ärztlichen Diagnose: vorbereitend, mit eigenständigem analytisch-statistischem Beurteilungsanteil; die ärztliche biomedizinische Validation ist nachgelagert
+- D. Berufseigene Diagnose oder Bewertung: keine klinische Diagnose, aber gesetzlich verankerte Validierung (technische und biomedizinische Validation) als spezifische berufseigene Bewertungskompetenz, positiv bestimmt als kategorial reine Beurteilung der analytischen und biomedizinischen Validität der stofflichen Aussage; methodologisch unterschiedlich zur Vorbefundung (MTF) und zur Bildqualitätsbewertung (MTR), aber strukturell auf gleicher Ebene
+- E. Verhältnis zur ärztlichen Diagnose: vorbereitend, mit eigenständigem analytisch-statistischem Beurteilungsanteil; die ärztliche klinische Validation ist nachgelagert
 - F. Default-Wissenstiefe: vertieft auf molekularer, zellulärer und Stoffwechselebene; Organ und Organsystem orientierend, im Sinne der Verknüpfung von Laborbefund und Pathophysiologie
 - G. Reasoning-Modus: präanalytisch-plausibilisierend, analytisch-methodisch, postanalytisch-pattern-matching, mikroskopisch-mustererkennend, statistisch-qualitätsgesichert
 - H. Klassifikation: international etablierte und gesetzlich rezipierte Architektur (TTP, ISO 15189, RiliBÄK); fachgebietsspezifische Klassifikationen (z. B. WHO-Klassifikation hämatologischer Neoplasien, TNM für Histologie/Zytologie, EUCAST für Resistenztestung, ICD-10 für epidemiologische Infektionen)
@@ -230,11 +234,11 @@ vgl. Typologische Achsen der Berufsbilder
 ## 7. Prinzipien zur Wissensauswahl und -gewichtung
 
 - Leitprinzip
-    - need-to-know ist alles, was die qualitätsgesicherte Durchführung, die präanalytische Plausibilisierung, die technische Validation und die Mustererkennung trägt
+    - need-to-know ist alles, was die qualitätsgesicherte Durchführung, die präanalytische Plausibilisierung, die technische und biomedizinische Validation und die Mustererkennung trägt
     - nice-to-know ist klinischer Hintergrund, der die Einordnung erleichtert, aber für die analytische Validation nicht unmittelbar handlungsleitend ist
 - Akzentsetzung
     - starke Verschiebung in Richtung Stoffwechsel, Zelle, Molekül, Erreger und Methodik
-    - klinische Diagnose und Therapie bleiben ärztlich; das pathophysiologische Verständnis muss aber so weit reichen, dass kritische Befunde erkannt und sinnvoll an die ärztliche Validation übergeben werden können
+    - klinische Diagnose und Therapie bleiben ärztlich; das pathophysiologische Verständnis muss aber so weit reichen, dass kritische Befunde erkannt und sinnvoll an die ärztliche klinische Validation übergeben werden können
 - Bezug zur einheitlichen Wissensbasis
     - bei Anwendung auf eine geteilte Wissensbasis (beispielsweise PiCA) wirken Stoffwechselwege, zelluläre Prozesse, Erreger-Wirts-Interaktionen, Methoden- und Messprinzipien sowie statistische Variabilität als need-to-know-Filter
 - die konkrete Anwendung auf einzelne Inhalte erfolgt in separaten Dokumenten
@@ -267,14 +271,14 @@ vgl. Typologische Achsen der Berufsbilder
 - gegenüber Naturwissenschaftler:innen mit klinisch-diagnostischer Tätigkeit
     - Diplom-Biolog:innen, Biochemiker:innen, Naturwissenschaftler:innen mit Hochschulausbildung können nach § 6 MTBG vorbehaltene Tätigkeiten ausüben, wenn sie über die erforderlichen Fachkenntnisse verfügen; sie sind häufig in Spezial- und Forschungslaboren tätig
 - gegenüber Fachärzt:innen für Laboratoriumsmedizin, Mikrobiologie, Virologie, Pathologie und Transfusionsmedizin
-    - ärztliche Verantwortung für Indikation, biomedizinische Validation und klinische Befundung
-    - MTL-Verantwortung für Durchführung, technische Validation und Qualitätssicherung
+    - ärztliche Verantwortung für Indikation, klinische Validation und Befundung
+    - MTL-Verantwortung für Durchführung, technische und biomedizinische Validation, Freigabe des Laborberichts und Qualitätssicherung
 - gegenüber Cytotechnolog:innen, Histotechnolog:innen, Hämatologie-Assistenten in anderen Systemen
     - in Deutschland sind diese Spezialisierungen MTL-intern; international gibt es teilweise eigenständige Berufe (USA: HT, HTL, CT/SCT)
 - gegenüber Veterinärmedizinischen Technolog:innen (VMT)
     - eigene Vorbehaltsfelder im veterinärmedizinischen Bereich; gegenseitige Anerkennungswege geregelt nach 6 Monaten Aufsichtszeit (§ 6 MTBG)
 - gegenüber MTF
-    - epistemologische Grenze: MTL erstellt kompositorisch-stoffliche Vorbefunde auf der Probenebene, MTF funktionell-dynamische Vorbefunde auf der Patient:innenebene; in dynamischen Funktionstests im Labor (oraler Glukosetoleranztest, ACTH-Test, Wasserdeprivationstest, Insulintoleranztest) liegt eine kategoriale Hybridität vor; vgl. Trias der Befundkategorien Abschnitt 5
+    - epistemologische Grenze: MTL erstellt kompositorisch-stoffliche Fachbefunde auf der Probenebene, MTF funktionell-dynamische Fachbefunde auf der Patient:innenebene; in dynamischen Funktionstests im Labor (oraler Glukosetoleranztest, ACTH-Test, Wasserdeprivationstest, Insulintoleranztest) liegt eine kategoriale Hybridität vor; vgl. Trias der Befundkategorien Abschnitt 5
     - in Österreich umfasst die BMA-Tätigkeit explizit auch funktionsdiagnostische Verfahren (EKG, EEG, Spirometrie, NLG); in Deutschland sind diese Verfahren MTF-vorbehalten
 
 ### 9.2 International
@@ -329,7 +333,7 @@ vgl. Typologische Achsen der Berufsbilder
 
 - typische Kommunikations- und Übergabesituationen
     - mit anfordernden klinisch tätigen Ärzt:innen bei Critical Values und unklaren Befunden
-    - mit Fachärzt:innen für Laboratoriumsmedizin, Mikrobiologie, Virologie, Pathologie, Transfusionsmedizin (biomedizinische Validation, Kommunikation komplexer Konstellationen)
+    - mit Fachärzt:innen für Laboratoriumsmedizin, Mikrobiologie, Virologie, Pathologie, Transfusionsmedizin (klinische Validation, Kommunikation komplexer Konstellationen)
     - mit Pflege bei Probennahme, Identitätsprüfung, Befundübergabe; in Notfall- und Stationsroutine besonders relevant
     - mit Bioinformatiker:innen in molekularer Diagnostik (NGS, Variantenklassifikation)
     - mit Medizintechniker:innen und Geräteherstellern bei Methodenproblemen und Wartung
@@ -338,7 +342,7 @@ vgl. Typologische Achsen der Berufsbilder
     - in spezialisierten Bereichen integraler Bestandteil (Antibiotic Stewardship, Sepsis-Management, Transfusionsmedizin, hämatologische Tumorboards mit Beteiligung von Hämatomorphologie und Durchflusszytometrie)
     - Teilnahme an Demonstrationen, Falldiskussionen und Qualitätszirkeln je nach Setting
 - Dokumentations- und Berichtsformen
-    - strukturierter Befund mit technischer Validation und Plausibilitätskommentar
+    - strukturierter Laborbefund (kompositorischer Fachbefund) mit technischer und biomedizinischer Validation und Plausibilitätskommentar
     - Qualitätssicherungs-, Methodenvalidations- und Geräteführungsdokumentation
     - Critical-Value-Protokolle
 
@@ -349,20 +353,20 @@ vgl. Typologische Achsen der Berufsbilder
 - vier Kompetenzbereiche im Rahmenlehrplan
 - Ausbildungsvergütung verpflichtend, Schulgeld nicht mehr zulässig
 - Abschluss mit staatlicher Prüfung
-- 15-Prozent-Regelung für angeleitete Praxiszeit (Übergang von 10 auf 15 Prozent bis 2030)
-- Praxisanleitung erfordert berufspädagogische Zusatzqualifikation von mindestens 300 Stunden
+- Praxisanleitung im Umfang von mindestens 15 Prozent der praktischen Ausbildungsstunden (§ 19 Abs. 2 Satz 1 MTBG); die Länder können bis zum 31. Dezember 2030 einen geringeren Umfang zulassen, nicht unter 10 Prozent (Satz 2)
+- praxisanleitende Personen brauchen die Berufserlaubnis im jeweiligen Beruf, mindestens ein Jahr Berufserfahrung, eine berufspädagogische Zusatzqualifikation von mindestens 300 Stunden und jährlich mindestens 24 Stunden Fortbildung (§ 8 Abs. 1 MTAPrV)
 - berufspolitischer Stand: Akademisierung in Deutschland nicht umgesetzt; im internationalen Vergleich sind UK, USA und alle DACH-Nachbarländer akademisch ausgebildet
 
 ## 12. Implikationen für Curriculum und Lehrmaterialien
 
 - allgemeine didaktische Konsequenzen
     - Strukturierung von Inhalten entlang des Total Testing Process (präanalytisch, analytisch, postanalytisch, mit pre-pre und post-post als Erweiterung); diese Architektur ist sowohl international anschlussfähig als auch in der ISO 15189 gesetzlich rezipiert
-    - explizite Aufnahme einer Reasoning-Sprache mit den Begriffen technische Validation, Plausibilitätskontrolle, Critical Value, Delta Check, Reference Change Value, statistische Qualitätssicherung; dies erleichtert die didaktische Strukturierung der gesetzlich verankerten Vorbehaltsaufgabe Validierung
+    - explizite Aufnahme einer Reasoning-Sprache mit den Begriffen technische und biomedizinische Validation, Plausibilitätskontrolle, Critical Value, Delta Check, Reference Change Value, statistische Qualitätssicherung; dies erleichtert die didaktische Strukturierung der gesetzlich verankerten Vorbehaltsaufgabe Validierung
     - explizite Einführung der epistemologischen Bestimmung der MTL als Profession der kompositorisch-stofflichen Befundbeschreibung; das mentale Modell des stofflichen Denkens auf molekularer und zellulärer Ebene sollte curricular ähnlich prominent ausgebaut werden wie räumliches Denken in der MTR-Ausbildung und funktionelles Denken in der MTF-Ausbildung
-    - explizite Reflexion über die kategoriale Reinheit des Vorbefunds und über die Grenzen zur strukturell-morphologischen (MTR) und funktionell-dynamischen (MTF) Befundkategorie; vgl. Trias der Befundkategorien
+    - explizite Reflexion über die kategoriale Reinheit des Fachbefunds und über die Grenzen zur strukturell-morphologischen (MTR) und funktionell-dynamischen (MTF) Befundkategorie; vgl. Trias der Befundkategorien
     - in dynamischen Funktionstests im Labor sollte die kategoriale Hybridität curricular reflektiert werden: die Untersuchungsanordnung ist funktionell-dynamisch (Provokation, zeitlicher Verlauf), die Endmessung kompositorisch-stofflich; das skandinavische Modell der Klinischen Physiologie macht diese Trennung institutionell sichtbar und kann als Reflexionsanker dienen
     - Visualisierungspräferenz: Zellbilder, Histologie- und Zytologie-Mikroskopie, Stoffwechselwege, Erregerillustrationen, Levey-Jennings-Karten, Methodenvergleichsdiagramme
-    - hohe didaktische Bedeutung von Fallbeispielen mit kompletten TTP-Wegen (von der Anforderung über die präanalytische Plausibilisierung bis zur technischen Validation und Eskalation)
+    - hohe didaktische Bedeutung von Fallbeispielen mit kompletten TTP-Wegen (von der Anforderung über die präanalytische Plausibilisierung bis zur technischen und biomedizinischen Validation und Eskalation)
     - "Patient hinter der Probe" als didaktische Grundhaltung; service user involvement und case-based learning sind international etablierte Ansätze
 - Prinzipien der Inhaltsminimierung
     - klinische Pathophysiologie nur, soweit sie Validation und Mustererkennung trägt
@@ -375,7 +379,7 @@ vgl. Typologische Achsen der Berufsbilder
 ### 13.1 Deutschland
 
 - MTBG, Gesetz über die Berufe in der medizinischen Technologie, in Kraft seit 1.1.2023. https://www.gesetze-im-internet.de/mtbg/
-- MTAPrV, Ausbildungs- und Prüfungsverordnung für Medizinische Technologinnen und Technologen, in Kraft seit 1.1.2023
+- MTAPrV, Ausbildungs- und Prüfungsverordnung für Medizinische Technologinnen und Technologen, in Kraft seit 1.1.2023; Anlage 1 (zu § 1), Kompetenzbereich I Nr. 1 Buchstaben j und l: "Longitudinal- und Transversalbeurteilung (technische und biomedizinische Validation)", Freigabe des Laborberichts, regelgeleitete Interpretation und Stufenanalytik
 - Bundesministerium für Gesundheit: Berufe in der medizinischen Technologie
 - DVTA: MTL-Berufsbeschreibung. https://dvta.de/mtl
 - DVTA und DIW-MTA: Rahmenlehrplan und Rahmenausbildungsplan für die humanmedizinischen MT-Berufe, Juli 2022; Mustercurriculum MTL
@@ -384,7 +388,9 @@ vgl. Typologische Achsen der Berufsbilder
 - Richtlinie der Bundesärztekammer zur Qualitätssicherung laboratoriumsmedizinischer Untersuchungen (RiliBÄK), aktuelle Fassung
 - DAkkS: Regel zur Akkreditierung von medizinischen Laboratorien nach DIN EN ISO 15189:2024 (R-15189, Revision 1.1, 2024)
 - DGKL (Deutsche Vereinte Gesellschaft für Klinische Chemie und Laboratoriumsmedizin) mit Leitlinien und Standards
-- Kachler M (Halle): Begriffsabgrenzung technische Validation und biomedizinische Validation in der laboratoriumsmedizinischen Praxis
+- Kachler M: Validation von Laborergebnissen. MTA Dialog 7 (2006), Heft 9. Stufung technische, biomedizinische und klinische Validation; die beiden ersten Ebenen sind MTL-Aufgabe (ePaper auf yumpu.com, gelesen am 2026-09-15 über eine automatische Zusammenfassung; Zitate und Seitenzahlen am Zeitschriftenoriginal noch nicht bestätigt)
+- Empfehlende Richtlinie MTLA 13.02 (Nordrhein-Westfalen, 2011), S. 53, 54, 59: biomedizinische Validation als Schülerkompetenz unter dem MTAG. https://www.mags.nrw/system/files/media/document/file/pflege_empfehlende_richtlinie_mtla_13_02.pdf
+- Loof T: MTLA im Spannungsfeld zwischen Ausbildungs- und Berufsrealität. BTU Cottbus-Senftenberg, Schriftenreihe Gesundheit IfG 3 (2021), S. 106: medizinische Plausibilitätskontrolle als Kernkompetenz der MTLA
 - ALM (Akkreditierte Labore in der Medizin) mit Stellungnahmen zu RiliBÄK und ISO 15189
 
 ### 13.2 Vereinigtes Königreich
@@ -393,7 +399,7 @@ vgl. Typologische Achsen der Berufsbilder
 - IBMS, Institute of Biomedical Science, mit Berufsbild, Registration Training Portfolio, Specialist Diplomas. https://www.ibms.org/
 - NSHCS, National School of Healthcare Science, mit STP-Curriculum für Clinical Scientist. https://nshcs.hee.nhs.uk/
 - exemplarische BSc-Programme: Westminster, Aston, Wolverhampton, Coventry, Keele
-- UK Pathology Awareness Briefing: 70 Prozent aller NHS-Diagnosen basieren auf Laborbefunden
+- UK Pathology Awareness Briefing: "70 Prozent aller NHS-Diagnosen basieren auf Laborbefunden" (Verbandsangabe ohne Datengrundlage, vgl. Abschnitt 1 und 13.6)
 
 ### 13.3 Vereinigte Staaten
 
@@ -420,6 +426,7 @@ vgl. Typologische Achsen der Berufsbilder
 - Plebani M, Sciacovelli L, Aita A: Quality indicators for the total testing process. Clin Lab Med (mehrere Arbeiten)
 - ISO 15189:2022/2024: Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz; verankert die TTP-Architektur als verbindliche Struktur
 - Westgard JO: Basic QC Practices und Six Sigma Quality Design and Control; Westgard-Regeln als Standard für interne Qualitätskontrolle
+- Forsman (1996) als Ursprung der Angabe "60 bis 70 Prozent aller Diagnosen"; Kritik und Folgestudien bei ASCLS: Why I Stopped Quoting the 70% Claim (Nachweis der Ursprungsquelle und der abweichenden Folgestudien); ausgearbeitet in der Themenanalyse Gesundheitsökonomie des MTL-Kurses (Doc_gen), Abschnitte 3.3 und 4.2
 - IBMS und NHS England: "patient behind the sample" als didaktische Grundhaltung in der UK-Ausbildung; Bashir et al.: service user involvement und interprofessional learning in Biomedical Science Education
 - Higgs J, Jones M (Hrsg.): Clinical Reasoning in the Health Professions, 3. Aufl., Elsevier 2008
 - ten Cate O et al.: Curriculum development for the workplace using Entrustable Professional Activities (EPAs). Med Teach (mehrere Arbeiten ab 2005); allgemeine Quelle für EPA-Ansatz, nicht MTL-spezifisch
@@ -435,12 +442,12 @@ vgl. Typologische Achsen der Berufsbilder
 
 - die hypothetische Verortung im Bezugsdokument Typologische Achsen der Berufsbilder hat sich in den meisten Punkten bewährt: probenbezogene und punktuelle zeitliche Architektur, fehlender direkter Patient:innenkontakt, analytisch-statistischer und mikroskopisch-mustererkennender Reasoning-Modus, gesetzlich verankerte berufseigene Bewertungskompetenz
 - der internationale Akademisierungsstand ist deutlich ausgeprägter als in Deutschland; in den DACH-Nachbarländern Schweiz und Österreich ist die MTL-Profession seit über 20 Jahren akademisiert
-- die epistemologische Bestimmung der MTL als Profession der kompositorisch-stofflichen Befundbeschreibung ist historisch in der Tradition Folin-Van-Slyke-Astrup verankert und durch das Vertiefungsdokument Trias der Befundkategorien explizit konzeptualisiert; die deutschsprachige Fachliteratur zur MTL hat mit der Begriffsabgrenzung technische versus biomedizinische Validation diese epistemologische Trennung am explizitesten ausgearbeitet
+- die epistemologische Bestimmung der MTL als Profession der kompositorisch-stofflichen Befundbeschreibung ist historisch in der Tradition Folin-Van-Slyke-Astrup verankert und durch das Vertiefungsdokument Trias der Befundkategorien explizit konzeptualisiert; die deutschsprachige Fachliteratur zur MTL hat mit der Stufung technische und biomedizinische Validation (MTL) gegen klinische Validation (ärztlich) diese epistemologische Trennung am explizitesten ausgearbeitet
 
 ### Was differenziert oder korrigiert werden sollte
 
 - die Reasoning-Architektur der MTL ist deutlich stärker formalisiert als die der MTF und der MTR: das Total Testing Process-Modell nach Lundberg/Plebani ist ein etabliertes formales Reasoning-Modell, das in der ISO 15189 verbindlich verankert ist; damit verfügt die MTL über eine konzeptuelle Anschlussfähigkeit, die in der MTF und in der MTR (noch) fehlt
-- Achse D (berufseigene Diagnose) ist bei der MTL durch den Begriff "Validierung" gesetzlich klar verankert; die Begriffsabgrenzung zwischen technischer Validation (MTL) und biomedizinischer Validation (Arzt) ist in der deutschsprachigen Fachliteratur etabliert
+- Achse D (berufseigene Diagnose) ist bei der MTL durch den Begriff "Validierung" gesetzlich klar verankert; die Stufung technische und biomedizinische Validation (MTL) gegen klinische Validation (Arzt) ist in der deutschsprachigen Fachliteratur etabliert und in Anlage 1 I.1.j MTAPrV übernommen
 - Achse C (Akteursrolle) ist bei der MTL fundamental verschieden von MTF und MTR: der direkte Patient:innenkontakt fehlt strukturell
 - mit v0.2 wird zusätzlich eine Achse I "Befundkategorie und epistemologische Position" eingeführt, die in das Bezugsdokument übergeht; die MTL-Verortung auf Achse I ist kompositorisch-stofflich im Idealtyp, mit ausgewiesenen Hybridfeldern (dynamische Funktionstests, integrative Parameter) und mit institutionellem Verweis auf das skandinavische Modell der Klinischen Physiologie
 
@@ -452,7 +459,7 @@ Die drei MT-Berufe haben jeweils eigene, gesetzlich verankerte berufseigene Bewe
 | --- | --- | --- | --- | --- | --- |
 | MTF | Vorbefundung (gesetzlich verankert) | signal- und messwertorientiert | punktuell, kurze Verläufe innerhalb der Untersuchung | direkt, kurz | funktionell-dynamisch |
 | MTR | Beurteilung der Qualität der Ergebnisse (gesetzlich verankert) | bild- und mustererkennungsorientiert, plus Strahlenschutz | doppelt: punktuell in Diagnostik, längsperspektivisch in Strahlentherapie | direkt, in Strahlentherapie längerfristig | strukturell-morphologisch |
-| MTL | Validierung im Sinne der technischen Validation (gesetzlich verankert) | präanalytisch-plausibilisierend, analytisch-methodisch, postanalytisch-pattern-matching, statistisch-qualitätsgesichert | punktuell, probenbezogen | meist fehlend | kompositorisch-stofflich |
+| MTL | Validierung im Sinne der technischen und biomedizinischen Validation (gesetzlich verankert) | präanalytisch-plausibilisierend, analytisch-methodisch, postanalytisch-pattern-matching, statistisch-qualitätsgesichert | punktuell, probenbezogen | meist fehlend | kompositorisch-stofflich |
 
 ### International verfügbare Modellbausteine, die für ein MT-übergreifendes Reasoning-Modell anschlussfähig sind
 

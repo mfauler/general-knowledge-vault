@@ -1,6 +1,6 @@
 ---
 profession: ''
-version: '0.1'
+version: '0.2'
 status: draft
 datum: '2026-05-01'
 autor: ''
@@ -84,6 +84,7 @@ Kernkapitel des Profils.
 - Kompetenzlevel-Konzept als Prinzip
 - EPA-Ansatz (Entrustable Professional Activities) als orientierender internationaler Standard, eingeführt durch ten Cate
 - Bezug zu vorhandenen offiziellen Rahmen, sofern existent
+- berufliche Sozialisation und Persönlichkeitsbildung (Kompetenzbereich IV bzw. V der MTAPrV): kein eigener Abschnitt im Profil; für die MT-Berufe im Bezugsdokument Berufssozialisation in der MT-Familie ausgearbeitet (Sozialisationsziel, Hebel, Nachweis, Unterschiede zu den Schwesterberufen), das Profil verweist im Kopf darauf (v0.2, 2026-09-17)
 
 ## 9. Abgrenzung zu verwandten Gesundheitsberufen
 

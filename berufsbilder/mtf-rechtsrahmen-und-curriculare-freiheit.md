@@ -8,8 +8,8 @@ bezug:
   - Unterrichtsstruktur und Methodik der Krankheitslehre - Herleitung aus SOFL
     und PiCA
 erstellt: 2026-07-15
-quellenstand: 2026-07-15
-status: Entwurf v0.5
+quellenstand: 2026-09-16
+status: Entwurf v0.6
 tags:
   - MTF
   - Berufsrecht
@@ -292,7 +292,7 @@ Praktische Ausbildung (Anlage 6 Teil C): 2.200 Std. **KB I bindet 68,3 % des Unt
 | Mündliche Prüfung | vier Fächer der Funktionsdiagnostik | komplexe Fallsituation (KB III + IV) |
 | Praktische Prüfung | vier Fächer der Funktionsdiagnostik | vier Prüfungsteile, alle KB |
 | Zeugnis | **Noten der Fächer und Fächergruppen** (§ 7 Abs. 2 MTA-APrV) | nur schriftlich/mündlich/praktisch + Gesamtnote (§ 55 Abs. 2 MTAPrV) |
-| Jahresnoten | fachbezogen | aus „Einzelnoten der Lernbereiche" (§ 7 Abs. 3) — *bundesrechtlich nicht definiert* |
+| Jahresnoten | fachbezogen | „Das Nähere zur Bildung der Jahresnoten regeln die Länder“ (§ 7 Abs. 3 MTAPrV); der Entwurf sah „Einzelnoten der Lernbereiche“ vor, der Bundesrat hat das gestrichen (BR-Drs. 635/21 (Beschluss) Nr. 3) — *bundesrechtlich nicht definiert*; Baden-Württemberg hat bislang keine MT-Notenbildungsverordnung erlassen (→ 6) |
 | Vorbehalt | Plausibilitätskontrolle (seit 1993) | Plausibilitätskontrolle **plus Vorbefundung** |
 | Röntgen/Strahlenschutz | nur mittelbar | **eigener KB II.5** |
 | Terminologie | krankheitsbild-/fächerorientiert | **„patientenzentriert und störungsbildorientiert"** |
@@ -345,7 +345,7 @@ Innerhalb von KB I kann eine Schule heute 550 Stunden Grundlagen unterrichten wi
 
 | Bezugswissenschaft | MTL (Anl. 1) | MTR (Anl. 2) | **MTF (Anl. 3)** | MTV (Anl. 4) |
 |---|---|---|---|---|
-| Anatomie | **—** | „(Röntgen- und Schnittbild-)" | **„(Patho-)"** | **—** |
+| Anatomie | **—** *(Analytik; Präparatetechnik: Anlage 1 I.2.a)* | „(Röntgen- und Schnittbild-)“ | **„(Patho-)“** | **—** |
 | (Patho-)Physiologie | ✓ | ✓ | **✓** | ✓ |
 | (Patho-)Biochemie | ✓ | — | **—** | ✓ |
 | Chemie | ✓ | ✓ | **—** | ✓ |
@@ -367,7 +367,7 @@ Auch der **Zielbegriff der Transferklausel** ist je Anlage verschieden:
 
 Die Differenzierung folgt der **epistemologischen Kategorie des jeweiligen Fachbefunds** (vgl. Trias der Befundkategorien):
 
-- **MTL/MTV (kompositorisch-stofflich)**: Biochemie und Chemie ja, **Anatomie gar nicht**.
+- **MTL/MTV (kompositorisch-stofflich)**: Biochemie und Chemie ja, **Anatomie in der Bezugswissenschaftsklausel gar nicht**. Das gilt für die biomedizinische Analytik (Anlage 1 KB I Nr. 1 lit. a); für die morphologische Präparatetechnik verlangt Anlage 1 KB I Nr. 2 lit. a „anatomisch-pathologisches, physiologisches, histologisches, histotechnologisches und zytologisches Wissen“ als eigenes Wissen, nicht als Bezugswissenschaft.
 - **MTR (strukturell-morphologisch)**: Anatomie ja, aber **modalitätsgebunden**.
 - **MTF (funktionell-dynamisch)**: Anatomie, Physiologie und Mathematik ja — **Chemie nein**.
 
@@ -382,7 +382,7 @@ Die Differenzierung folgt der **epistemologischen Kategorie des jeweiligen Fachb
 ## 6. Landesebene
 
 - **§ 24 Abs. 5 MTBG**: Kann-Bestimmung.
-- **Baden-Württemberg**: keine Landesvorgabe für MTF auffindbar. Per Umkehrschluss aufschlussreich: Für ATA/OTA weist das Sozialministerium einen Landesrahmenlehrplan aus (§ 2 Abs. 4 ATA-OTA-APrV). Für die MT-Berufe fehlt jede entsprechende Angabe. → **Einzige Steuerungsebene ist das schulinterne Curriculum.**
+- **Baden-Württemberg**: keine Landesvorgabe für MTF auffindbar. Per Umkehrschluss aufschlussreich: Für ATA/OTA weist das Sozialministerium einen Landesrahmenlehrplan aus (§ 2 Abs. 4 ATA-OTA-APrV). Für die MT-Berufe fehlt jede entsprechende Angabe. → **Einzige Steuerungsebene ist das schulinterne Curriculum.** *Nachgeprüft 2026-09-16 (landesrecht-bw.de, acht Suchläufe): Die einzige Landesnorm mit MTBG-Bezug ist § 3 der Heilberufe- und Gesundheitsfachberufe-Zuständigkeitsverordnung (Regierungspräsidien als zuständige Behörden und obere Schulaufsicht, Sozialministerium als oberste; MT-Einfügung durch Verordnung vom 9. Mai 2023, GBl. 2023 Nr. 9, rückwirkend zum 1. Januar 2023). Weder Lehrplan noch Notenbildungsverordnung für MT; für die Pflegeschulen existiert dagegen die Pflegeschulen-Notenbildungsverordnung von 2020. Schulgesetz und Notenbildungsverordnung des Kultusministeriums gelten für die Gesundheitsfachschulen nicht (§ 2 Abs. 3 Nr. 3 SchG). Belege im Request an Doc_gen vom 2026-09-16 (`normen/requests/`).*
 - **Sachsen**: landesweit freigegebene **Stundentafel** (nicht: ausformulierter Lehrplan), SMK/LaSuB, freigegeben 15.10.2022, gültig ab 2023, 2024 redaktionell überarbeitet.
 
 | Lernfeld | Ustd. | Bezug Anlage 3 MTAPrV |
@@ -522,7 +522,7 @@ Beides folgt aus derselben Klausel — und verlagert die Entscheidung auf eine E
 
 ### 8.3 Anatomie (alt 60 Std.)
 
-- **Modus 1**. **MTF ist der einzige MT-Beruf mit unspezifizierter Anatomie** (MTR: modalitätsgebunden; MTL und MTV: gar keine). Der Zuschnitt bleibt vollständig der Schule überlassen (→ 5.2).
+- **Modus 1**. **MTF ist der einzige MT-Beruf mit unspezifizierter Anatomie** (MTR: modalitätsgebunden; MTL und MTV: keine in der Bezugswissenschaftsklausel, bei der MTL aber anatomisch-pathologisches Wissen für die Präparatetechnik nach Anlage 1 KB I Nr. 2 lit. a). Der Zuschnitt bleibt vollständig der Schule überlassen (→ 5.2).
 - Maßgeblich ist die Unterscheidung aus 7.2: **verzögerter Transfer ist gedeckt, unmöglicher nicht.**
 - **Grenzfall Ösophagus**: gehört zum Verdauungssystem und ist für die TEE-Assistenz hochrelevant (Zugangsweg, Schallfenster, Nachbarschaft zum linken Vorhof, Wandschichten, Perforationsrisiko). Nicht das Organsystem ist irrelevant, sondern **die Ordnungsform**.
 - Begründbar: topografische Anatomie der Ableit-, Reiz-, Schall- und Zugangsorte — Thorax und Herzachsen, thorakale und periphere Gefäße, periphere Nerven und Kennmuskeln, Schädel/10-20-System, Mittel- und Innenohr, Vestibularapparat, Atemwege, Ösophagus für TEE.
@@ -628,10 +628,10 @@ Was bleibt: was **Prozessentscheidungen steuert** — Indikations- und Kontraind
 **Rechtslage**
 - [ ] Landeslage der übrigen zwölf Länder (v. a. Berlin, Brandenburg, Hessen, Niedersachsen, Thüringen, Saarland)
 - [ ] NRW: ob von der Verordnungsermächtigung für MTF Gebrauch gemacht wurde
-- [ ] BW: direkte Anfrage RP Stuttgart (Ref. 98) oder Sozialministerium
+- [ ] BW: direkte Anfrage RP Stuttgart (Ref. 98) oder Sozialministerium (Verzeichnisrecherche 2026-09-16 ohne Befund einer MT-spezifischen Landesnorm, → 6; interne Hinweise des Landesprüfungsamts bleiben zu erfragen)
 - [ ] Strahlenschutzrechtliche Normschicht (StrlSchG/StrlSchV) neben KB II.5
 - [ ] Verordnungsbegründung zur MTAPrV (medhochzwei, 2. Aufl. 2024) — würde Gefährdungslogik (8.1) und Differenzierungsthese (5.2) bestätigen oder widerlegen
-- [ ] Stundenwerte am amtlichen BGBl.-PDF gegenprüfen
+- [x] Stundenwerte der MTAPrV (Anlagen 5 und 6) am 2026-09-16 an der konsolidierten amtlichen Fassung (gesetze-im-internet.de, PDF, Stand Änderung vom 12.12.2023) gegengeprüft: 1640, 270, 200, 160, 130 frei, Summe 2400; praktische Ausbildung 2200. Übereinstimmung. Nicht am BGBl.-Original; die Werte der MTA-APrV 1994 weiterhin nur aus dem Bundesgit-Spiegel
 - [ ] Vergleich der Ausnahmekataloge: § 9 Abs. 1 Nr. 3 MTAG 1993 („einfache Funktionsprüfungen wie EKG, Ergometrie, Spirometrie") gegen § 5 Abs. 3 Satz 2 MTBG — wurde der Vorbehalt ausgeweitet?
 
 **Berufsgeschichte** (→ 3.9 für Archivhinweise)
@@ -647,7 +647,7 @@ Was bleibt: was **Prozessentscheidungen steuert** — Indikations- und Kontraind
 ## 11. Quellenlage und Evidenzgrad
 
 **Primärquellen, im Volltext geprüft**
-- MTAPrV Anlage 3 und Anlage 5 (BGBl. I 2021, 4496–4499 bzw. 4504–4505) — Wiedergabe über juraforum.de, gegengeprüft gegen BR-Drs. 635/21
+- MTAPrV Anlage 3 und Anlage 5 (BGBl. I 2021, 4496–4499 bzw. 4504–4505) — Wiedergabe über juraforum.de, gegengeprüft gegen BR-Drs. 635/21; die Stundenwerte der Anlagen 5 und 6 am 2026-09-16 zusätzlich an der konsolidierten amtlichen PDF (gesetze-im-internet.de) gegengeprüft
 - MTAPrV Anlagen 1, 2, 4 (Bezugswissenschaften für 5.2) — BR-Drs. 635/21 und Suchtreffer
 - **MTAG 1993 im Volltext** (§§ 1, 3, 9, 13) — juris/BMJV-Fassung
 - MTA-APrV Anlagen 1–4 und §§ 12, 15, 18–21 (BGBl. I 1994) — Bundesgit-Mirror
@@ -660,7 +660,7 @@ Was bleibt: was **Prozessentscheidungen steuert** — Indikations- und Kontraind
 - BW-Sozialministerium, RP-BW; Landtag NRW Drs. 18/63; DIW-MTA/DVTA-Rahmenlehrplan
 
 **Einschränkungen**
-- gesetze-im-internet.de blockiert automatisierte Abrufe. Alle Stundenwerte **nicht am amtlichen BGBl.-PDF verifiziert**.
+- gesetze-im-internet.de blockierte automatisierte Abrufe zum Quellenstand 2026-07-15. Die Stundenwerte der MTAPrV (Anlagen 5 und 6) sind seit dem 2026-09-16 an der konsolidierten amtlichen PDF von gesetze-im-internet.de gegengeprüft (lokale Kopie in Doc_gen, `normen/mt/mtaprv.pdf`); die Werte der MTA-APrV 1994 sind **nicht am BGBl.-Original verifiziert**.
 - Negativbefunde für BW und Bayern beruhen auf Verzeichnisrecherche, **nicht auf amtlicher Negativauskunft**.
 - Summen und Prozentwerte in 4.1, 4.4 und 7.3 sind **eigene Berechnungen**.
 - **Zur Begründung der MTF-Einführung 1974 wurde keine Quelle gefunden** (→ 3.9). Die Deutung, die DDR habe die Funktionsdiagnostik früher als eigenständiges Feld erkannt, ist plausibel, aber unbelegt.
@@ -677,6 +677,7 @@ Was bleibt: was **Prozessentscheidungen steuert** — Indikations- und Kontraind
 - **v0.3**: **Korrektur** „ohne Rückbindung an eine Kompetenz" → die Rückbindung existiert, sie ist indirekt (Relation mit zwei Enden; verzögerter vs. unmöglicher Transfer). Bezugsgröße und Selektionskraft. Need-to-know und Berufsbildabgrenzung. Berufsspezifischer Zuschnitt der Bezugswissenschaften. Symmetrie unangreifbar/unbegründbar. Ösophagus-Grenzfall. Normhierarchie, Fundstellen, Links.
 - **v0.4**: Historische Genese neu — Lette-Verein 1921, Aufspaltung 1971, DDR-Genese, § 13 MTAG als normativer Beleg, Kontinuität der Plausibilitätskontrolle. „Brauchen die das wofür?" als Leitfrage gesichert.
 - **v0.5** (2026-07-15): **DDR-Curriculum von 1982 aufgenommen** (3.4) — Lehrgebietsliste, die **funktionale Benennung der Grundlagenfächer** als berufsspezifisches Merkmal der beiden funktionsdiagnostischen DDR-Berufe, das vorgelagerte Fach „Grundlagen der Funktionsdiagnostik", die Doppelung Fachtheorie/Fachmethodik. **3.5 neu**: Audiologie-Phoniatrie-Assistenz als eigener DDR-Beruf; die heutige MTF als Fusion aus zwei Berufen — erklärt die vierte Säule und die 370 Std. Audiologie in der MTA-APrV. 3.1 um MGAV 1940 (zwingende Doppelausbildung) und Jena 1912 erweitert. 3.3 um Rechtsgrundlage (2. DB v. 20.05.1974), Politbüro-Beschluss 1973 und Ausbildungsvereinbarung 1975 erweitert. **3.9 neu**: Quellenlage und Archivhinweise; explizite Feststellung, dass keine Begründungsquelle für 1974 gefunden wurde. Fachreflexionen (8.2–8.9) um DDR-Kontraste ergänzt. 8.7 Chemie: Die DDR-Fassung zeigt, dass eine funktionale Bezugsgröße die Auswahl **begründungspflichtig**, nicht determiniert macht. Offene Punkte nach Rechtslage und Berufsgeschichte getrennt.
+- **v0.6** (2026-09-16): § 7 Abs. 3 MTAPrV richtig zitiert (Länderklausel statt der vom Bundesrat gestrichenen Entwurfsfassung „Einzelnoten der Lernbereiche“), Landeslage Baden-Württemberg nachgeprüft (6). Präzisierung „MTL ohne Anatomie“ auf die Bezugswissenschaftsklausel der Analytik; die Präparatetechnik verlangt anatomisch-pathologisches Wissen (5.2, 8.3). Stundenwerte der Anlagen 5 und 6 an der amtlichen Fassung gegengeprüft (10, 11). Anlass: Request aus Doc_gen vom 2026-09-11 (Rechtsangaben), bearbeitet im Projekt SOFL.
 
 ---
 

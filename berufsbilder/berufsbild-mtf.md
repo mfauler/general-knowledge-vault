@@ -14,12 +14,12 @@ tags:
   - klinische-physiologie
   - befundkategorie
   - fachbefund
-version: '0.4'
+version: '0.5'
 ---
 > Berufsbild-Anforderungsprofil für Medizinische Technolog:innen für Funktionsdiagnostik (MTF).
 > Charakter: beschreibend, prinzipienorientiert, Meta-Ebene.
 > Konkretisierungen erfolgen in separaten Dokumenten.
-> Bezugsdokumente: Ausbildungsgang-spezifische Dokumenterstellung, Typologische Achsen der Berufsbilder, Trias der Befundkategorien, MT-Familie – Synthese, Berufsbild – DA, Berufsbild – SLT
+> Bezugsdokumente: Ausbildungsgang-spezifische Dokumenterstellung, Typologische Achsen der Berufsbilder, Trias der Befundkategorien, MT-Familie – Synthese, Berufsbild – DA, Berufsbild – SLT, Berufssozialisation in der MT-Familie
 > Begriffliche Konvention: "Fachbefund" als Standardbegriff für das MT-eigene Untersuchungsergebnis; "Funktionsbefund" als profession-spezifische Praxissprache der MTF; "Vorbefundung" als gesetzlich verankerter Tätigkeitsbegriff der MTF nach § 5 Abs. 3 MTBG; vgl. Trias der Befundkategorien Abschnitt 2.4.
 
 ---
@@ -29,7 +29,8 @@ version: '0.4'
 - v0.1: Erstfassung
 - v0.2: Erweiterung um internationale Reasoning-Modelle (Sonographic Reasoning Method, ASET-Stufenmodell, UK MSC), Vergleich Medizinstudium UK, Anhang mit Bezug zum Bezugsdokument
 - v0.3: Integration der epistemologischen Bestimmung der MTF als Profession der funktionell-dynamischen Befundkategorie; Anknüpfung an die internationale Tradition der Klinischen Physiologie (Skandinavien); Vorbefundung positiv bestimmt; Verweise auf Trias der Befundkategorien
-- v0.4 (aktuell): Begriffsumstellung gemäss Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" (bzw. "funktioneller Fachbefund" oder profession-spezifisch "Funktionsbefund") als Ergebnisbegriff durchgehend eingeführt; "Vorbefundung" weiterhin als gesetzlich verankerter Tätigkeitsbegriff nach § 5 Abs. 3 MTBG; konsequente Trennung zwischen Tätigkeit (Vorbefundung) und Ergebnis (funktioneller Fachbefund)
+- v0.4: Begriffsumstellung gemäss Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" (bzw. "funktioneller Fachbefund" oder profession-spezifisch "Funktionsbefund") als Ergebnisbegriff durchgehend eingeführt; "Vorbefundung" weiterhin als gesetzlich verankerter Tätigkeitsbegriff nach § 5 Abs. 3 MTBG; konsequente Trennung zwischen Tätigkeit (Vorbefundung) und Ergebnis (funktioneller Fachbefund)
+- v0.5 (aktuell, 2026-09-16): Rechtsangaben zur Praxisanleitung richtiggestellt (§ 19 Abs. 2 MTBG: mindestens 15 Prozent, Länderöffnung bis 2030 nicht unter 10 Prozent; § 8 Abs. 1 MTAPrV: Qualifikation der Praxisanleitung). Anlass: Request aus Doc_gen vom 2026-09-11, bearbeitet im Projekt SOFL (2026-09-17: Verweis auf Berufssozialisation in der MT-Familie im Kopf ergänzt; berufliche Sozialisation und Persönlichkeitsbildung sind dort als Bezugsdokument ausgearbeitet, nicht als eigener Abschnitt des Profils)
 
 ## 1. Leitbild und Selbstverständnis
 
@@ -336,8 +337,8 @@ vgl. Typologische Achsen der Berufsbilder
 - mindestens 4600 Stunden Gesamtumfang (theoretisch-praktischer Unterricht und praktische Ausbildung), gemäß MTAPrV
 - Ausbildungsvergütung verpflichtend, Schulgeld nicht mehr zulässig
 - Abschluss mit staatlicher Prüfung
-- 15-Prozent-Regelung für angeleitete Praxiszeit (Übergang von 10 auf 15 Prozent bis 2030)
-- Praxisanleitung erfordert berufspädagogische Zusatzqualifikation von mindestens 300 Stunden
+- Praxisanleitung im Umfang von mindestens 15 Prozent der praktischen Ausbildungsstunden (§ 19 Abs. 2 Satz 1 MTBG); die Länder können bis zum 31. Dezember 2030 einen geringeren Umfang zulassen, nicht unter 10 Prozent (Satz 2)
+- praxisanleitende Personen brauchen die Berufserlaubnis im jeweiligen Beruf, mindestens ein Jahr Berufserfahrung, eine berufspädagogische Zusatzqualifikation von mindestens 300 Stunden und jährlich mindestens 24 Stunden Fortbildung (§ 8 Abs. 1 MTAPrV)
 - berufspolitischer Stand: Akademisierung in Deutschland nicht umgesetzt; im internationalen Vergleich ist die Akademisierung in UK und vielen weiteren europäischen Ländern Standard
 
 ## 12. Implikationen für Curriculum und Lehrmaterialien

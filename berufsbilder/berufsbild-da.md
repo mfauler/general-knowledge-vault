@@ -11,12 +11,17 @@ tags:
   - da
   - diaetassistenz
   - g-ncp
-version: '0.1'
+version: '0.2'
 ---
 > Berufsbild-Anforderungsprofil für Diätassistent/innen.
 > Charakter: beschreibend, prinzipienorientiert, Meta-Ebene.
 > Konkretisierungen (Curricula, Skripte, IS-Anwendung, PiCA-Mapping) erfolgen in separaten Dokumenten.
 > Bezugsdokument: Ausbildungsgang-spezifische Dokumenterstellung
+
+## Versionshinweis
+
+- 0.1 (2026-05-01): Erstfassung
+- 0.2 (aktuell, 2026-11-30): Auflösung des R im PESR-Format korrigiert. Das R steht für Ressourcen (förderlich R+, hemmend R−); die bisherige Auflösung „Reaktion auf Intervention“ ist in keiner geprüften Quelle belegt. Kurze Erläuterung der Ressourcen und zwei Quellen (Hager et al. 2018, Köpcke 2022) ergänzt. In der Funktionsblock-Sicht „Stoffwechselfunktion“ statt „Stoffwechselleistung“. Anlass: zwei Requests aus Doc_gen (`requests/2026-10-25-pesr-auflosung-r-im-berufsbild-da.md`, `requests/2026-11-30-begriff-stoffwechselleistung-im-berufsbild-da.md` im SOFL-Repo)
 
 ---
 
@@ -91,10 +96,15 @@ Dies ist das prägende Kapitel des Profils.
     - international anschlussfähig (NCP USA, NDCP UK, Diëtistisch ZorgProces NL, Diaetologischer Prozess AT)
     - fünf Schritte mit kontinuierlichem Re-Assessment und Monitoring
         1. Ernährungsassessment
-        2. Ernährungsdiagnose (PESR-Format: Problem, Ätiologie, Symptome/Zeichen, Reaktion auf Intervention)
+        2. Ernährungsdiagnose (PESR-Format: Problem, Ätiologie, Symptome/Zeichen, Ressourcen, förderliche R+ und hemmende R−)
         3. Planung der Ernährungsintervention
         4. Durchführung der Ernährungsintervention
         5. Evaluation
+    - Ressourcen (R) im PESR-Format
+        - Eigenschaften, Kräfte, Möglichkeiten und Fähigkeiten der Person oder ihres Umfelds, die die Bewältigung des Ernährungsproblems beeinflussen können (Definition des VDD-Manuals 2015, sinngemäß nach der englischen Wiedergabe bei Hager et al. 2018)
+        - das Manual 2015 unterscheidet förderliche (R+) und hemmende (R−) Ressourcen, spätere Publikationen führen teils nur förderliche (Hager et al. 2018); der VDD spricht auch von „Ressourcen und Barrieren“ (Köpcke 2022)
+        - Besonderheit des G-NCP: die Ernährungsdiagnose des NCP (USA) und des britischen Modells führt keine Ressourcen (Hager et al. 2018)
+        - ob die Neuauflage 2025 das R anders fasst, ist ungeprüft
     - Funktion: strukturiert kritisches Denken, macht Entscheidungen nachvollziehbar, ermöglicht Qualitätssicherung
 - Heuristiken, Routinen, Plausibilitätsprüfung
     - systematische Screening-Instrumente vor freier klinischer Einschätzung
@@ -122,7 +132,7 @@ Dies ist das prägende Kapitel des Profils.
     - Skalenebenen: Default ist Organ und Organsystem; molekular und zellulär dort, wo unmittelbar therapierelevant (z. B. angeborene Stoffwechselerkrankungen, Insulinwirkung, Aminosäure-Stoffwechsel)
     - prozedurales und methodenbezogenes Wissen: zentrale Säule (Assessment-Methoden, Berechnungen, Diätformen, Sonderkost, enterale/parenterale Ernährung, Schulungs- und Beratungsmethodik)
 - Funktionsblock-Sicht vs. detaillierte Pathomechanik
-    - Default: Funktionsblock-Sicht ("welche Stoffwechselleistung ist gestört, mit welcher Konsequenz für Substratbedarf und -verträglichkeit")
+    - Default: Funktionsblock-Sicht ("welche Stoffwechselfunktion ist gestört, mit welcher Konsequenz für Substratbedarf und -verträglichkeit")
     - vertieft pathomechanistisch dort, wo therapeutische Konsequenzen unmittelbar daran hängen (Beispiel: Phenylketonurie ohne Verständnis des PAH-Defekts ist nicht therapierbar)
 - Beispielhafte Veranschaulichung
     - Niereninsuffizienz: Funktionsblock "eingeschränkte Filtration und Ausscheidung" reicht für die meisten therapeutischen Entscheidungen; tiefer nephrologischer Detailbedarf bei Sonderkonstellationen
@@ -217,12 +227,14 @@ Dies ist das prägende Kapitel des Profils.
 - VDD: G-NCP-Übersicht, https://www.vdd.de/g-ncp/ und https://www.vdd.de/fuer-experten/german-nutrition-care-process
 - VDD: Position Berufsgesetz und Novellierung, https://www.vdd.de/ueber-uns/positionen/berufsgesetz/
 - Buchholz D, Ohlrich-Hahn S (Hrsg.): Der German-Nutrition Care Prozess. Springer Spektrum, Berlin/Heidelberg 2025. https://link.springer.com/book/10.1007/978-3-662-70974-0
+- Hager U, Blechmann N, Kuhn J, Neugebauer S, Amerschläger K, Kohlenberg-Müller K: Nutrition diagnosis according to the German-Nutrition Care Process (G-NCP) model. Challenges for implementation – a case study. Ernährungs Umschau international 65(11):187–195, 2018. DOI 10.4455/eu.2018.042. https://ernaehrungs-umschau.de/fileadmin/Ernaehrungs-Umschau/pdfs/pdf_2018/11_18/EU11_2018_WuF_GNCP_E.pdf (PESR-Format S. 187–188, R+ und R− S. 189 und 193)
+- Köpcke U: Ernährungstherapie im Krankenhaus – Teamwork vom Feinsten. WIRKSAM 03/2022:34–35 (VDD). https://www.vdd.de/fileadmin/experten/tools_und_medien/koepcke.pdf
 - Fuhse K, Buchholz D, Ohlrich-Hahn S: DiätassistentInnen 2020 – Berufs- und Tätigkeitsfeldanalyse. Ernährungs Umschau 67(12):230–239, 2020
 - EFAD: Definition of a Dietitian, https://www.efad.org/definition-of-a-dietitian/
 - G-BA: Heilmittel-Richtlinie, Ernährungstherapie (Beschluss 2017 mit nachfolgenden Aktualisierungen)
 - ten Cate O et al.: Curriculum development for the workplace using Entrustable Professional Activities (EPAs). Med Teach (mehrere Arbeiten, ab 2005); allgemeine Quelle für EPA-Ansatz, nicht DA-spezifisch
 
-> Hinweis: alle juristisch-formalen Verweise sind im Anwendungsfall auf den aktuellen Stand zu prüfen. Die Aussage zur Eignung des EPA-Ansatzes für die Diätetik ist eine eigene Einschätzung und nicht durch eine deutsche DA-spezifische Quelle gedeckt.
+> Hinweis: alle juristisch-formalen Verweise sind im Anwendungsfall auf den aktuellen Stand zu prüfen. Die Aussage zur Eignung des EPA-Ansatzes für die Diätetik ist eine eigene Einschätzung und nicht durch eine deutsche DA-spezifische Quelle gedeckt. Die Auflösung des PESR-Formats ist an Hager et al. 2018 und Köpcke 2022 am Volltext geprüft (2026-11-30), nicht am Manual 2015 selbst und nicht an der Neuauflage 2025.
 
 ---
 

@@ -4,6 +4,7 @@ type: theorie-modul
 domain: didaktik
 status: draft
 created: 2026-07-09
+updated: 2026-09-17
 tags: [didaktik, curriculum, bloom-taxonomie, cognitive-load, need-to-know, nice-to-know, encapsulation, SOFL, PiCA, ki-werkzeuge]
 related: ["SOFL", "PiCA", "Bloom-Taxonomie", "Mustererkennung-vs-Modellidentifikation", "Didaktische-Oekonomie"]
 ---
@@ -24,7 +25,7 @@ Dieses Dokument formalisiert die theoretische Grundlage für die Ordnung von Ler
 2. Wie und in welche Bloom-Ebene verschiebt sich die Lernlast?
 3. Steigt dadurch die kognitive Anforderung an die Auszubildenden — müssen sie „intelligenter" sein?
 
-Geltungsbereich: allied-health-Ausbildungsgänge (MTF, MTR, ATA) und angrenzende Fachkräfteprofile. Die Argumentation ist auf die Fachkraftrolle mit definierter Handlungsgrenze zugeschnitten; für die ärztliche Rolle (de-novo-Modellbildung bei atypischen Fällen) gelten die in §8 markierten Abweichungen.
+Geltungsbereich: allied-health-Ausbildungsgänge (MTF, MTR, MTL, ATA) und angrenzende Fachkräfteprofile. Die Prinzipien (Störungsbild vor Krankheitsbild, Modell vor Katalog, need-to-know über die Rolle) gelten für alle drei MT-Schulen; die Operationalisierung für die kompositorisch-stoffliche Befundkategorie der MTL (Störungsbild auf der Probenebene, Total Testing Process als Prozessmodell) ist noch zu schaffen (Entscheidung vom 2026-09-17, vgl. Trias der Befundkategorien Abschnitt 3.2). Die Argumentation ist auf die Fachkraftrolle mit definierter Handlungsgrenze zugeschnitten; für die ärztliche Rolle (de-novo-Modellbildung bei atypischen Fällen) gelten die in §8 markierten Abweichungen.
 
 ---
 
@@ -169,7 +170,7 @@ Für Zielgruppen mit **heterogener schulischer Vorbildung** (MTF/MTR/ATA) gilt: 
 ## 10. Bezug zu SOFL und PiCA
 
 - Die generativen Kerne dieses Modells entsprechen den PiCA-Bausteinen: **PPMs**, **Kaskaden**, **Variablen** liefern das encapsulated-knowledge-Substrat, das die Fläche komprimiert.
-- SOFL (Systemorientierte Funktionslehre) liefert die Bewertungs-Referenzmodelle (Funktionszustände, parametrische Änderungen, dynamische Systemantworten), gegen die KI-Output und Einzelfallinformation in Echtzeit geprüft werden — also genau das need-to-know-Referenzmodell aus §5.1(a).
+- SOFL (Störungsbildorientierte Funktionslehre) liefert die Bewertungs-Referenzmodelle (Funktionszustände, parametrische Änderungen, dynamische Systemantworten), gegen die KI-Output und Einzelfallinformation in Echtzeit geprüft werden — also genau das need-to-know-Referenzmodell aus §5.1(a).
 - Die Achse Mustererkennung-vs-Modellidentifikation ist das Trennkriterium: Mustererkennung (auslagerbar, reproduktiv) vs. Modellidentifikation (intern, generativ, nicht auslagerbar).
 
 ---

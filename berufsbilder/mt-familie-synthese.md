@@ -16,7 +16,7 @@ tags:
   - uebersicht
   - fachbefund
 typ: synthesedokument
-version: '0.2'
+version: '0.4'
 ---
 > Synthesedokument zur Familie der MT-Berufe (MTF, MTR, MTL).
 > Charakter: vergleichend, prinzipienorientiert, MT-übergreifend.
@@ -29,7 +29,9 @@ version: '0.2'
 ## Versionshinweis
 
 - v0.1 (vorher): Erstfassung mit Verdichtung der drei Einzelprofile, Vergleichstabelle, Werkzeugkasten internationaler Reasoning- und Stufenmodelle, Vorschlag eines 6-Phasen-Modells, Implikationen für Curriculum und PiCA
-- v0.2 (aktuell): Begriffsumstellung gemäss Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" als Standardbegriff für das MT-eigene Untersuchungsergebnis durchgehend eingeführt; konsequente Trennung zwischen Tätigkeitsbegriffen (Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR, Validierung der MTL) und Ergebnisbegriff (Fachbefund); profession-spezifische Praxisbegriffe (Bildbefund, Funktionsbefund, Laborbefund) als Praxissprache in den jeweiligen Berufsbildern; Verweis auf das Vertiefungsdokument Trias der Befundkategorien als epistemologisches Strukturprinzip ergänzt
+- v0.2: Begriffsumstellung gemäss Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" als Standardbegriff für das MT-eigene Untersuchungsergebnis durchgehend eingeführt; konsequente Trennung zwischen Tätigkeitsbegriffen (Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR, Validierung der MTL) und Ergebnisbegriff (Fachbefund); profession-spezifische Praxisbegriffe (Bildbefund, Funktionsbefund, Laborbefund) als Praxissprache in den jeweiligen Berufsbildern; Verweis auf das Vertiefungsdokument Trias der Befundkategorien als epistemologisches Strukturprinzip ergänzt
+- v0.3 (2026-09-16): Rechtsangaben korrigiert (Praxisanleitung nach § 19 Abs. 2 MTBG und § 8 Abs. 1 MTAPrV; Stundenverteilung je Beruf nach § 13 Abs. 4 MTBG und Anlagen 5 und 6 MTAPrV, die MTF hat 2400 und 2200 Stunden); Stufung der MTL-Validation korrigiert (technische und biomedizinische Validation als MTL-Tätigkeit, klinische Validation ärztlich; Anlage 1 I.1.j MTAPrV, Kachler 2006); Beurteilungselement der MTR aus Anlage 2 I.1.b MTAPrV ergänzt. Anlass: Requests aus Doc_gen vom 2026-09-11 und 2026-09-15, bearbeitet im Projekt SOFL (2026-09-17: Verweis auf Berufssozialisation in der MT-Familie in 7.4 ergänzt)
+- v0.4 (aktuell, 2026-10-25): Abschnitt 6.1 (Sechs Phasen) auf die Begriffsregel „Verfahren“ gebracht, die seit dem 2026-10-25 für das Eingangsmodul und das Prüfprotokoll der MTF gilt: Das alleinstehende „Verfahren“ entfällt, gemeint ist die **Untersuchung**. Betroffen sind die beiden Zeilen „welcher Verfahrenstyp ist angefordert“ (jetzt „welche Untersuchung ist angefordert“) und „passt das Verfahren zur Fragestellung“ (jetzt „passt die Untersuchung zur Fragestellung“). Die zweite Zeile wird im Eingangsmodul (§ 1) wörtlich zitiert und ist dort mit angeglichen. Anlass: Nutzerentscheidung vom 2026-10-25 im Anschluss an den Request `2026-10-11-begriffsregel-verfahren-aus-hno-lehrbuch.md`. **Nicht** geändert: „bei spezifischen Verfahren tiefer“ in der Achse F (Abschnitt 5), weil der Satz wortgleich in Berufsbild – MTF und Typologische Achsen der Berufsbilder steht und dort allgemein gemeint ist.
 
 ## 1. Zweck und Geltungsbereich
 
@@ -55,11 +57,11 @@ version: '0.2'
 
 ### 2.2 Gemeinsame Ausbildungsstruktur
 
-- 3-jährige schulische Ausbildung an staatlich anerkannten Schulen, Gesamtumfang mindestens 4600 Stunden (2600 Stunden theoretisch-praktischer Unterricht und 2000 Stunden praktische Ausbildung)
+- 3-jährige schulische Ausbildung an staatlich anerkannten Schulen, Gesamtumfang mindestens 4600 Stunden (§ 13 Abs. 4 MTBG); Verteilung je Beruf: MTL und MTR 2600 Stunden theoretischer und praktischer Unterricht und 2000 Stunden praktische Ausbildung, MTF 2400 und 2200 Stunden (Anlagen 5 und 6 MTAPrV)
 - Ausbildungsvergütung verpflichtend, Schulgeld nicht mehr zulässig
 - Abschluss mit staatlicher Prüfung
-- 15-Prozent-Regelung für angeleitete Praxiszeit (Übergang von 10 auf 15 Prozent bis 2030)
-- Praxisanleitung erfordert berufspädagogische Zusatzqualifikation von mindestens 300 Stunden
+- Praxisanleitung im Umfang von mindestens 15 Prozent der praktischen Ausbildungsstunden (§ 19 Abs. 2 Satz 1 MTBG); die Länder können bis zum 31. Dezember 2030 einen geringeren Umfang zulassen, nicht unter 10 Prozent (Satz 2)
+- praxisanleitende Personen brauchen die Berufserlaubnis im jeweiligen Beruf, mindestens ein Jahr Berufserfahrung, eine berufspädagogische Zusatzqualifikation von mindestens 300 Stunden und jährlich mindestens 24 Stunden Fortbildung (§ 8 Abs. 1 MTAPrV)
 - gemeinsamer Rahmenlehrplan von DVTA und DIW-MTA (Juli 2022) mit profession-spezifischer Konkretisierung
 
 ### 2.3 Konsistenter internationaler Akademisierungsrückstand
@@ -78,11 +80,11 @@ Begriffliche Klärung: jeder der drei MT-Berufe hat eine gesetzlich verankerte b
 - jeder der drei MT-Berufe hat eine gesetzlich verankerte berufseigene Bewertungstätigkeit, die methodologisch unterschiedlich strukturiert ist, aber strukturell auf gleicher Ebene liegt
     - MTF: Vorbefundung als Tätigkeit (befundende Beurteilung am Bildschirm bzw. am Signal); Ergebnis: funktioneller Fachbefund
     - MTR: Beurteilung der Qualität der Ergebnisse als Tätigkeit (Bildqualitätsbewertung) und Auswertung und Beurteilung der Messergebnisse (Dosimetrie); Ergebnis: struktureller Fachbefund
-    - MTL: Validierung im Sinne der technischen Validation als Tätigkeit (analytisch-statistische Bewertung); Ergebnis: kompositorischer Fachbefund
+    - MTL: Validierung im Sinne der technischen und biomedizinischen Validation als Tätigkeit (analytisch-statistische und patientenbezogene Plausibilitätsbewertung bis zur Freigabe des Laborberichts); Ergebnis: kompositorischer Fachbefund
 - in allen drei Profilen wird damit die Differenzierung wichtig zwischen
     - berufseigener (technischer, analytischer, befundender) Bewertungstätigkeit als MT-Aufgabe mit Fachbefund als Ergebnis
     - klinischer Befundung und Diagnose als ärztliche Aufgabe mit Synthese der drei Fachbefund-Kategorien
-- die deutschsprachige Fachliteratur zur MTL hat diese Differenzierung mit der Begriffsabgrenzung technische Validation versus biomedizinische Validation am explizitesten ausgearbeitet (Kachler, Halle); für MTF und MTR fehlt eine vergleichbar präzise Begriffstradition, die hier durch die Begriffsregelung Fachbefund / Vorbefundung etc. aus Trias der Befundkategorien geschlossen wird
+- die deutschsprachige Fachliteratur zur MTL hat diese Differenzierung mit der Stufung technische und biomedizinische Validation (MTL) gegen klinische Validation (ärztlich) am explizitesten ausgearbeitet (Kachler 2006; Anlage 1 I.1.j MTAPrV); für MTF und MTR fehlt eine vergleichbar präzise Begriffstradition, die hier durch die Begriffsregelung Fachbefund / Vorbefundung etc. aus Trias der Befundkategorien geschlossen wird
 
 ### 2.5 Konsistente didaktische Lücke
 
@@ -114,7 +116,7 @@ vgl. Typologische Achsen der Berufsbilder
 | A. Reasoning-Architektur | implizit; international Sonographic Reasoning Method (Thoirs); kein etabliertes deutsches Modell | implizit; international Lundvall 3-Phasen-Modell, dual-process theory, PIE/PCE; mehrere Modellbausteine | TTP nach Lundberg/Plebani als etabliertes formales Modell; in ISO 15189 verankert; deutlich am stärksten ausgereift |
 | B. Zeitliche Architektur | punktuell, kurze Verläufe innerhalb der Untersuchung | doppelt: punktuell in Diagnostik, längsperspektivisch über Wochen in Strahlentherapie | punktuell, probenbezogen |
 | C. Akteursrolle | durchführend und befundend; Tätigkeit Vorbefundung, Ergebnis funktioneller Fachbefund | durchführend und qualitätsbewertend; in Strahlentherapie ausführend gegenüber Bestrahlungsplan; Ergebnis struktureller Fachbefund | durchführend und validierend; befundvorbereitend; Ergebnis kompositorischer Fachbefund |
-| D. Berufseigene Bewertungstätigkeit / Ergebnis | Tätigkeit: Vorbefundung (gesetzlich verankert); Ergebnis: funktioneller Fachbefund | Tätigkeit: Beurteilung der Qualität der Ergebnisse (gesetzlich verankert); Ergebnis: struktureller Fachbefund; international PIE/PCE | Tätigkeit: technische Validation (gesetzlich verankert); Ergebnis: kompositorischer Fachbefund |
+| D. Berufseigene Bewertungstätigkeit / Ergebnis | Tätigkeit: Vorbefundung (gesetzlich verankert); Ergebnis: funktioneller Fachbefund | Tätigkeit: Beurteilung der Qualität der Ergebnisse (gesetzlich verankert); auf Verordnungsebene Erkennen rücksprachepflichtiger Abweichungen von Normbefunden (Anlage 2 I.1.b MTAPrV); Ergebnis: struktureller Fachbefund; international PIE/PCE | Tätigkeit: technische und biomedizinische Validation (gesetzlich verankert); Ergebnis: kompositorischer Fachbefund |
 | E. Verhältnis zur ärztlichen Diagnose | vorbereitend mit eigenständigem Beurteilungsanteil | vorbereitend mit eigenständigem Beurteilungsanteil | vorbereitend mit eigenständigem analytisch-statistischem Beurteilungsanteil |
 | F. Default-Wissenstiefe | Organ und Organsystem in funktioneller Sicht; bei spezifischen Verfahren tiefer | Anatomie und Bildmorphologie vertieft; Strahlenphysik vertieft; in funktioneller Bildgebung zunehmend funktionell-physiologisch | molekulare, zelluläre und Stoffwechselebene vertieft; Organebene orientierend |
 | G. Reasoning-Modus | signal- und messwertorientiert; funktionell-physiologisch; prozedural-methodisch | bild- und mustererkennungsorientiert; anatomisch-topografisch; protokoll- und gerätetechnisch; strahlenphysikalisch; in moderner Bildgebung zunehmend funktionell | präanalytisch-plausibilisierend; analytisch-methodisch; postanalytisch-pattern-matching; mikroskopisch-mustererkennend; statistisch-qualitätsgesichert |
@@ -150,9 +152,9 @@ Die drei Profile unterscheiden sich darin, wie weit ein international anerkannte
 
 Die drei Bewertungstätigkeiten unterscheiden sich nach Reasoning-Charakter, das Ergebnis ist in allen drei Fällen ein Fachbefund.
 
-- MTF: Vorbefundung als befundende Beurteilung. Am nächsten an einer "ärztlich-ähnlichen" Befundungslogik, formal aber nicht klinisch-diagnostisch. Ergebnis: funktioneller Fachbefund.
-- MTR: Beurteilung der Qualität der Ergebnisse als technisch-qualitätsbezogene Bewertung. International (PIE/PCE) erweiterbar zu einer Vorbefundungs-äquivalenten Logik, in Deutschland aber nicht so verankert. Ergebnis: struktureller Fachbefund.
-- MTL: Validierung als analytisch-statistische Bewertung. Strukturell von der ärztlichen klinischen Validation unterscheidbar; Begriffsabgrenzung in der Fachliteratur etabliert. Ergebnis: kompositorischer Fachbefund.
+- MTF: Vorbefundung als befundende Beurteilung. Am nächsten an einer "ärztlich-ähnlichen" Befundungslogik, formal aber nicht klinisch-diagnostisch. Ergebnis: funktioneller Fachbefund. Die MTL leistet mit der biomedizinischen Validation ebenfalls eine personenbezogene Plausibilitätsbeurteilung, bleibt dabei aber auf die Gültigkeit der stofflichen Aussage beschränkt.
+- MTR: Beurteilung der Qualität der Ergebnisse als technisch-qualitätsbezogene Bewertung. Auf Verordnungsebene kommt hinzu, dass MTR diagnostische Abweichungen von Normbefunden erkennen, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen (Anlage 2 I.1.b MTAPrV): ein Element eigener Beurteilung unterhalb der Vorbefundung. International (PIE/PCE) erweiterbar zu einer Vorbefundungs-äquivalenten Logik, in Deutschland aber nicht als System verankert. Ergebnis: struktureller Fachbefund.
+- MTL: Validierung als technische und biomedizinische Validation (analytisch-statistische und patientenbezogene Plausibilitätsbewertung bis zur Freigabe des Laborberichts). Strukturell von der ärztlichen klinischen Validation unterscheidbar; Stufung in der Fachliteratur (Kachler 2006) und in Anlage 1 I.1.j MTAPrV etabliert. Ergebnis: kompositorischer Fachbefund.
 
 ## 5. Werkzeugkasten internationaler Reasoning- und Stufenmodelle
 
@@ -204,10 +206,10 @@ Auf Grundlage der drei Recherchen lässt sich ein MT-übergreifendes Phasenmodel
 
 - Auftragsverstehen
     - welche klinische Frage wird gestellt
-    - welcher Verfahrenstyp ist angefordert
+    - welche Untersuchung ist angefordert
     - in welchem Kontext (Notfall, Routine, Verlauf, Forschung)
 - Indikations- und Sicherheitsprüfung
-    - passt das Verfahren zur Fragestellung
+    - passt die Untersuchung zur Fragestellung
     - gibt es Kontraindikationen oder Sicherheitsbedenken (Strahlenschutz, MR-Sicherheit, Kontrastmittelallergie, Probenqualität, Schwangerschaft)
     - ist die Anforderung plausibel
 - Vorbereitung und Durchführung
@@ -217,7 +219,7 @@ Auf Grundlage der drei Recherchen lässt sich ein MT-übergreifendes Phasenmodel
 - Berufseigene Bewertungstätigkeit mit Fachbefund als Ergebnis
     - in MTF: Vorbefundung als Tätigkeit; Ergebnis: funktioneller Fachbefund
     - in MTR: Beurteilung der Qualität der Ergebnisse, in advanced-practice-Logik PIE/PCE; Ergebnis: struktureller Fachbefund
-    - in MTL: technische Validation; Ergebnis: kompositorischer Fachbefund
+    - in MTL: technische und biomedizinische Validation bis zur Freigabe des Laborberichts; Ergebnis: kompositorischer Fachbefund
 - Übergabe an den verantwortlichen Behandler
     - strukturierte, befundlogisch geordnete Weitergabe des Fachbefunds
     - Hinweise auf Limitationen, Artefakte, präanalytische Auffälligkeiten
@@ -271,9 +273,10 @@ Das Phasenmodell wird operativ erst durch die explizite Verwendung der querliege
 
 ### 7.4 Für die Berufsidentität
 
-- die gesetzlich verankerten berufseigenen Bewertungstätigkeiten (Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR, Validierung der MTL) sind ein zentraler Identitätsanker und sollten in der Aus- und Weiterbildung explizit kultiviert werden; ihr Ergebnis ist in allen drei Fällen ein Fachbefund der jeweiligen epistemologischen Kategorie
+- die gesetzlich verankerten berufseigenen Bewertungstätigkeiten (Vorbefundung der MTF, Beurteilung der Qualität der Ergebnisse der MTR einschließlich des Erkennens rücksprachepflichtiger Abweichungen nach Anlage 2 I.1.b MTAPrV, technische und biomedizinische Validation der MTL) sind ein zentraler Identitätsanker und sollten in der Aus- und Weiterbildung explizit kultiviert werden; ihr Ergebnis ist in allen drei Fällen ein Fachbefund der jeweiligen epistemologischen Kategorie
 - die "Patient:in hinter dem Befund/der Probe/der Bestrahlungsserie" ist in allen drei Profilen ein didaktisch wichtiger Anker, in der MTL besonders bewusst zu kultivieren
 - die internationale Anschlussfähigkeit (IBMS, ASCP, AHCS, ARRT, ASET) sollte in Lehrmaterialien und Berufsorientierung sichtbar gemacht werden
+- Sozialisationsziel, Hebel in Schule und Praxis, Nachweis und Unterschiede zwischen den drei Berufen sind im Bezugsdokument Berufssozialisation in der MT-Familie ausgearbeitet (Kompetenzbereich IV bzw. V MTAPrV)
 - die Trias der Befundkategorien (vgl. Trias der Befundkategorien) liefert die positive Identitätsbestimmung aller drei Professionen über die epistemologische Kategorie ihres Fachbefunds und sollte als didaktischer Anker verwendet werden
 
 ## 8. Anhang: Konsistente und differenzierende Befunde im Überblick
@@ -293,7 +296,7 @@ Das Phasenmodell wird operativ erst durch die explizite Verwendung der querliege
 - Reife der Reasoning-Architektur: TTP (MTL) > Lundvall, dual-process, PIE/PCE (MTR) > Sonographic Reasoning Method (MTF, fragmentarisch)
 - zeitliche Architektur: punktuell (MTF, MTL) versus doppelt (MTR mit Strahlentherapie als längsperspektivischem Anteil)
 - direkter Patient:innenkontakt: vorhanden (MTF, MTR) versus strukturell fehlend (MTL)
-- methodologische Ausprägung der Bewertungstätigkeit: befundend (MTF, Tätigkeit Vorbefundung), qualitätsbezogen (MTR, Tätigkeit Beurteilung der Qualität der Ergebnisse), analytisch-statistisch (MTL, Tätigkeit technische Validation); Ergebnis in allen drei Fällen Fachbefund der jeweiligen Kategorie
+- methodologische Ausprägung der Bewertungstätigkeit: befundend (MTF, Tätigkeit Vorbefundung), qualitätsbezogen (MTR, Tätigkeit Beurteilung der Qualität der Ergebnisse), analytisch-statistisch und patientenbezogen-plausibilisierend (MTL, Tätigkeit technische und biomedizinische Validation); Ergebnis in allen drei Fällen Fachbefund der jeweiligen Kategorie
 - Wissensskalen: Default Organ und Organsystem in funktioneller Sicht (MTF) versus Anatomie und Bildmorphologie (MTR) versus molekulare, zelluläre und Stoffwechselebene (MTL)
 - epistemologische Befundkategorie: funktionell-dynamisch (MTF) versus strukturell-morphologisch (MTR) versus kompositorisch-stofflich (MTL)
 

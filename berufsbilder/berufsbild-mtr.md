@@ -13,23 +13,25 @@ tags:
   - mtbg
   - strahlenschutz
   - befundkategorie
-version: '0.2'
+version: '0.3'
 ---
 > Berufsbild-Anforderungsprofil für Medizinische Technolog:innen für Radiologie (MTR).
 > Charakter: beschreibend, prinzipienorientiert, Meta-Ebene.
 > Konkretisierungen erfolgen in separaten Dokumenten.
-> Bezugsdokumente: Ausbildungsgang-spezifische Dokumenterstellung, Typologische Achsen der Berufsbilder, Trias der Befundkategorien, MT-Familie – Synthese, Berufsbild – DA, Berufsbild – SLT, Berufsbild – MTF
+> Bezugsdokumente: Ausbildungsgang-spezifische Dokumenterstellung, Typologische Achsen der Berufsbilder, Trias der Befundkategorien, MT-Familie – Synthese, Berufsbild – DA, Berufsbild – SLT, Berufsbild – MTF, Berufssozialisation in der MT-Familie
+> Begriffliche Konvention: "Fachbefund" als Standardbegriff für das MT-eigene Untersuchungsergebnis; "Bildbefund" als profession-spezifische Praxissprache der MTR; "Beurteilung der Qualität der Ergebnisse" als gesetzlicher Tätigkeitsbegriff nach § 5 Abs. 2 MTBG; vgl. Trias der Befundkategorien Abschnitt 2.4.
 
 ---
 
 ## Versionshinweis
 
 - v0.1: Erstfassung mit gesetzlichem Rahmen, Tätigkeitsspektrum, internationaler Einordnung
-- v0.2 (aktuell): Integration der epistemologischen Bestimmung der MTR als Profession der strukturell-morphologischen Befundbeschreibung; explizite Markierung der funktionellen Bildgebung (CMR, fMRT, Stress-Perfusion, Nuklearmedizin) als kategoriale Hybridität; Verweis auf die skandinavische Klinische Physiologie als institutionelles Gegenmodell, das funktionelle Bildgebung der Klinischen Physiologie zuordnet; Reflexion über kategoriale Reinheit; Verweise auf Trias der Befundkategorien
+- v0.2: Integration der epistemologischen Bestimmung der MTR als Profession der strukturell-morphologischen Befundbeschreibung; explizite Markierung der funktionellen Bildgebung (CMR, fMRT, Stress-Perfusion, Nuklearmedizin) als kategoriale Hybridität; Verweis auf die skandinavische Klinische Physiologie als institutionelles Gegenmodell, das funktionelle Bildgebung der Klinischen Physiologie zuordnet; Reflexion über kategoriale Reinheit; Verweise auf Trias der Befundkategorien
+- v0.3 (aktuell, 2026-09-16): Begriffsumstellung gemäß Trias der Befundkategorien Abschnitt 2.4: "Fachbefund" (profession-spezifisch "Bildbefund") als Ergebnisbegriff, "Vorbefund" an fünf Stellen ersetzt; Ergänzung aus der Verordnungsebene: MTR erkennen nach Anlage 2 I.1.b MTAPrV diagnostische Abweichungen von Normbefunden, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen (Erkennungs- und Eskalationskompetenz unterhalb der Vorbefundung, keine Befundungskompetenz); Rechtsangaben zur Praxisanleitung richtiggestellt (§ 19 Abs. 2 MTBG, § 8 Abs. 1 MTAPrV). Anlass: Requests aus Doc_gen vom 2026-09-11, bearbeitet im Projekt SOFL; die Sonographie-Bausteine des Vault-ToDos vom 2026-09-02 sind noch nicht eingearbeitet (2026-09-17: Verweis auf Berufssozialisation in der MT-Familie im Kopf ergänzt; berufliche Sozialisation und Persönlichkeitsbildung sind dort als Bezugsdokument ausgearbeitet, nicht als eigener Abschnitt des Profils)
 
 ## 1. Leitbild und Selbstverständnis
 
-- Profession der strukturell-morphologischen Befundbeschreibung: die MTR erstellt eigenverantwortliche Vorbefunde über räumliche Anatomie, Lage, Form, Dichte und Signalverhalten anatomischer Strukturen, einschließlich der zugehörigen Strahlenschutz- und Dosimetrie-Aufgaben
+- Profession der strukturell-morphologischen Befundbeschreibung: die MTR erstellt eigenverantwortliche strukturell-morphologische Fachbefunde (in der Praxissprache: Bildbefunde) über räumliche Anatomie, Lage, Form, Dichte und Signalverhalten anatomischer Strukturen, einschließlich der zugehörigen Strahlenschutz- und Dosimetrie-Aufgaben
 - positive epistemologische Bestimmung: die MTR beantwortet die Frage, wo sich was im Patientenkörper in welcher Form befindet; sie ist damit kategorial unterschieden von der MTF (funktionell-dynamische Befundkategorie) und von der MTL (kompositorisch-stoffliche Befundkategorie); vgl. Trias der Befundkategorien
 - inhärente Zeitlogik: Schnittbild eines Zustands zu einem definierten Zeitpunkt; Verlauf nur durch Wiederholung des Schnittbildes über die Zeit
 - historische Tradition: Morgagni (Sitz und Ursachen der Krankheiten), Bichat (Gewebepathologie), Virchow (Zellularpathologie); modern fortgesetzt in der bildgebenden Diagnostik als technologische Operationalisierung des räumlich-statischen Krankheitssitzes
@@ -100,19 +102,20 @@ version: '0.2'
     - die gesetzlich verankerte Beurteilung der Qualität der Ergebnisse ist die Operationalisierung der strukturell-morphologischen Befundbeschreibung im Sinne der Trias der Befundkategorien auf der Ebene der technischen Eignung des Bildmaterials
     - sie ist nicht nur eine "technische Bildqualitätsprüfung" im engen Sinn, sondern eine eigenständige fachliche Beurteilung, ob das Bildmaterial die räumliche Anatomie für die ärztliche Befundung in ausreichender Qualität, Vollständigkeit und Diagnostik-Eignung repräsentiert
     - sie ist im MTBG ausdrücklich verankert (anders als die Vorbefundung der MTF), formuliert die Bewertungskompetenz aber stärker im Modus der Qualitätsbeurteilung als im Modus der inhaltlichen Befundvorbereitung
+    - auf Verordnungsebene kommt hinzu: nach Anlage 2 I.1.b MTAPrV beurteilen MTR die Untersuchungsergebnisse "hinsichtlich der technischen Bildqualität zur Befundung in Abhängigkeit von der Fragestellung" und erkennen "diagnostische Abweichungen von Normbefunden, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen"; das ist ein Element eigener inhaltlicher Beurteilung unterhalb der Vorbefundung, normiert als Erkennungs- und Eskalationskompetenz, nicht als Befundungskompetenz; die Zuordnung zum strukturellen Fachbefund bleibt unberührt
     - international (UK, AUS) ist die Bewertungskompetenz als Preliminary Image Evaluation (PIE) und Preliminary Clinical Evaluation (PCE) zu einer formalisierten Vorbefundungs-Architektur erweitert; die fortgeschrittene Form ist der Reporting Radiographer mit eigenständiger Befundungskompetenz
 - typische Verantwortungssituationen
     - Erkennen kontrastmittelassoziierter Reaktionen und sofortige Reaktion
-    - Erkennen kritischer Bildbefunde (z. B. freie Luft, intrazerebrale Blutung, Aortendissektion, Pneumothorax) und unverzügliche ärztliche Rückkopplung; im internationalen Vergleich teilweise als Preliminary Image Evaluation (PIE) formalisiert, in Deutschland nicht
+    - Erkennen kritischer Bildbefunde (z. B. freie Luft, intrazerebrale Blutung, Aortendissektion, Pneumothorax) und unverzügliche ärztliche Rückkopplung; im internationalen Vergleich teilweise als Preliminary Image Evaluation (PIE) formalisiert, in Deutschland nicht als System; die Erkennungs- und Eskalationskompetenz selbst ist in Anlage 2 I.1.b MTAPrV normiert
     - Strahlenschutz-Eskalation bei Über- oder Fehlexposition
     - Patientenführung in beengten oder belastenden Untersuchungssituationen (MRT, lange Bestrahlungsserien, pädiatrische Untersuchungen, Klaustrophobie, Schmerzen)
 - Grenzen der Profession und Eskalationsprinzip
     - keine endgültige medizinische Befundung, keine klinische Diagnose, keine Therapieentscheidung außerhalb der gesetzlich definierten Bereiche
-    - keine kategoriale Vermischung: die MTR-Beurteilung beschränkt sich auf die räumlich-strukturelle Information; funktionelle Schlussfolgerungen (z. B. hämodynamische Relevanz einer Stenose) gehören nicht in den MTR-Vorbefund, auch wenn sie in Hybridfeldern (CMR-Stress-Perfusion, dynamische Verfahren) anwendungstechnisch mitgedacht werden
+    - keine kategoriale Vermischung: die MTR-Beurteilung beschränkt sich auf die räumlich-strukturelle Information; funktionelle Schlussfolgerungen (z. B. hämodynamische Relevanz einer Stenose) gehören nicht in den strukturellen Fachbefund der MTR, auch wenn sie in Hybridfeldern (CMR-Stress-Perfusion, dynamische Verfahren) anwendungstechnisch mitgedacht werden
     - Eskalation an verantwortliche Ärztin oder Arzt bei kritischen Befunden, technischen Problemen, Kontrastmittelreaktionen oder Strahlenschutzfragen außerhalb der Routine
 - Verantwortungsbewusstsein als prägendes Berufsmerkmal
     - drei Verantwortungsebenen sind konstitutiv: Bildqualität, Patientensicherheit (insbesondere Strahlen- und Kontrastmittelsicherheit), und in der Strahlentherapie die korrekte Reproduktion des Bestrahlungsplans
-    - die gesetzlich verankerte "Beurteilung der Qualität der Ergebnisse" macht eigenständige technisch-fachliche Beurteilung zum konstitutiven Bestandteil; im Unterschied zur MTF ist eine "Vorbefundung" nicht ausdrücklich im MTBG für MTR verankert
+    - die gesetzlich verankerte "Beurteilung der Qualität der Ergebnisse" macht eigenständige technisch-fachliche Beurteilung zum konstitutiven Bestandteil; im Unterschied zur MTF ist eine "Vorbefundung" nicht ausdrücklich im MTBG für MTR verankert; auf Verordnungsebene kommt hinzu, dass MTR diagnostische Abweichungen von Normbefunden erkennen, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen (Anlage 2 I.1.b MTAPrV), ein Element eigener Beurteilung unterhalb der Vorbefundung
 
 ## 5. Berufstypisches klinisches Denken und Problemlösestrategien
 
@@ -170,7 +173,7 @@ International ist die Reasoning-Literatur in der Radiographie deutlich weiter en
 
 - vorbereitend: die radiographische Bildgebung ist Grundlage der ärztlichen Befundung
 - mit eigenständigem Beurteilungsanteil im Rahmen der gesetzlich verankerten "Beurteilung der Qualität der Ergebnisse"
-- die MTR stellt keine klinische Diagnose; sie beurteilt Bildqualität und technische Eignung der Untersuchung; eine PIE-äquivalente Vorbefundung ist im deutschen Rahmen nicht eingeführt, im UK aber etabliert
+- die MTR stellt keine klinische Diagnose; sie beurteilt Bildqualität und technische Eignung der Untersuchung; eine PIE-äquivalente Erstbeurteilung ist im deutschen Rahmen nicht als formalisiertes System eingeführt, im UK aber etabliert; Anlage 2 I.1.b MTAPrV enthält jedoch einen normativen Keim: MTR erkennen diagnostische Abweichungen von Normbefunden, die eine Rücksprache mit dem ärztlichen Dienst notwendig machen (Erkennungs- und Eskalationskompetenz, keine Befundungskompetenz)
 - in der Strahlentherapie ist die Verantwortung anders strukturiert: nicht Diagnose-bezogen, sondern Therapie-Reproduktions-bezogen; die Plausibilität des Bestrahlungsplans wird mitverantwortet
 - die ärztliche Synthese integriert die strukturell-morphologische Befundkategorie (MTR-Domäne) mit der funktionell-dynamischen (MTF-Domäne) und mit der kompositorisch-stofflichen (MTL-Domäne) zu einer kohärenten Diagnose; vgl. Trias der Befundkategorien Abschnitt 6
 
@@ -181,7 +184,7 @@ International ist die Reasoning-Literatur in der Radiographie deutlich weiter en
 - Vernachlässigung präanalytischer Faktoren (Lagerung, Atmung, Bewegung, Kontrastmittelphase)
 - premature closure in der Bildevaluation, gut beschrieben in der Clinical-Reasoning-Literatur
 - in der Strahlentherapie: Lagerungsfehler, Unterschätzung interner Anatomieänderungen über die Bestrahlungsserie hinweg
-- kategoriale Fehlattribution: ein strukturell auffälliger Befund suggeriert eine funktionelle Konsequenz (z. B. eine 70-prozentige Stenose ohne hämodynamische Relevanz, eine MRT-Auffälligkeit ohne klinisches Korrelat); diese Schlussfolgerung gehört nicht in den MTR-Vorbefund, sondern in die ärztliche Synthese mit den anderen Befundkategorien
+- kategoriale Fehlattribution: ein strukturell auffälliger Befund suggeriert eine funktionelle Konsequenz (z. B. eine 70-prozentige Stenose ohne hämodynamische Relevanz, eine MRT-Auffälligkeit ohne klinisches Korrelat); diese Schlussfolgerung gehört nicht in den strukturellen Fachbefund der MTR, sondern in die ärztliche Synthese mit den anderen Befundkategorien
 
 ### 5.8 Verortung auf den typologischen Achsen
 
@@ -190,7 +193,7 @@ vgl. Typologische Achsen der Berufsbilder
 - A. Reasoning-Architektur: kein etabliertes deutsches Modell; international Lundvall-3-Phasen-Modell, dual-process-theory, PIE/PCE als formales Vorbefundungs-System, SCMR-Stufenmodell für CMR; impliziter Phasenrahmen wie bei MTF, jedoch mit international stärker formalisierten Reasoning-Bausteinen
 - B. Zeitliche Architektur: in der Diagnostik punktuell mit Kurzverläufen innerhalb der Untersuchung; in der Strahlentherapie längsperspektivisch über Wochen mit täglichen Kontakten – diese Doppelnatur ist eine Besonderheit der MTR und unterscheidet sie von MTF und MTL
 - C. Akteursrolle: durchführend und qualitätsbewertend; in der Bildgebung mit gesetzlich verankerter Beurteilung der Qualität der Ergebnisse, aber ohne ausdrückliche Vorbefundungs-Klausel; in der Strahlentherapie ausführend gegenüber dem ärztlich verantworteten Bestrahlungsplan, aber mit Mitverantwortung für Planentwicklung und Reproduktion
-- D. Berufseigene Diagnose oder Bewertung: keine klinische Diagnose; keine ausdrückliche Vorbefundung im MTBG für MTR; aber gesetzlich verankerte Bildqualitäts- und Messergebnis-Beurteilung, positiv bestimmt als kategorial reine räumlich-strukturelle Beurteilung des Bildmaterials; in einigen Ländern (UK, AUS) zusätzlich PIE/PCE; advanced practice (Reporting Radiographer) erweitert dies auf eine eigenständige Befundungskompetenz
+- D. Berufseigene Diagnose oder Bewertung: keine klinische Diagnose; keine ausdrückliche Vorbefundung im MTBG für MTR; aber gesetzlich verankerte Bildqualitäts- und Messergebnis-Beurteilung, positiv bestimmt als kategorial reine räumlich-strukturelle Beurteilung des Bildmaterials; auf Verordnungsebene ergänzt um das Erkennen rücksprachepflichtiger Abweichungen von Normbefunden (Anlage 2 I.1.b MTAPrV); in einigen Ländern (UK, AUS) zusätzlich PIE/PCE; advanced practice (Reporting Radiographer) erweitert dies auf eine eigenständige Befundungskompetenz
 - E. Verhältnis zur ärztlichen Diagnose: vorbereitend mit eigenständigem Beurteilungsanteil; in advanced-practice-Konstellationen international zunehmend komplementär
 - F. Default-Wissenstiefe: Anatomie und Bildmorphologie vertieft; Strahlenphysik vertieft; Physiologie und Pathophysiologie überwiegend orientierend, in funktionellen Verfahren (CMR, fMRT, Perfusion, PET) zunehmend vertieft
 - G. Reasoning-Modus: bild- und mustererkennungsorientiert, anatomisch-topografisch, protokoll- und gerätetechnisch, strahlenphysikalisch; in moderner Bildgebung zunehmend funktionell-physiologisch
@@ -263,7 +266,7 @@ vgl. Typologische Achsen der Berufsbilder
     - ärztliche Verantwortung für Indikation, Befundung und Therapieentscheidung
     - MTR-Verantwortung für Durchführung, Bildqualität, Reproduktion und Strahlenschutz
 - gegenüber MTF
-    - epistemologische Grenze: MTR erstellt strukturell-morphologische, MTF funktionell-dynamische Vorbefunde; in funktionellen radiologischen Verfahren (CMR, fMRT, Stress-Perfusion, Nuklearmedizin) liegt eine kategoriale Hybridität vor, die durch die institutionelle Zuordnung in Deutschland zur MTR aufgelöst wird, epistemologisch aber zur funktionellen Befundkategorie gehört; vgl. Trias der Befundkategorien Abschnitt 5
+    - epistemologische Grenze: MTR erstellt strukturell-morphologische, MTF funktionell-dynamische Fachbefunde; in funktionellen radiologischen Verfahren (CMR, fMRT, Stress-Perfusion, Nuklearmedizin) liegt eine kategoriale Hybridität vor, die durch die institutionelle Zuordnung in Deutschland zur MTR aufgelöst wird, epistemologisch aber zur funktionellen Befundkategorie gehört; vgl. Trias der Befundkategorien Abschnitt 5
     - in der kardialen, neurologischen und vaskulären Bildgebung gibt es Schnittflächen, insbesondere bei Hybridbildgebung und funktioneller MRT
 - gegenüber Sonographer:innen
     - in Deutschland kein eigener Beruf; Sonographie wird ärztlich oder durch entsprechend qualifizierte Pflege oder MTR durchgeführt; international (z. B. UK, USA) ist die Sonographie eine eigene Profession (Sonographer)
@@ -349,8 +352,8 @@ vgl. Typologische Achsen der Berufsbilder
 - Gesamtumfang: 2600 Stunden theoretisch-praktischer Unterricht und 2000 Stunden praktische Ausbildung; Strahlenschutz und Personensicherheit (KB III) mit 1000 Stunden ausgesprochen prominent
 - Ausbildungsvergütung verpflichtend, Schulgeld nicht mehr zulässig
 - Abschluss mit staatlicher Prüfung
-- 15-Prozent-Regelung für angeleitete Praxiszeit (Übergang von 10 auf 15 Prozent bis 2030)
-- Praxisanleitung erfordert berufspädagogische Zusatzqualifikation von mindestens 300 Stunden
+- Praxisanleitung im Umfang von mindestens 15 Prozent der praktischen Ausbildungsstunden (§ 19 Abs. 2 Satz 1 MTBG); die Länder können bis zum 31. Dezember 2030 einen geringeren Umfang zulassen, nicht unter 10 Prozent (Satz 2)
+- praxisanleitende Personen brauchen die Berufserlaubnis im jeweiligen Beruf, mindestens ein Jahr Berufserfahrung, eine berufspädagogische Zusatzqualifikation von mindestens 300 Stunden und jährlich mindestens 24 Stunden Fortbildung (§ 8 Abs. 1 MTAPrV)
 - berufspolitischer Stand: Akademisierung in Deutschland nicht umgesetzt; im internationalen Vergleich sind UK, USA und alle DACH-Nachbarländer akademisch ausgebildet
 
 ## 12. Implikationen für Curriculum und Lehrmaterialien
@@ -359,7 +362,7 @@ vgl. Typologische Achsen der Berufsbilder
     - Strukturierung von Inhalten entlang der drei Großgebiete (Diagnostik, Strahlentherapie, Nuklearmedizin) und gleichzeitig entlang der berufsspezifischen Reasoning-Phasen (planning, image production, evaluation nach Lundvall)
     - explizite Aufnahme einer Reasoning-Sprache (auch wenn in Deutschland kein verbindliches Modell existiert), um die gesetzlich verankerte Bildqualitäts- und Messergebnis-Beurteilung methodisch zu unterlegen; international anschlussfähige Begriffe wie pattern recognition, dual-process reasoning, plausibility check und protocol-grounded reasoning
     - explizite Einführung der epistemologischen Bestimmung der MTR als Profession der strukturell-morphologischen Befundbeschreibung; das mentale Modell der räumlichen Vorstellungskraft, der anatomischen Topografie und der Schnittebenen-Logik sollte curricular ähnlich prominent ausgebaut werden wie funktionelles Denken in der MTF-Ausbildung
-    - explizite Reflexion über die kategoriale Reinheit des Vorbefunds und über die Grenzen zur funktionell-dynamischen (MTF) und kompositorisch-stofflichen (MTL) Befundkategorie; vgl. Trias der Befundkategorien
+    - explizite Reflexion über die kategoriale Reinheit des Fachbefunds und über die Grenzen zur funktionell-dynamischen (MTF) und kompositorisch-stofflichen (MTL) Befundkategorie; vgl. Trias der Befundkategorien
     - in funktionellen radiologischen Verfahren (CMR, fMRT, Stress-Perfusion, Nuklearmedizin) sollte die Reflexion über die kategoriale Hybridität curricular eingeübt werden: welche Kategorie von Information wird gerade erzeugt, modalitätenseitig MTR, epistemologisch funktionell?
     - Visualisierungspräferenz: Bildbeispiele mit Variantenvergleich, anatomische Schichtmodelle, Strahlengang-Skizzen, Sequenz- und Protokollvisualisierung
     - hohe didaktische Bedeutung von Fallbeispielen mit kompletten Untersuchungswegen (von Anforderung über Lagerung, Protokollwahl, Durchführung, Plausibilisierung bis zur Übergabe und Strahlenschutz-Dokumentation)
@@ -375,7 +378,7 @@ vgl. Typologische Achsen der Berufsbilder
 ### 13.1 Deutschland
 
 - MTBG, Gesetz über die Berufe in der medizinischen Technologie, in Kraft seit 1.1.2023. https://www.gesetze-im-internet.de/mtbg/
-- MTAPrV, Ausbildungs- und Prüfungsverordnung für Medizinische Technologinnen und Technologen, in Kraft seit 1.1.2023
+- MTAPrV, Ausbildungs- und Prüfungsverordnung für Medizinische Technologinnen und Technologen, in Kraft seit 1.1.2023; Anlage 2 (zu § 1), Kompetenzbereich I Nr. 1 Buchstabe b: Beurteilung der technischen Bildqualität zur Befundung, Erkennen rücksprachepflichtiger Abweichungen von Normbefunden
 - Strahlenschutzgesetz (StrlSchG) und Strahlenschutzverordnung (StrlSchV)
 - Bundesministerium für Gesundheit: Berufe in der medizinischen Technologie. https://www.bundesgesundheitsministerium.de/themen/gesundheitswesen/gesundheitsberufe/berufe-in-der-medizinischen-technologie
 - DVTA: MTR-Berufsbeschreibung. https://dvta.de/mtr
@@ -436,7 +439,7 @@ vgl. Typologische Achsen der Berufsbilder
 ### Was differenziert oder korrigiert werden sollte
 
 - die Achse B (zeitliche Architektur) ist in der MTR doppelt: in der Diagnostik überwiegend punktuell, in der Strahlentherapie längsperspektivisch über Wochen mit täglichen Kontakten; das ist eine Besonderheit, die das Bezugsdokument so nicht vorgesehen hat
-- die Achse D (berufseigene Diagnose) ist in der MTR anders ausgeprägt als in der MTF: Beurteilung der Bildqualität und der Messergebnisse ist gesetzlich verankert, eine ausdrückliche Vorbefundungsklausel fehlt jedoch; international (UK, AUS) gibt es mit PIE/PCE und Reporting Radiographer formalisierte Erweiterungen
+- die Achse D (berufseigene Diagnose) ist in der MTR anders ausgeprägt als in der MTF: Beurteilung der Bildqualität und der Messergebnisse ist gesetzlich verankert, eine ausdrückliche Vorbefundungsklausel fehlt jedoch; auf Verordnungsebene enthält Anlage 2 I.1.b MTAPrV mit dem Erkennen rücksprachepflichtiger Abweichungen von Normbefunden einen normativen Keim eigener inhaltlicher Beurteilung; international (UK, AUS) gibt es mit PIE/PCE und Reporting Radiographer formalisierte Erweiterungen
 - die zunehmend funktionelle Bildgebung (CMR, fMRT, Perfusion, Hybridbildgebung, PET) verschiebt die Achse G (Reasoning-Modus) teilweise in Richtung funktionell-physiologischer Anteile und damit konzeptuell näher an MTF; in der idealtypischen Konzeption der Trias der Befundkategorien ist dies als kategoriale Hybridität zu verstehen, die durch die institutionelle Zuordnung zur MTR (Modalität, Strahlenschutz) aufgelöst wird, epistemologisch aber zur funktionellen Befundkategorie gehört
 - mit v0.2 wird zusätzlich eine Achse I "Befundkategorie und epistemologische Position" eingeführt, die in das Bezugsdokument übergeht; die MTR-Verortung auf Achse I ist strukturell-morphologisch im Idealtyp, mit ausgewiesenen Hybridfeldern
 
@@ -444,7 +447,7 @@ vgl. Typologische Achsen der Berufsbilder
 
 - Lundvall et al. 3-Phasen-Modell (planning, image production, evaluation) als prozessuale Grundstruktur für radiographische Tätigkeit; lässt sich auch auf MTF und MTL adaptieren
 - dual-process theory mit cognitive continuum als Reasoning-Sprache zur Reflexion zwischen intuitivem (pattern recognition) und analytischem Vorgehen
-- PIE/PCE als formalisierte Vorbefundungs-Architektur, in Deutschland für MTF in eingeschränkter Form gesetzlich verankert, für MTR (noch) nicht
+- PIE/PCE als formalisierte Vorbefundungs-Architektur, in Deutschland für MTF in eingeschränkter Form gesetzlich verankert, für MTR (noch) nicht; für MTR ist in Anlage 2 I.1.b MTAPrV nur die Erkennungs- und Eskalationskompetenz normiert
 - 4 Pillars of Practice (UK SCoR) als Strukturrahmen für Kompetenzaufbau (Clinical, Leadership, Education, Research)
 - SCMR Level 1-3 als Beispiel modalitätenspezifischer Stufenmodelle, EPA-nah
 - 4-Stufen-Modell der UK-Praxis (Practitioner, Senior, Specialist, Consultant) als generelle Karrierearchitektur
